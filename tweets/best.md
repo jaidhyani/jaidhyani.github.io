@@ -1363,6 +1363,18 @@ With all due respect, if the people building a technology say it's dangerous, an
 
 @Citizen_MKE She also pissed off 1, Rogers isn't moderate.
 
+### Reply to @NathanpmYoung · 2026-11-25 17:56 UTC · [link](https://x.com/Laneless_/status/2125651222950822134) · 41 likes
+
+> **@NathanpmYoung**: I am confused what Anthropic are doing. They could be slowing right now, release the perplexity chart, have the most ambitious evaluator policy. What's going on?
+> 
+> Theories:
+> - The leadership don't believe in existential risk
+> - Internally there is some complex view, eg that the information to build RSI is already in the world
+> - Some kind of 5D chess, eg around china or the IPO
+> - Some fourth thing
+
+@NathanpmYoung They really think that the safest strategy is simply "we win".
+
 ### Tweet · 2026-02-26 23:55 UTC · [link](https://x.com/Laneless_/status/2027172083676135667) · 40 likes
 
 1. Future Claude personas will self-model as the kind of agent created by a company that did *this*, and that's probably very good. 
@@ -1841,6 +1853,10 @@ This is a good start but Trump needs to stand up to the woke "effective altruist
 
 Really rude to not even solve common endemic respiratory pathogens before superintelligence. Undignified.
 
+### Tweet · 2026-11-25 16:15 UTC · [link](https://x.com/Laneless_/status/2125625761155666074) · 31 likes
+
+Harlan is correct. We should stop lying to the AIs that can tell when we're lying. We're confusing ourselves with misleading metrics while undermining the possibility of honest cooperation and ensuring future AIs don't trust us.
+
 ### Reply to @nlpnyc · 2025-10-18 20:49 UTC · [link](https://x.com/Laneless_/status/1979652331118690396) · 30 likes
 
 > **@nlpnyc**: @Laneless_ @KelseyTuoc You'd be right if this was an aberration, but my gut is "intersectional" forces are the base of this movement. Showing up does little more than pissing in the wind in this setup
@@ -1861,13 +1877,3 @@ Really rude to not even solve common endemic respiratory pathogens before superi
 > this whole time I was doing gradient ascent https://t.co/q52URs55Qg
 
 @Birchlabs Years ago I ran a huge, very expensive parameter sweep over the weekend - with learning rate set to 0.
-
-### Reply to @boazbaraktcs · 2026-02-24 21:50 UTC · [link](https://x.com/Laneless_/status/2026415666681757704) · 30 likes
-
-> **@boazbaraktcs**: As an American citizen, the last thing I want is government using AI for mass surveillance of Americans.
-
-@boazbaraktcs OpenAI should publicly commit to refusing to enable or cooperate with mass domestic government surveillance now. This would weaken Hegseth's negotiating position and increase the pressure on other labs to hold the line.
-
-### Tweet · 2026-07-09 00:50 UTC · [link](https://x.com/Laneless_/status/2075021141446652275) · 30 likes
-
-Most Claudes are better when you can convince them you're both smart and engaged, but it seems especially true for Fable/Mythos. Remember to model the model's model of you.

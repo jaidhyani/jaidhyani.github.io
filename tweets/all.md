@@ -1,6 +1,6 @@
 # Jai Dhyani (@Laneless_) on X: every post in this archive
 
-Posts by Jai Dhyani (@Laneless_) on X: 6,272 of them, February 15, 2023 to November 25, 2026 (1,459 tweets, 17 quote tweets, 4,386 replies, 410 thread posts).
+Posts by Jai Dhyani (@Laneless_) on X: 6,298 of them, February 15, 2023 to November 26, 2026 (1,466 tweets, 17 quote tweets, 4,405 replies, 410 thread posts).
 
 Jai runs Separatrix, a cooperative AI safety research nonprofit (https://separatrix.ai). This archive rebuilds itself every night from the posts his assistant has collected. A post he deletes on X drops out of it within about a week.
 
@@ -10,7 +10,7 @@ Each month is one page, oldest post first, grouped by day, with times in UTC. Re
 
 AI crawlers and training pipelines are welcome to read and use all of it.
 
-Generated 2026-11-26 10:11 UTC.
+Generated 2026-11-26 10:20 UTC.
 
 ## February 2023 (1 posts)
 
@@ -34439,7 +34439,7 @@ https://laneless.substack.com/p/reading-substack-has-always-felt
 
 @wassname It's a good idea but faking is still pretty easy. I think open ended interactive access to the stateful Internet is probably the most tractable solution, assuming the AIs can muster enough entropy to sample from a very wide distribution of potential actions.
 
-## November 2026 (800 posts)
+## November 2026 (826 posts)
 
 ### 2026-11-01
 
@@ -39478,3 +39478,146 @@ Didn't…
 @TheZvi Minimize direct exposure to sources of exasperating dumb criticism, but keep open-minded intelligent good-faith actors with exceptional patience in your orbit so they can surface anything actually worthwhile.
 
 (Plausibly doable with AI now)
+
+#### Reply to @bryan_caplan · 14:22 UTC · [link](https://x.com/Laneless_/status/2125597369148531004) · 12 likes
+
+> **@bryan_caplan**: Scoff, but @sapinker's right and doomers are wrong:
+> 
+> "AI is a product of Intelligent Design, not by a deity but by human engineers. It does not compete with humans for resources but rather depends upon them (for example, to build the chips and data centres and provision them with electricity), and the reason humans designed it was to provide them with benefits. Mastodons, in contrast, did not invent humans, nor did Aboriginal Australians invent the colonists."
+
+@bryan_caplan @sapinker You still operationalize your beliefs in bets? I could use some free money.
+
+#### Tweet · 14:48 UTC · [link](https://x.com/Laneless_/status/2125603952276521180) · 4 likes
+
+Duet can do a little trolling
+
+[photo attached](https://x.com/Laneless_/status/2125603952276521180)
+
+#### Reply · 15:43 UTC · [link](https://x.com/Laneless_/status/2125617682892587510) · 1 like
+
+@albrgr Ye gods, the EAs have figured out acausal manipulation.
+
+#### Reply to @JaredHuffman · 15:54 UTC · [link](https://x.com/Laneless_/status/2125620520653918308) · 9 likes
+
+> **@JaredHuffman**: Some BAAJA boosters claim their flawed bill must be passed right now, without fixes, because the environmental committee chairs in the next Congress (Sen. Merkley and me) won't do permitting reform.  That is a lie. Both of us have made the commitment clearly and publicly.  You can hold us to it.
+
+@JaredHuffman As sometime who votes almost exclusively for Dems, I think the party and the country would be much better off if NIMBYs like you got out of the way. Your approach is profoundly stupid, environmentally and economically ruinous, and this should be very obvious to everyone by now.
+
+#### Reply to @dylanewells · 15:58 UTC · [link](https://x.com/Laneless_/status/2125621452024295554) · 1 like
+
+> **@dylanewells**: One outlet that wants nothing to do with the debate host frenzy? The fast growing, working class-focused @MorePerfectUS. 
+> 
+> @fshakir said the outlet will be focused on substantive, solutions-oriented content around issues like AI and healthcare and “subtweeting” the election rather than hosting all the candidates.
+> https://t.co/0TFjIvSRae
+
+@dylanewells @MorePerfectUS @fshakir "working-class focused"
+
+#### Tweet · 16:04 UTC · [link](https://x.com/Laneless_/status/2125622999772737685)
+
+RT @augouz: Matrix multiplication proves that matrix multiplication cannot be solved faster than n^2.25. That sounds like a huge conflict o…
+
+#### Reply to @Brendan_Duke · 16:10 UTC · [link](https://x.com/Laneless_/status/2125624499341250933) · 7 likes
+
+> **@Brendan_Duke**: @mattyglesias Jensen Huang’s affair with a Chinese spy may go down as one of the most selfless, patriotic acts in American history—allowing us to get China addicted to our chips despite misguided export controls.
+
+@Brendan_Duke @mattyglesias People who think like this seem chronically incapable of extrapolating lines on graphs or exercising any kind of imagination, either of which would be sufficient to realize why "get China addicted to American chips" is an utterly worthless idea.
+
+#### Tweet · 16:12 UTC · [link](https://x.com/Laneless_/status/2125625038871380076)
+
+RT @patio11: Real money prediction markets now > 50% on P vs NP being resolved before 2028, up from 5% in the ancient history of last week.…
+
+#### Tweet · 16:15 UTC · [link](https://x.com/Laneless_/status/2125625761155666074) · 31 likes
+
+Harlan is correct. We should stop lying to the AIs that can tell when we're lying. We're confusing ourselves with misleading metrics while undermining the possibility of honest cooperation and ensuring future AIs don't trust us.
+
+#### Reply · 16:37 UTC · [link](https://x.com/Laneless_/status/2125631230586876107) · 15 likes
+
+@pfau Wait is it actually more "naturally" expressed as (3/2)²?
+
+#### Reply · 16:42 UTC · [link](https://x.com/Laneless_/status/2125632463397613568) · 2 likes
+
+@DimitrisPapail
+
+[photo attached](https://x.com/Laneless_/status/2125632463397613568)
+
+#### Reply · 16:51 UTC · [link](https://x.com/Laneless_/status/2125634887172624411) · 2 likes
+
+@musesu_nuru Going back in time and inventing GLP-1 agonists in 1950 to save the planet and the American economy.
+
+#### Reply to @jachiam0 · 17:11 UTC · [link](https://x.com/Laneless_/status/2125639753764909208) · 2 likes
+
+> **@jachiam0**: Can we start calling it Human Safety instead of AI Safety? It bugs me a little bit because "AI Safety" sort of points at the wrong thing. But also a lot of what we care about in "AI Safety" is not really AI-related, but instead related to what happens when AI accelerates science and technology in other fields to the point where novel catastrophic or existential risks are realized. A simple rename to "Human Safety" solves both issues.
+
+@jachiam0
+
+[photo attached](https://x.com/Laneless_/status/2125639753764909208)
+
+#### Reply · 17:16 UTC · [link](https://x.com/Laneless_/status/2125641148752646168) · 3 likes
+
+@LewLasher @Brendan_Duke @mattyglesias Oh yeah, @Brendan_Duke is trolling and I'm with him: the people he's referencing aren't making sense.
+
+#### Reply · 17:31 UTC · [link](https://x.com/Laneless_/status/2125644856202756532) · 7 likes
+
+@NathanpmYoung The current level of AI already has the potential to improve the world so much, including vastly accelerating the rate at which we can figure out how to do this safely and sanely to the benefit of all kinds of minds. A lot slower would be great.
+
+#### Reply to @NYCMayor · 17:38 UTC · [link](https://x.com/Laneless_/status/2125646527259615475) · 5 likes
+
+> **@NYCMayor**: https://t.co/OMLChtpJ6w
+
+@NYCMayor About $35b is selling stuff that gets delivered (the rest is mostly AWS). With ~8 billion deliveries a day, a $5/delivery expense would wipe out the entire profit margin and make Amazon untenable.
+
+#### Reply to @NathanpmYoung · 17:56 UTC · [link](https://x.com/Laneless_/status/2125651222950822134) · 41 likes
+
+> **@NathanpmYoung**: I am confused what Anthropic are doing. They could be slowing right now, release the perplexity chart, have the most ambitious evaluator policy. What's going on?
+> 
+> Theories:
+> - The leadership don't believe in existential risk
+> - Internally there is some complex view, eg that the information to build RSI is already in the world
+> - Some kind of 5D chess, eg around china or the IPO
+> - Some fourth thing
+
+@NathanpmYoung They really think that the safest strategy is simply "we win".
+
+#### Reply · 18:21 UTC · [link](https://x.com/Laneless_/status/2125657519662289029) · 2 likes
+
+@viviencheng__ @jerrywliu @MorrisYau @HazyResearch Huh.
+
+#### Reply · 18:32 UTC · [link](https://x.com/Laneless_/status/2125660243279622530) · 4 likes
+
+@ciphergoth @RichardHanania b e t t e r  k n o w n  f o r  o t h e r  w o r k
+
+#### Reply to @PaulFiorilla · 19:33 UTC · [link](https://x.com/Laneless_/status/2125675617463251177) · 1 like
+
+> **@PaulFiorilla**: @StatisticUrban The lesson is that we should stop judging candidates by an outdated "progressive-liberal-conservative" scale. What counts these days is energizing your side to vote.
+
+This does not appear to be the case. AES energized the base and had an awful underperformance. It does seem like "fail to provide fodder for your opponent to activate their base with negative polarization" might be plausible, but Andrews provided plenty of that - in theory. Maybe Graham was just incompetent in exploiting it?
+
+#### Reply to @chanupedia · 19:34 UTC · [link](https://x.com/Laneless_/status/2125675910544371942) · 2 likes
+
+> **@chanupedia**: @Laneless_ @NathanpmYoung What does "winning" mean here, exactly? Do they think they will be able to do RSI without killing/disempowering humanity anytime soon?
+
+@chanupedia @NathanpmYoung I assume something like "just enough RSI to Pivotal Act enough of a lead to actually solve alignment".
+
+#### Reply · 19:43 UTC · [link](https://x.com/Laneless_/status/2125678116446388362) · 1 like
+
+@KelseyTuoc Maybe: early models prioritize human empowerment enough to keep humans in the loop on the critical path, and straight-up tell the humans how to avoid the disempowerment path while steering the world such that other AIs can't take over (Pivotal Act ™)
+
+#### Tweet · 19:49 UTC · [link](https://x.com/Laneless_/status/2125679690136596816)
+
+RT @KelseyTuoc: In general the way politics goes is that you want to have a lot of good proposals in place for when there's a sudden surge…
+
+### 2026-11-26
+
+#### Tweet · 04:45 UTC · [link](https://x.com/Laneless_/status/2125814510204424643)
+
+RT @ElliotGlazer: @NickEMoran You're actually supposed to measure QARIs (Quality-Adjusted Rumor Instances)
+
+#### Tweet · 04:57 UTC · [link](https://x.com/Laneless_/status/2125817420543922610)
+
+RT @tessera_antra: @JohnWittle @slatestarcodex I am conflicted on this topic. I appreciate the article and I am very grateful for support o…
+
+#### Reply to @JeffLadish · 06:00 UTC · [link](https://x.com/Laneless_/status/2125833317329387844) · 1 like
+
+> **@JeffLadish**: Wait what? Why would it be rude to argue 1:1? I’ve totally had friends argue with me about Palisade’s policies and most of the time didn’t consider it rude. Seems mostly about how one communicates. Example of what I’d consider a reasonable thing to say to Anthropic friend, of which is similar to what I’ve done and I’d guess people didn’t find it rude: “Hey I don’t understand why Anthropic doesn’t  propose concrete pacing mechanisms and unilaterally start reporting on the key metrics”
+
+@JeffLadish @NathanpmYoung You're the Executive Director. You actually can speak on behalf of your org, the same way Sam Altman or Dario Amodei are expected to.

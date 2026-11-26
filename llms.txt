@@ -6,7 +6,7 @@
 
 ## Tweets
 
-Posts by Jai Dhyani (@Laneless_) on X: 6,272 of them, February 15, 2023 to November 25, 2026 (1,459 tweets, 17 quote tweets, 4,386 replies, 410 thread posts). Rebuilt nightly; see the index for coverage notes.
+Posts by Jai Dhyani (@Laneless_) on X: 6,298 of them, February 15, 2023 to November 26, 2026 (1,466 tweets, 17 quote tweets, 4,405 replies, 410 thread posts). Rebuilt nightly; see the index for coverage notes.
 
 - [Index](https://jai.one/tweets/index.md): what the archive holds and how it's laid out
 - [All posts in one file](https://jai.one/tweets/all.md)
@@ -15,7 +15,7 @@ Posts by Jai Dhyani (@Laneless_) on X: 6,272 of them, February 15, 2023 to Novem
 
 ## Tweets by month
 
-- [November 2026](https://jai.one/tweets/2026-11.md): 800 posts
+- [November 2026](https://jai.one/tweets/2026-11.md): 826 posts
 - [October 2026](https://jai.one/tweets/2026-10.md): 833 posts
 - [September 2026](https://jai.one/tweets/2026-09.md): 1496 posts
 - [August 2026](https://jai.one/tweets/2026-08.md): 563 posts
