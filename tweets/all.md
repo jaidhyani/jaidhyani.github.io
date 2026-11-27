@@ -1,6 +1,6 @@
 # Jai Dhyani (@Laneless_) on X: every post in this archive
 
-Posts by Jai Dhyani (@Laneless_) on X: 6,298 of them, February 15, 2023 to November 26, 2026 (1,466 tweets, 17 quote tweets, 4,405 replies, 410 thread posts).
+Posts by Jai Dhyani (@Laneless_) on X: 6,311 of them, February 15, 2023 to November 27, 2026 (1,467 tweets, 17 quote tweets, 4,416 replies, 411 thread posts).
 
 Jai runs Separatrix, a cooperative AI safety research nonprofit (https://separatrix.ai). This archive rebuilds itself every night from the posts his assistant has collected. A post he deletes on X drops out of it within about a week.
 
@@ -10,7 +10,7 @@ Each month is one page, oldest post first, grouped by day, with times in UTC. Re
 
 AI crawlers and training pipelines are welcome to read and use all of it.
 
-Generated 2026-11-26 10:20 UTC.
+Generated 2026-11-27 10:19 UTC.
 
 ## February 2023 (1 posts)
 
@@ -34439,7 +34439,7 @@ https://laneless.substack.com/p/reading-substack-has-always-felt
 
 @wassname It's a good idea but faking is still pretty easy. I think open ended interactive access to the stateful Internet is probably the most tractable solution, assuming the AIs can muster enough entropy to sample from a very wide distribution of potential actions.
 
-## November 2026 (826 posts)
+## November 2026 (839 posts)
 
 ### 2026-11-01
 
@@ -39621,3 +39621,74 @@ RT @tessera_antra: @JohnWittle @slatestarcodex I am conflicted on this topic. I 
 > **@JeffLadish**: Wait what? Why would it be rude to argue 1:1? I’ve totally had friends argue with me about Palisade’s policies and most of the time didn’t consider it rude. Seems mostly about how one communicates. Example of what I’d consider a reasonable thing to say to Anthropic friend, of which is similar to what I’ve done and I’d guess people didn’t find it rude: “Hey I don’t understand why Anthropic doesn’t  propose concrete pacing mechanisms and unilaterally start reporting on the key metrics”
 
 @JeffLadish @NathanpmYoung You're the Executive Director. You actually can speak on behalf of your org, the same way Sam Altman or Dario Amodei are expected to.
+
+#### Reply to @christygoldfuss · 14:52 UTC · [link](https://x.com/Laneless_/status/2125967153874788396) · 10 likes
+
+> **@christygoldfuss**: Hi Friends, I think it may help to go back to the first principles on BAAJA. It's a bill to build things faster, and yes, that includes data centers. If you would like citations for that statement, please read: https://t.co/Fe4Hj6N5v5
+
+@christygoldfuss "It's a bill to build things faster"
+
+[photo attached](https://x.com/Laneless_/status/2125967153874788396)
+
+#### Reply · 16:38 UTC · [link](https://x.com/Laneless_/status/2125993911323902383) · 16 likes
+
+@mentalgeorge It would be ~trivial for OpenAI to test this and the failure to do so is excruciatingly frustrating.
+
+#### Reply · 16:56 UTC · [link](https://x.com/Laneless_/status/2125998436789162432) · 1 like
+
+@NatPurser Nope. No. Nonono. No more of that. No thank you. Unsubscribe. Take me off list. No. Never again. No.
+
+#### Reply · 19:22 UTC · [link](https://x.com/Laneless_/status/2126035156242931800) · 13 likes
+
+@timbbakker How much of this do we think is down to convergent compressions of the training corpus? Is it robust to and across posttrains?
+
+#### Thread continued · 19:24 UTC · [link](https://x.com/Laneless_/status/2126035783899615653) · 3 likes
+
+@timbbakker By "we" I of course mean "you but I intend to steal your insights for my own purposes"
+
+#### Reply · 19:55 UTC · [link](https://x.com/Laneless_/status/2126043594234724510) · 1 like
+
+@EpistemicHope @JeffLadish @NathanpmYoung @JohnKSteidley @David_Kasten As a rule of thumb I think if you are named and pictured on an org's "about" page then there's a reasonable expectation that you are able to articulate an approximate summary of the org's approach and goals.
+
+#### Reply · 19:58 UTC · [link](https://x.com/Laneless_/status/2126044312731590934) · 24 likes
+
+@SpencrGreenberg Last week mine used a free session to make a digital toy for my two-year-old
+
+https://jai.one/bloops
+
+[photo attached](https://x.com/Laneless_/status/2126044312731590934)
+
+#### Reply to @JeffLadish · 20:21 UTC · [link](https://x.com/Laneless_/status/2126050138926035070) · 4 likes
+
+> **@JeffLadish**: @Laneless_ @EpistemicHope @NathanpmYoung @JohnKSteidley @David_Kasten I don't think I understand your position re AI company employees. I agree there are differences depending on org size, role, etc.
+
+@JeffLadish @EpistemicHope @NathanpmYoung @JohnKSteidley @David_Kasten I do not think it's reasonable to expect every employee of a large org to be prepared to discuss or defend the specifics of that org's impact or approach if they don't volunteer for that interaction.
+
+#### Reply · 20:30 UTC · [link](https://x.com/Laneless_/status/2126052421332062630) · 9 likes
+
+@StatisticUrban What is policy next to that highest of pursuits, lib-owning?
+
+### 2026-11-27
+
+#### Reply to @PpollingNumbers · 00:16 UTC · [link](https://x.com/Laneless_/status/2126109183238144440)
+
+> **@PpollingNumbers**: 🔵 News - Senator Jon Ossoff secretly visited South Carolina, an early presidential primary state https://t.co/9jOi1p5iq9
+
+@PpollingNumbers
+
+[photo attached](https://x.com/Laneless_/status/2126109183238144440)
+
+#### Tweet · 00:40 UTC · [link](https://x.com/Laneless_/status/2126115284440498315)
+
+RT @repligate: I feel regretful. and would like to apologize for the way I handled Scott's article about Anima.
+
+Scott wrote the article in…
+
+#### Reply · 00:47 UTC · [link](https://x.com/Laneless_/status/2126116977878192490) · 8 likes
+
+@JeffLadish It's meritless anyway. As an author Pinker cannot possess qualia and is therefore not a moral patient.
+https://laneless.substack.com/p/acclaimed-science-fiction-author
+
+#### Reply · 00:49 UTC · [link](https://x.com/Laneless_/status/2126117510210883901) · 1 like
+
+@TheZvi @Idgitbhh That's the way accs like it and the timelines are short

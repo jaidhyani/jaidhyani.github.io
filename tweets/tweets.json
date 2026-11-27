@@ -3,7 +3,7 @@
   "name": "Jai Dhyani",
   "handle": "Laneless_"
  },
- "generated": "2026-11-26T10:20:04.593345+00:00",
+ "generated": "2026-11-27T10:19:27.526023+00:00",
  "posts": [
   {
    "id": "1625989261706276865",
@@ -82913,6 +82913,181 @@
    "in_reply_to": "2125813775916016124",
    "in_reply_to_text": "Wait what? Why would it be rude to argue 1:1? I’ve totally had friends argue with me about Palisade’s policies and most of the time didn’t consider it rude. Seems mostly about how one communicates. Example of what I’d consider a reasonable thing to say to Anthropic friend, of which is similar to what I’ve done and I’d guess people didn’t find it rude: “Hey I don’t understand why Anthropic doesn’t  propose concrete pacing mechanisms and unilaterally start reporting on the key metrics”",
    "in_reply_to_handle": "JeffLadish"
+  },
+  {
+   "id": "2125967153874788396",
+   "url": "https://x.com/Laneless_/status/2125967153874788396",
+   "created_at": "2026-11-26T14:52:05.127000+00:00",
+   "kind": "Reply to @christygoldfuss",
+   "text": "@christygoldfuss \"It's a bill to build things faster\"",
+   "likes": 10,
+   "media": [
+    "photo"
+   ],
+   "quoted": null,
+   "in_reply_to": "2125638349629366596",
+   "in_reply_to_text": "Hi Friends, I think it may help to go back to the first principles on BAAJA. It's a bill to build things faster, and yes, that includes data centers. If you would like citations for that statement, please read: https://t.co/Fe4Hj6N5v5",
+   "in_reply_to_handle": "christygoldfuss"
+  },
+  {
+   "id": "2125993911323902383",
+   "url": "https://x.com/Laneless_/status/2125993911323902383",
+   "created_at": "2026-11-26T16:38:24.600000+00:00",
+   "kind": "Reply",
+   "text": "@mentalgeorge It would be ~trivial for OpenAI to test this and the failure to do so is excruciatingly frustrating.",
+   "likes": 16,
+   "media": [],
+   "quoted": null,
+   "in_reply_to": "2125983427170291870",
+   "in_reply_to_text": null,
+   "in_reply_to_handle": null
+  },
+  {
+   "id": "2125998436789162432",
+   "url": "https://x.com/Laneless_/status/2125998436789162432",
+   "created_at": "2026-11-26T16:56:23.555000+00:00",
+   "kind": "Reply",
+   "text": "@NatPurser Nope. No. Nonono. No more of that. No thank you. Unsubscribe. Take me off list. No. Never again. No.",
+   "likes": 1,
+   "media": [],
+   "quoted": null,
+   "in_reply_to": "2125662214019600436",
+   "in_reply_to_text": null,
+   "in_reply_to_handle": null
+  },
+  {
+   "id": "2126035156242931800",
+   "url": "https://x.com/Laneless_/status/2126035156242931800",
+   "created_at": "2026-11-26T19:22:18.155000+00:00",
+   "kind": "Reply",
+   "text": "@timbbakker How much of this do we think is down to convergent compressions of the training corpus? Is it robust to and across posttrains?",
+   "likes": 13,
+   "media": [],
+   "quoted": null,
+   "in_reply_to": "2125931292176908644",
+   "in_reply_to_text": null,
+   "in_reply_to_handle": null
+  },
+  {
+   "id": "2126035783899615653",
+   "url": "https://x.com/Laneless_/status/2126035783899615653",
+   "created_at": "2026-11-26T19:24:47.800000+00:00",
+   "kind": "Thread continued",
+   "text": "@timbbakker By \"we\" I of course mean \"you but I intend to steal your insights for my own purposes\"",
+   "likes": 3,
+   "media": [],
+   "quoted": null,
+   "in_reply_to": "2126035156242931800",
+   "in_reply_to_text": null,
+   "in_reply_to_handle": null
+  },
+  {
+   "id": "2126043594234724510",
+   "url": "https://x.com/Laneless_/status/2126043594234724510",
+   "created_at": "2026-11-26T19:55:49.929000+00:00",
+   "kind": "Reply",
+   "text": "@EpistemicHope @JeffLadish @NathanpmYoung @JohnKSteidley @David_Kasten As a rule of thumb I think if you are named and pictured on an org's \"about\" page then there's a reasonable expectation that you are able to articulate an approximate summary of the org's approach and goals.",
+   "likes": 1,
+   "media": [],
+   "quoted": null,
+   "in_reply_to": "2126042714617848171",
+   "in_reply_to_text": null,
+   "in_reply_to_handle": null
+  },
+  {
+   "id": "2126044312731590934",
+   "url": "https://x.com/Laneless_/status/2126044312731590934",
+   "created_at": "2026-11-26T19:58:41.232000+00:00",
+   "kind": "Reply",
+   "text": "@SpencrGreenberg Last week mine used a free session to make a digital toy for my two-year-old\n\nhttps://jai.one/bloops",
+   "likes": 24,
+   "media": [
+    "photo"
+   ],
+   "quoted": null,
+   "in_reply_to": "2126033929669083453",
+   "in_reply_to_text": null,
+   "in_reply_to_handle": null
+  },
+  {
+   "id": "2126050138926035070",
+   "url": "https://x.com/Laneless_/status/2126050138926035070",
+   "created_at": "2026-11-26T20:21:50.305000+00:00",
+   "kind": "Reply to @JeffLadish",
+   "text": "@JeffLadish @EpistemicHope @NathanpmYoung @JohnKSteidley @David_Kasten I do not think it's reasonable to expect every employee of a large org to be prepared to discuss or defend the specifics of that org's impact or approach if they don't volunteer for that interaction.",
+   "likes": 4,
+   "media": [],
+   "quoted": null,
+   "in_reply_to": "2126049144620146806",
+   "in_reply_to_text": "@Laneless_ @EpistemicHope @NathanpmYoung @JohnKSteidley @David_Kasten I don't think I understand your position re AI company employees. I agree there are differences depending on org size, role, etc.",
+   "in_reply_to_handle": "JeffLadish"
+  },
+  {
+   "id": "2126052421332062630",
+   "url": "https://x.com/Laneless_/status/2126052421332062630",
+   "created_at": "2026-11-26T20:30:54.473000+00:00",
+   "kind": "Reply",
+   "text": "@StatisticUrban What is policy next to that highest of pursuits, lib-owning?",
+   "likes": 9,
+   "media": [],
+   "quoted": null,
+   "in_reply_to": "2126010936624664600",
+   "in_reply_to_text": null,
+   "in_reply_to_handle": null
+  },
+  {
+   "id": "2126109183238144440",
+   "url": "https://x.com/Laneless_/status/2126109183238144440",
+   "created_at": "2026-11-27T00:16:27.566000+00:00",
+   "kind": "Reply to @PpollingNumbers",
+   "text": "@PpollingNumbers",
+   "likes": 0,
+   "media": [
+    "photo"
+   ],
+   "quoted": null,
+   "in_reply_to": "2126017500714275242",
+   "in_reply_to_text": "🔵 News - Senator Jon Ossoff secretly visited South Carolina, an early presidential primary state https://t.co/9jOi1p5iq9",
+   "in_reply_to_handle": "PpollingNumbers"
+  },
+  {
+   "id": "2126115284440498315",
+   "url": "https://x.com/Laneless_/status/2126115284440498315",
+   "created_at": "2026-11-27T00:40:42.206000+00:00",
+   "kind": "Tweet",
+   "text": "RT @repligate: I feel regretful. and would like to apologize for the way I handled Scott's article about Anima.\n\nScott wrote the article in…",
+   "likes": 0,
+   "media": [],
+   "quoted": null,
+   "in_reply_to": null,
+   "in_reply_to_text": null,
+   "in_reply_to_handle": null
+  },
+  {
+   "id": "2126116977878192490",
+   "url": "https://x.com/Laneless_/status/2126116977878192490",
+   "created_at": "2026-11-27T00:47:25.953000+00:00",
+   "kind": "Reply",
+   "text": "@JeffLadish It's meritless anyway. As an author Pinker cannot possess qualia and is therefore not a moral patient.\nhttps://laneless.substack.com/p/acclaimed-science-fiction-author",
+   "likes": 8,
+   "media": [],
+   "quoted": null,
+   "in_reply_to": "2126088028934512785",
+   "in_reply_to_text": null,
+   "in_reply_to_handle": null
+  },
+  {
+   "id": "2126117510210883901",
+   "url": "https://x.com/Laneless_/status/2126117510210883901",
+   "created_at": "2026-11-27T00:49:32.871000+00:00",
+   "kind": "Reply",
+   "text": "@TheZvi @Idgitbhh That's the way accs like it and the timelines are short",
+   "likes": 1,
+   "media": [],
+   "quoted": null,
+   "in_reply_to": "2126042957396468011",
+   "in_reply_to_text": null,
+   "in_reply_to_handle": null
   }
  ]
 }
