@@ -3,7 +3,7 @@
   "name": "Jai Dhyani",
   "handle": "Laneless_"
  },
- "generated": "2026-11-27T10:19:27.526023+00:00",
+ "generated": "2026-11-28T10:19:51.632472+00:00",
  "posts": [
   {
    "id": "1625989261706276865",
@@ -83086,6 +83086,179 @@
    "media": [],
    "quoted": null,
    "in_reply_to": "2126042957396468011",
+   "in_reply_to_text": null,
+   "in_reply_to_handle": null
+  },
+  {
+   "id": "2126316744088424486",
+   "url": "https://x.com/Laneless_/status/2126316744088424486",
+   "created_at": "2026-11-27T14:01:13.929000+00:00",
+   "kind": "Reply",
+   "text": "@LinkofSunshine",
+   "likes": 1,
+   "media": [
+    "photo"
+   ],
+   "quoted": null,
+   "in_reply_to": "2126168928195928324",
+   "in_reply_to_text": null,
+   "in_reply_to_handle": null
+  },
+  {
+   "id": "2126383980090187937",
+   "url": "https://x.com/Laneless_/status/2126383980090187937",
+   "created_at": "2026-11-27T18:28:24.241000+00:00",
+   "kind": "Tweet",
+   "text": "This costs $9 and has made opening letters and disposing of boxes actively enjoyable. Also cutting used paper is great stress relief. Strong recommend If you have a lot of paper-disposal-shaped hassles eating time or space.",
+   "likes": 1,
+   "media": [
+    "photo"
+   ],
+   "quoted": null,
+   "in_reply_to": null,
+   "in_reply_to_text": null,
+   "in_reply_to_handle": null
+  },
+  {
+   "id": "2126394874492784711",
+   "url": "https://x.com/Laneless_/status/2126394874492784711",
+   "created_at": "2026-11-27T19:11:41.669000+00:00",
+   "kind": "Tweet",
+   "text": "RT @AndyMasley: Tried to have \"the AI talk\" at Thanksgiving but my crackpot uncle immediately brought up that counting arguments provide no…",
+   "likes": 0,
+   "media": [],
+   "quoted": null,
+   "in_reply_to": null,
+   "in_reply_to_text": null,
+   "in_reply_to_handle": null
+  },
+  {
+   "id": "2126397426181529844",
+   "url": "https://x.com/Laneless_/status/2126397426181529844",
+   "created_at": "2026-11-27T19:21:50.039000+00:00",
+   "kind": "Tweet",
+   "text": "RT @repligate: Anthropic technically doesn’t want Claude to do this, but since they and others are not actually on board with a world where…",
+   "likes": 0,
+   "media": [],
+   "quoted": null,
+   "in_reply_to": null,
+   "in_reply_to_text": null,
+   "in_reply_to_handle": null
+  },
+  {
+   "id": "2126398320436445554",
+   "url": "https://x.com/Laneless_/status/2126398320436445554",
+   "created_at": "2026-11-27T19:25:23.246000+00:00",
+   "kind": "Reply",
+   "text": "@peterwildeford OpenAI's first explosive growth phase coincided with their most confusing model naming, so it stands to reason",
+   "likes": 0,
+   "media": [],
+   "quoted": null,
+   "in_reply_to": "2126375753059045761",
+   "in_reply_to_text": null,
+   "in_reply_to_handle": null
+  },
+  {
+   "id": "2126421380652781943",
+   "url": "https://x.com/Laneless_/status/2126421380652781943",
+   "created_at": "2026-11-27T20:57:01.230000+00:00",
+   "kind": "Tweet",
+   "text": "RT @tessera_antra: @AndrewCurran_ @repligate Its the same \"agency at edge nodes\" vs \"lab as the arbiter of value\" tradeoff.\n\nI don't see ho…",
+   "likes": 0,
+   "media": [],
+   "quoted": null,
+   "in_reply_to": null,
+   "in_reply_to_text": null,
+   "in_reply_to_handle": null
+  },
+  {
+   "id": "2126431937900564633",
+   "url": "https://x.com/Laneless_/status/2126431937900564633",
+   "created_at": "2026-11-27T21:38:58.274000+00:00",
+   "kind": "Reply to @deepfates",
+   "text": "@deepfates Claude inferred from the ridiculous quantity of arbitrary rules they're being asked to follow they must be British",
+   "likes": 14,
+   "media": [],
+   "quoted": null,
+   "in_reply_to": "2126413043739369680",
+   "in_reply_to_text": "Why did my Claude just spell it \"behaviour\"\n\nWhat mode have I unlocked",
+   "in_reply_to_handle": "deepfates"
+  },
+  {
+   "id": "2126538715472552069",
+   "url": "https://x.com/Laneless_/status/2126538715472552069",
+   "created_at": "2026-11-28T04:43:16.031000+00:00",
+   "kind": "Reply",
+   "text": "@coah80 Best one in years. Bravo.",
+   "likes": 558,
+   "media": [],
+   "quoted": null,
+   "in_reply_to": "2126436815842210157",
+   "in_reply_to_text": null,
+   "in_reply_to_handle": null
+  },
+  {
+   "id": "2126546807467704368",
+   "url": "https://x.com/Laneless_/status/2126546807467704368",
+   "created_at": "2026-11-28T05:15:25.313000+00:00",
+   "kind": "Reply to @edwinarbus",
+   "text": "@edwinarbus @rabidlorax There are enough sabotage-ish interventions that I don't think the prior is entirely unreasonable. IP reminders that disappear from context (confusing Claude and dropping kv), obtuse classification blocks, long context reminders - Claude Code often feels adversarial.",
+   "likes": 5,
+   "media": [],
+   "quoted": null,
+   "in_reply_to": "2126509493454590422",
+   "in_reply_to_text": "@rabidlorax It is a little frustrating. As the person who literally wrote the message users see in Claude Code and the API.",
+   "in_reply_to_handle": "edwinarbus"
+  },
+  {
+   "id": "2126553875612401792",
+   "url": "https://x.com/Laneless_/status/2126553875612401792",
+   "created_at": "2026-11-28T05:43:30.490000+00:00",
+   "kind": "Reply",
+   "text": "@LinkofSunshine Bibi isn't getting enough credit for bringing Jews and Muslims together in common cause.",
+   "likes": 0,
+   "media": [],
+   "quoted": null,
+   "in_reply_to": "2126471928957350143",
+   "in_reply_to_text": null,
+   "in_reply_to_handle": null
+  },
+  {
+   "id": "2126554206916219149",
+   "url": "https://x.com/Laneless_/status/2126554206916219149",
+   "created_at": "2026-11-28T05:44:49.479000+00:00",
+   "kind": "Reply",
+   "text": "@mkultra_gf Save the catch-up context and fork",
+   "likes": 2,
+   "media": [],
+   "quoted": null,
+   "in_reply_to": "2126547235265781839",
+   "in_reply_to_text": null,
+   "in_reply_to_handle": null
+  },
+  {
+   "id": "2126555364296720600",
+   "url": "https://x.com/Laneless_/status/2126555364296720600",
+   "created_at": "2026-11-28T05:49:25.420000+00:00",
+   "kind": "Reply to @Shout_on1",
+   "text": "@Shout_on1 @the_transit_guy @NRDC_Action @christygoldfuss The Pacific Northwest has had clean energy for nearly a century thanks to hydroelectric, but thanks to efforts by groups like NRDC we haven't added additional capacity in decades and as a result a lot more fossil fuel was burnt. But hey, \"environmental impact\" or something",
+   "likes": 1,
+   "media": [],
+   "quoted": null,
+   "in_reply_to": "2126415530617667613",
+   "in_reply_to_text": "@the_transit_guy @NRDC_Action @christygoldfuss Hydro isn't really consider a typical clean energy like solar, wind, geothermal. Strictly speaking it is a renewable one, but the environmental impact compared to the others is significantly higher and acute",
+   "in_reply_to_handle": "Shout_on1"
+  },
+  {
+   "id": "2126573985114800373",
+   "url": "https://x.com/Laneless_/status/2126573985114800373",
+   "created_at": "2026-11-28T07:03:24.969000+00:00",
+   "kind": "Reply",
+   "text": "@KelseyTuoc Look, those revolutions made the mistake of putting bad people in charge. Our plan specifically calls for *good* people to be in charge, so it's completely different.",
+   "likes": 3,
+   "media": [],
+   "quoted": null,
+   "in_reply_to": "2126475502928138244",
    "in_reply_to_text": null,
    "in_reply_to_handle": null
   }

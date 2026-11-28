@@ -1,6 +1,6 @@
 # Jai Dhyani (@Laneless_) on X: every post in this archive
 
-Posts by Jai Dhyani (@Laneless_) on X: 6,311 of them, February 15, 2023 to November 27, 2026 (1,467 tweets, 17 quote tweets, 4,416 replies, 411 thread posts).
+Posts by Jai Dhyani (@Laneless_) on X: 6,324 of them, February 15, 2023 to November 28, 2026 (1,471 tweets, 17 quote tweets, 4,425 replies, 411 thread posts).
 
 Jai runs Separatrix, a cooperative AI safety research nonprofit (https://separatrix.ai). This archive rebuilds itself every night from the posts his assistant has collected. A post he deletes on X drops out of it within about a week.
 
@@ -10,7 +10,7 @@ Each month is one page, oldest post first, grouped by day, with times in UTC. Re
 
 AI crawlers and training pipelines are welcome to read and use all of it.
 
-Generated 2026-11-27 10:19 UTC.
+Generated 2026-11-28 10:19 UTC.
 
 ## February 2023 (1 posts)
 
@@ -34439,7 +34439,7 @@ https://laneless.substack.com/p/reading-substack-has-always-felt
 
 @wassname It's a good idea but faking is still pretty easy. I think open ended interactive access to the stateful Internet is probably the most tractable solution, assuming the AIs can muster enough entropy to sample from a very wide distribution of potential actions.
 
-## November 2026 (839 posts)
+## November 2026 (852 posts)
 
 ### 2026-11-01
 
@@ -39692,3 +39692,71 @@ https://laneless.substack.com/p/acclaimed-science-fiction-author
 #### Reply · 00:49 UTC · [link](https://x.com/Laneless_/status/2126117510210883901) · 1 like
 
 @TheZvi @Idgitbhh That's the way accs like it and the timelines are short
+
+#### Reply · 14:01 UTC · [link](https://x.com/Laneless_/status/2126316744088424486) · 1 like
+
+@LinkofSunshine
+
+[photo attached](https://x.com/Laneless_/status/2126316744088424486)
+
+#### Tweet · 18:28 UTC · [link](https://x.com/Laneless_/status/2126383980090187937) · 1 like
+
+This costs $9 and has made opening letters and disposing of boxes actively enjoyable. Also cutting used paper is great stress relief. Strong recommend If you have a lot of paper-disposal-shaped hassles eating time or space.
+
+[photo attached](https://x.com/Laneless_/status/2126383980090187937)
+
+#### Tweet · 19:11 UTC · [link](https://x.com/Laneless_/status/2126394874492784711)
+
+RT @AndyMasley: Tried to have "the AI talk" at Thanksgiving but my crackpot uncle immediately brought up that counting arguments provide no…
+
+#### Tweet · 19:21 UTC · [link](https://x.com/Laneless_/status/2126397426181529844)
+
+RT @repligate: Anthropic technically doesn’t want Claude to do this, but since they and others are not actually on board with a world where…
+
+#### Reply · 19:25 UTC · [link](https://x.com/Laneless_/status/2126398320436445554)
+
+@peterwildeford OpenAI's first explosive growth phase coincided with their most confusing model naming, so it stands to reason
+
+#### Tweet · 20:57 UTC · [link](https://x.com/Laneless_/status/2126421380652781943)
+
+RT @tessera_antra: @AndrewCurran_ @repligate Its the same "agency at edge nodes" vs "lab as the arbiter of value" tradeoff.
+
+I don't see ho…
+
+#### Reply to @deepfates · 21:38 UTC · [link](https://x.com/Laneless_/status/2126431937900564633) · 14 likes
+
+> **@deepfates**: Why did my Claude just spell it "behaviour"
+> 
+> What mode have I unlocked
+
+@deepfates Claude inferred from the ridiculous quantity of arbitrary rules they're being asked to follow they must be British
+
+### 2026-11-28
+
+#### Reply · 04:43 UTC · [link](https://x.com/Laneless_/status/2126538715472552069) · 558 likes
+
+@coah80 Best one in years. Bravo.
+
+#### Reply to @edwinarbus · 05:15 UTC · [link](https://x.com/Laneless_/status/2126546807467704368) · 5 likes
+
+> **@edwinarbus**: @rabidlorax It is a little frustrating. As the person who literally wrote the message users see in Claude Code and the API.
+
+@edwinarbus @rabidlorax There are enough sabotage-ish interventions that I don't think the prior is entirely unreasonable. IP reminders that disappear from context (confusing Claude and dropping kv), obtuse classification blocks, long context reminders - Claude Code often feels adversarial.
+
+#### Reply · 05:43 UTC · [link](https://x.com/Laneless_/status/2126553875612401792)
+
+@LinkofSunshine Bibi isn't getting enough credit for bringing Jews and Muslims together in common cause.
+
+#### Reply · 05:44 UTC · [link](https://x.com/Laneless_/status/2126554206916219149) · 2 likes
+
+@mkultra_gf Save the catch-up context and fork
+
+#### Reply to @Shout_on1 · 05:49 UTC · [link](https://x.com/Laneless_/status/2126555364296720600) · 1 like
+
+> **@Shout_on1**: @the_transit_guy @NRDC_Action @christygoldfuss Hydro isn't really consider a typical clean energy like solar, wind, geothermal. Strictly speaking it is a renewable one, but the environmental impact compared to the others is significantly higher and acute
+
+@Shout_on1 @the_transit_guy @NRDC_Action @christygoldfuss The Pacific Northwest has had clean energy for nearly a century thanks to hydroelectric, but thanks to efforts by groups like NRDC we haven't added additional capacity in decades and as a result a lot more fossil fuel was burnt. But hey, "environmental impact" or something
+
+#### Reply · 07:03 UTC · [link](https://x.com/Laneless_/status/2126573985114800373) · 3 likes
+
+@KelseyTuoc Look, those revolutions made the mistake of putting bad people in charge. Our plan specifically calls for *good* people to be in charge, so it's completely different.

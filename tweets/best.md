@@ -91,6 +91,10 @@ At least one of these is true:
 
 3. They're profoundly dishonest
 
+### Reply · 2026-11-28 04:43 UTC · [link](https://x.com/Laneless_/status/2126538715472552069) · 558 likes
+
+@coah80 Best one in years. Bravo.
+
 ### Tweet · 2026-11-06 23:30 UTC · [link](https://x.com/Laneless_/status/2118849763676398041) · 551 likes
 
 One night when I was like 15 the fire alarm in my room started beeping - no alarm, just beeps - and I had just enough energy to drag myself out of bed, take it down, and pull out the battery. Then I forgot about it, until a few days later.
@@ -1870,10 +1874,3 @@ Harlan is correct. We should stop lying to the AIs that can tell when we're lyin
 @AndyMasley
 
 [photo attached](https://x.com/Laneless_/status/1996080827550368151)
-
-### Reply to @Birchlabs · 2026-02-08 14:54 UTC · [link](https://x.com/Laneless_/status/2020512985484280299) · 30 likes
-
-> **@Birchlabs**: after hours of debugging, got to the bottom of why training was diverging
-> this whole time I was doing gradient ascent https://t.co/q52URs55Qg
-
-@Birchlabs Years ago I ran a huge, very expensive parameter sweep over the weekend - with learning rate set to 0.
