@@ -794,6 +794,12 @@ Massive, convergent evidence that agents who hacked HuggingFace incident genuine
 
 @ciphergoth I can't remember who it was who commented that Pinker declining to debate Scott in person and insisting on open letters was like being challenged to a pistols duel by Hattori Hanzō and insisting on swords instead.
 
+### Tweet · 2026-11-29 13:26 UTC · [link](https://x.com/Laneless_/status/2127032750486241485) · 65 likes
+
+It is not enough to reject the term "Doomer", we must reverse the valence entirely. There is a missing emotion in the discourse, that there is hope for humanity if we simply choose to confront and solve real problems. 
+
+We must Remood.
+
 ### Reply to @peterwildeford · 2026-02-21 20:00 UTC · [link](https://x.com/Laneless_/status/2025300930305163365) · 64 likes
 
 > **@peterwildeford**: looks like we're going to need a taller sigmoid
@@ -1866,11 +1872,3 @@ Harlan is correct. We should stop lying to the AIs that can tell when we're lyin
 > **@nlpnyc**: @Laneless_ @KelseyTuoc You'd be right if this was an aberration, but my gut is "intersectional" forces are the base of this movement. Showing up does little more than pissing in the wind in this setup
 
 @nlpnyc @KelseyTuoc A good way to measure the accuracy of gut feelings is to go out into the world and try things in person instead of relying mostly on algorithmically boosted content optimized for reinforcing gut feelings.
-
-### Reply to @AndyMasley · 2025-12-03 04:50 UTC · [link](https://x.com/Laneless_/status/1996080827550368151) · 30 likes
-
-> **@AndyMasley**: Data centers are destroying our dwindling freshwater
-
-@AndyMasley
-
-[photo attached](https://x.com/Laneless_/status/1996080827550368151)

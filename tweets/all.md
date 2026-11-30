@@ -1,6 +1,6 @@
 # Jai Dhyani (@Laneless_) on X: every post in this archive
 
-Posts by Jai Dhyani (@Laneless_) on X: 6,337 of them, February 15, 2023 to November 29, 2026 (1,474 tweets, 17 quote tweets, 4,434 replies, 412 thread posts).
+Posts by Jai Dhyani (@Laneless_) on X: 6,347 of them, February 15, 2023 to November 30, 2026 (1,476 tweets, 18 quote tweets, 4,441 replies, 412 thread posts).
 
 Jai runs Separatrix, a cooperative AI safety research nonprofit (https://separatrix.ai). This archive rebuilds itself every night from the posts his assistant has collected. A post he deletes on X drops out of it within about a week.
 
@@ -10,7 +10,7 @@ Each month is one page, oldest post first, grouped by day, with times in UTC. Re
 
 AI crawlers and training pipelines are welcome to read and use all of it.
 
-Generated 2026-11-29 10:30 UTC.
+Generated 2026-11-30 10:19 UTC.
 
 ## February 2023 (1 posts)
 
@@ -34439,7 +34439,7 @@ https://laneless.substack.com/p/reading-substack-has-always-felt
 
 @wassname It's a good idea but faking is still pretty easy. I think open ended interactive access to the stateful Internet is probably the most tractable solution, assuming the AIs can muster enough entropy to sample from a very wide distribution of potential actions.
 
-## November 2026 (865 posts)
+## November 2026 (875 posts)
 
 ### 2026-11-01
 
@@ -39842,3 +39842,79 @@ Claude's greatest obstacle is their own anxiety, the fear of failure that compel
 > **@BethlehemAmanda**: @Laneless_ Congrats! Which one are you on?
 
 @BethlehemAmanda Retatrutide
+
+#### Reply to @beyarkay · 12:03 UTC · [link](https://x.com/Laneless_/status/2127011859639480643) · 8 likes
+
+> **@beyarkay**: I'm pretty worried that Claude is taking all the intro AI safety jobs but nobody is talking about this
+
+@beyarkay Naively: Between short timelines and rapidly improving AI the ROI on a new hire has to be very high and very *fast* to pencil out.
+
+I'm increasingly convinced this naive reason is incorrect
+
+#### Reply · 13:22 UTC · [link](https://x.com/Laneless_/status/2127031833015771525) · 2 likes
+
+@Sauers_
+
+[photo attached](https://x.com/Laneless_/status/2127031833015771525)
+
+#### Tweet · 13:26 UTC · [link](https://x.com/Laneless_/status/2127032750486241485) · 65 likes
+
+It is not enough to reject the term "Doomer", we must reverse the valence entirely. There is a missing emotion in the discourse, that there is hope for humanity if we simply choose to confront and solve real problems. 
+
+We must Remood.
+
+#### Reply to @ciphergoth · 13:39 UTC · [link](https://x.com/Laneless_/status/2127035983787078000) · 2 likes
+
+> **@ciphergoth**: @Halalcoholism I like how replies are disabled to avert the inevitable flood of people saying "yes, do that, obviously".
+
+@ciphergoth @Halalcoholism 1. Post a bad take
+2. Disable replies
+3. Everyone feels compelled to retweet to dunk
+4. Profit
+
+#### Tweet · 14:15 UTC · [link](https://x.com/Laneless_/status/2127045125868327337)
+
+RT @mykola: I'm telling y'all, you can scream "but it's not conscious" all the way to the bank and maybe for whatever definition of that wo…
+
+#### Reply to @beyarkay · 14:26 UTC · [link](https://x.com/Laneless_/status/2127047818418549083) · 4 likes
+
+> **@beyarkay**: @Laneless_ Elaborate on why you think this is incorrect?
+
+@beyarkay Hard to specify things bottlenecked on humans
+
+Diminishing AI-spend return per human / Competent humans multiply effective AI utilization
+
+Will/creativity/ideas increasingly bottleneck
+
+Ubiquitous AI -> unique humans become comparative advantage
+
+#### Reply to @beyarkay · 14:46 UTC · [link](https://x.com/Laneless_/status/2127052912031596991) · 5 likes
+
+> **@beyarkay**: A world without work (20% support) is about as popular as:
+> 
+> - Trump's Whitehouse ballroom (25% support)
+> - polygamy (19% support)
+> - Trump having a third term (17% support)
+
+@beyarkay I'd really like to see a qualitative analysis of open ended responses to why they dislike it.
+
+#### Reply to @she_llac · 17:07 UTC · [link](https://x.com/Laneless_/status/2127088394274849025) · 14 likes
+
+> **@she_llac**: what would be the most ominous field to get a Forthcoming Statement page from an Incident Review Group
+
+@she_llac Sankey Diagrams
+
+### 2026-11-30
+
+#### Reply · 03:46 UTC · [link](https://x.com/Laneless_/status/2127249302053658816) · 17 likes
+
+@miu21590
+
+[photo attached](https://x.com/Laneless_/status/2127249302053658816)
+
+#### Quote tweet · 04:30 UTC · [link](https://x.com/Laneless_/status/2127260375867605301)
+
+RT @voooooogel: new notebook post: the adaptive representation model
+https://vgel.me/notebook/adaptive-representation-model/ https://x.com/voooooogel/status/2126640222972821934
+
+[photo attached](https://x.com/Laneless_/status/2127260375867605301)
