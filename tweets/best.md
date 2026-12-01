@@ -1522,6 +1522,14 @@ I don't think this is accurate? US Intelligence clearly knew about this a long t
 
 I think it would be more accurate to say that the government actively disregarded the NSA, but were sufficiently incompetent that the information leaked anyway.
 
+### Reply to @NicoPortuondo · 2026-11-30 20:09 UTC · [link](https://x.com/Laneless_/status/2127496661694058895) · 38 likes
+
+> **@NicoPortuondo**: @JaredHuffman says Dems who vote for or abstain from a procedural vote on Senate permitting reform bill (BAAJA) to ensure a final vote proceeds would have a "black mark" on their record.
+> 
+> "It’s really hard to overstate just how radioactive that would be," he told me.
+
+@NicoPortuondo @JaredHuffman I will donate to any Democratic incumbent who votes for BAAJA and subsequently faces a formidable anti-BAAJA primary challenge, even if that's not the focus of the primary.
+
 ### Reply to @TheSportsminn · 2026-02-02 00:41 UTC · [link](https://x.com/Laneless_/status/2018123846927429765) · 37 likes
 
 > **@TheSportsminn**: @allenanalysis I don't get the point of this or how this helps anything?
@@ -1866,9 +1874,3 @@ Really rude to not even solve common endemic respiratory pathogens before superi
 ### Tweet · 2026-11-25 16:15 UTC · [link](https://x.com/Laneless_/status/2125625761155666074) · 31 likes
 
 Harlan is correct. We should stop lying to the AIs that can tell when we're lying. We're confusing ourselves with misleading metrics while undermining the possibility of honest cooperation and ensuring future AIs don't trust us.
-
-### Reply to @nlpnyc · 2025-10-18 20:49 UTC · [link](https://x.com/Laneless_/status/1979652331118690396) · 30 likes
-
-> **@nlpnyc**: @Laneless_ @KelseyTuoc You'd be right if this was an aberration, but my gut is "intersectional" forces are the base of this movement. Showing up does little more than pissing in the wind in this setup
-
-@nlpnyc @KelseyTuoc A good way to measure the accuracy of gut feelings is to go out into the world and try things in person instead of relying mostly on algorithmically boosted content optimized for reinforcing gut feelings.
