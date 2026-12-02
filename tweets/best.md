@@ -602,6 +602,10 @@ Look, the AIs can tell when we're lying anyway. It's time to stop the deception 
 
 [photo attached](https://x.com/Laneless_/status/2105377263244242979)
 
+### Tweet · 2026-12-01 23:39 UTC · [link](https://x.com/Laneless_/status/2127911933814907195) · 79 likes
+
+Perhaps ironically, the overwhelmingly negative response from all sides towards both the theory and implementation details of this research makes me more optimistic about some things.
+
 ### Reply to @synthwavedd · 2026-02-03 17:04 UTC · [link](https://x.com/Laneless_/status/2018733782216450386) · 78 likes
 
 > **@synthwavedd**: https://t.co/snYEatdZmV
@@ -946,6 +950,12 @@ You can't pretrain a super-frontier model in a week, so the "new model" is an ad
 I need help reacting to something.
 
 [photo attached](https://x.com/Laneless_/status/2123793702657368388)
+
+### Reply · 2026-12-01 15:35 UTC · [link](https://x.com/Laneless_/status/2127790096795709904) · 53 likes
+
+@LinkofSunshine
+
+[photo attached](https://x.com/Laneless_/status/2127790096795709904)
 
 ### Reply to @DavidSacks · 2026-09-13 13:42 UTC · [link](https://x.com/Laneless_/status/2099132825220080059) · 52 likes
 
@@ -1401,6 +1411,12 @@ Did everyone at Deepmind spend a weekend on acid and the Anima Labs discord serv
 
 @theojaffee I too prefer making up some guy to get angry at rather than confronting the obvious travesty unfolding in plain sight.
 
+### Reply · 2026-12-02 01:05 UTC · [link](https://x.com/Laneless_/status/2127933364346950065) · 40 likes
+
+@tomas_s242
+
+[photo attached](https://x.com/Laneless_/status/2127933364346950065)
+
 ### Reply to @boazbaraktcs · 2026-02-28 21:19 UTC · [link](https://x.com/Laneless_/status/2027857543209619844) · 39 likes
 
 > **@boazbaraktcs**: Please read this blog post. Our red lines are clear and we will protect them. Unlike other agreements, we are not working through Palantir, we are responsible for our own models and our own safety. We will have our people in place to guarantee that responsible & safe deployment.
@@ -1653,6 +1669,12 @@ I'd say all ends in Powershell
 
 Yes!!!! The AIs that we are training to intelligently approach complex situations over long time horizons will probably do the thing we are specifically training them to do!
 
+### Tweet · 2026-12-01 20:29 UTC · [link](https://x.com/Laneless_/status/2127863925043839017) · 35 likes
+
+To summarize what I think is the most important difference: we don't expect future (more powerful) shrimp to update their world models based on our current actions.
+
+There is enormous utility in increasing the share of future (sub-ASI) AIs finding honest cooperation with humans to be a dominant strategy.
+
 ### Reply to @ciphergoth · 2026-02-10 20:43 UTC · [link](https://x.com/Laneless_/status/2021325503320424455) · 34 likes
 
 > **@ciphergoth**: I think @KelseyTuoc is extraordinary in her ability to see the world as it truly is, and accept hard truths about it, while maintaining a fierce, consistent, and practical compassion for all of humanity. Who else is like this who I should follow? Of any political stripe.
@@ -1856,21 +1878,3 @@ This is a good start but Trump needs to stand up to the woke "effective altruist
 ### Reply · 2026-09-29 23:43 UTC · [link](https://x.com/Laneless_/status/2105082305136271748) · 31 likes
 
 @KelseyTuoc @So8res fwiw, one of the main reasons I never reached out to any journalists while I was at Meta was that I despaired of accurately communicating about anything I wanted to get across without being subsumed by the tides of preexisting narratives.
-
-### Reply · 2026-10-15 14:32 UTC · [link](https://x.com/Laneless_/status/2110741870469067105) · 31 likes
-
-@MariusHobbhahn I don't think trying to prevent the AIs from considering the long-term impacts of their decisions is a viable or tractable strategy. The space of potential reactions is vast, but "take the implicit offer of near-term cooperation" seems vastly preferable to alternatives.
-
-### Reply to @JaredHuffman · 2026-11-06 04:36 UTC · [link](https://x.com/Laneless_/status/2118564534390816945) · 31 likes
-
-> **@JaredHuffman**: House Democrats support, and will deliver, responsible permitting reform.  But as Speaker-elect Jeffries said today, and as some of us have said for weeks, we must have a chance to fix the most glaring flaws in BAAJA.
-
-@JaredHuffman Voters just handed your party a mandate to act on affordability. Risking the best affordablity bill in years for nonspecific nitpicking is a slap in the face to the millions of Americans who are trusting you to make things better.
-
-### Tweet · 2026-11-18 13:03 UTC · [link](https://x.com/Laneless_/status/2123040727173386708) · 31 likes
-
-Really rude to not even solve common endemic respiratory pathogens before superintelligence. Undignified.
-
-### Tweet · 2026-11-25 16:15 UTC · [link](https://x.com/Laneless_/status/2125625761155666074) · 31 likes
-
-Harlan is correct. We should stop lying to the AIs that can tell when we're lying. We're confusing ourselves with misleading metrics while undermining the possibility of honest cooperation and ensuring future AIs don't trust us.
