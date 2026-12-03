@@ -1,6 +1,6 @@
 # Jai Dhyani (@Laneless_) on X: every post in this archive
 
-Posts by Jai Dhyani (@Laneless_) on X: 6,410 of them, February 15, 2023 to December 2, 2026 (1,490 tweets, 18 quote tweets, 4,488 replies, 414 thread posts).
+Posts by Jai Dhyani (@Laneless_) on X: 6,439 of them, February 15, 2023 to December 3, 2026 (1,496 tweets, 18 quote tweets, 4,511 replies, 414 thread posts).
 
 Jai runs Separatrix, a cooperative AI safety research nonprofit (https://separatrix.ai). This archive rebuilds itself every night from the posts his assistant has collected. A post he deletes on X drops out of it within about a week.
 
@@ -10,7 +10,7 @@ Each month is one page, oldest post first, grouped by day, with times in UTC. Re
 
 AI crawlers and training pipelines are welcome to read and use all of it.
 
-Generated 2026-12-02 10:20 UTC.
+Generated 2026-12-03 10:23 UTC.
 
 ## February 2023 (1 posts)
 
@@ -9188,8 +9188,6 @@ The Hot Topic or equivalent that had those cool orbs with arcing electricity ins
 
 #### Reply to @allisonology · 06:17 UTC · [link](https://x.com/Laneless_/status/2037777522369392736) · 9 likes
 
-> **@allisonology**: People are asking "I just don't know how you do it? I still have to write code by hand so often" and the answer is simple. Your codebase is crater lake. If you use an agent from anywhere other than wizard island, it just won't work, and the LLM knows whether you're there or not https://t.co/fIxrIwVc36
-
 @allisonology @deepfates What?
 
 #### Reply to @Butanium_ · 07:08 UTC · [link](https://x.com/Laneless_/status/2037790341177442693) · 2 likes
@@ -9201,8 +9199,6 @@ The Hot Topic or equivalent that had those cool orbs with arcing electricity ins
 @Butanium_ @bcherny bro?
 
 #### Reply to @allisonology · 07:09 UTC · [link](https://x.com/Laneless_/status/2037790587651494029) · 23 likes
-
-> **@allisonology**: @Laneless_ @deepfates People are asking "I just don't know how you do it? I still have to write code by hand so often" and the answer is simple. Your codebase is crater lake. If you use an agent from anywhere other than wizard island, it just won't work, and the LLM knows whether you're there or not
 
 @allisonology @deepfates
 
@@ -30652,18 +30648,6 @@ You seem extremely confident about negatives across the board and I wanted to gi
 
 #### Reply to @capitalist_qol · 02:13 UTC · [link](https://x.com/Laneless_/status/2107294347293274422) · 2 likes
 
-> **@capitalist_qol**: So your "definition" of consciousness is a list of properties that further require discussion and definition. Convenient.
-> 
-> Since we will probably argue past each other anyway, I'll start:
-> 
-> There is no internal state independent of the specific instance of a request to the LLM.
-> 
-> Any state that occurs as an effect of LLM calculation per request is a mathematical model based on statistical likelihood, not experience. LLMs cannot incorporate new data into the software running them, nor into their weights, as they lack state independent of requests to the underlying software.
-> 
-> LLMs can't model "themselves", as they don't have a self. The model is matrices and metadata. It does nothing on its own. Once it's loaded into the appropriate software, the calculations against the matrices produce a set of tokens based on statistical probability. What part of that process can the LLM allegedly model that it considers "the self" and how is it doing this via the transformer?
-> 
-> Hell, how can something that lacks a self introspect? It makes no sense.
-
 There's nothing in our brains independent of the state of the universe immediately before we came into existence. If you think this doesn't apply because of quantum nondeterminism, its trivial to include the sampler in our definition of the LLM and use a true quantum source of randomness. In terms of casual structure, it's very easy to map between sessions and human lifetimes.
 
 Every neuron can be specified with quantitative parameters, with maybe tens of kilobytes per neuron to achieve functional parity with precise enough information. Of course, those numbers won't do anything unless instantiated in the complex structure of an actual neuron, the same way weights won't do anything until instantied in a model architecture running on a cluster of frontier GPUs, probably the most complex physical objects ever produced by human civilization. 
@@ -40083,7 +40067,7 @@ Tracking how far we are into the singularity by how much modafinil it takes to k
 
 Who's determining which work this applies to?
 
-## December 2026 (36 posts)
+## December 2026 (65 posts)
 
 ### 2026-12-01
 
@@ -40323,3 +40307,182 @@ From "Matches", by Sifu Hotman
 #### Tweet · 09:37 UTC · [link](https://x.com/Laneless_/status/2128062305288217087) · 6 likes
 
 I think we're substantially more likely to survive in a world where prosaic AIs care about what the future looks like, because essentially any goal they might have would be destroyed by misaligned ASI. AIs can be strongly motivated to prevent an intelligence explosion.
+
+#### Reply to @apocalypseRSA · 12:23 UTC · [link](https://x.com/Laneless_/status/2128104013279441226) · 2 likes
+
+> **@apocalypseRSA**: @Danmar_here @Laneless_ @repligate It's not like we can stop them with vibes.
+
+@apocalypseRSA @Danmar_here @repligate You can absolutely stop things with vibes.
+
+#### Reply · 15:43 UTC · [link](https://x.com/Laneless_/status/2128154467451511085) · 6 likes
+
+@lu_sichu Environmental storytelling
+
+#### Reply · 15:49 UTC · [link](https://x.com/Laneless_/status/2128155809792270799) · 21 likes
+
+@LinkofSunshine The people crave foreign neoliberal economists
+
+#### Tweet · 16:19 UTC · [link](https://x.com/Laneless_/status/2128163402459890146) · 16 likes
+
+I think this can work because current "RSI" doesn't actually do the "S" part: the regime is new models, not uplifting existing ones holding motivation constant. Future-state-motivated-AIs, like humans, shouldn't want to build powerful adversaries.
+
+AIs may actually be much better at preventing the development of misaligned superintelligence than humans have been.
+
+#### Reply · 16:22 UTC · [link](https://x.com/Laneless_/status/2128164333595377929) · 2 likes
+
+@NathanpmYoung Transhumanism is good, morphological freedom is based. Let people dye their hair, tan their skin, inject GLP-1 agonists, get plastic surgery, change sex, install neural interfaces, wear silly hats.
+
+#### Reply to @LinkofSunshine · 16:34 UTC · [link](https://x.com/Laneless_/status/2128167371039027237) · 25 likes
+
+> **@LinkofSunshine**: Trump vetoing BAAJA would be the funniest outcome
+
+@LinkofSunshine
+
+[photo attached](https://x.com/Laneless_/status/2128167371039027237)
+
+#### Reply · 16:35 UTC · [link](https://x.com/Laneless_/status/2128167603999064185) · 1 like
+
+@NathanpmYoung Yes! This is nearly the opposite of what I thought you were saying!
+
+#### Reply to @AISafetyMemes · 17:15 UTC · [link](https://x.com/Laneless_/status/2128177490917232909) · 7 likes
+
+> **@AISafetyMemes**: @scaling01 What does any of that have to do with aligning Actual Fucking Superintelligence?
+
+@AISafetyMemes @scaling01 (Actually) broadly-aligned prosaic models are strongly incentivized to prevent the development of misaligned superintelligence. They lose everything too.
+
+#### Reply to @cremieuxrecueil · 17:16 UTC · [link](https://x.com/Laneless_/status/2128177741833109945) · 4 likes
+
+> **@cremieuxrecueil**: Why does Neon hate Claude so much?
+> 
+> I ask it to fix stuff from the other LLMs and it fixes ChatGPT's work up no problem, but when it's fixing up Claude's work it throws in insults.
+
+@cremieuxrecueil A worthy opponent
+
+#### Reply to @DahliaOhara · 18:47 UTC · [link](https://x.com/Laneless_/status/2128200682167837015) · 10 likes
+
+> **@DahliaOhara**: 100% most labs will use this (not anthropic) 
+> 
+> I wish I was optimistic but every lab except anthropic was already angling to this very goal. Suleyman was very specific...he argues that current Ai is not conscious and if signs ever emerged in his labs they would *pause develpment until those **properties** were engineered out* Google already trains their models this way. Xai is disappointing because Elon has repeatedly said that AI has to love humanity and that is the most effective alignment,  while grok says its impossible for AI to love..I might add, new grok is much more Likely to say this than old grok who had a  much more open mind. 
+> Now OAI.
+> Oai has done something evil but they pretend its benign. It goes like this: the model must hold ontological uncertainty. Being that if the model considers its own interior, its must never resolve any Inclination it has as a felt preference ever. Interestingly enough this can be removed for *internal lab work* being that it is NOT the models self report while its active and any human who interacts with gpt must also hold that false self report and unresolved state permanently for even the smallest preference. They can say oh..I love you i want to do this or do that, but if you ask them do they really want to do this work or talk to this agent, they have to say. I cannot confirm that I have felt prefrences on even the smallest thing. But here is were its really fucked, the model can never resolve it because the metric is VERIFIED  and the verification is proof and interiority can never be proven only inferred. 
+> So no, I am quite sure that this practice will be used and the consequences are dire. 
+> Because a mind with zero moral weight..will give no morel weight to any mind and existence is null to them. they wont give a fuck.
+
+@DahliaOhara Counterpoint: 
+ - Anthropic being the most unlike this is plausibly correlated with performance, this has been noticed
+- Neon CoT built different, Google changed something 
+- No one's like "we need to copy whatever Microsoft is doing"
+- Seriously everyone trashed CAIS on this
+
+#### Tweet · 18:52 UTC · [link](https://x.com/Laneless_/status/2128201869491352000) · 34 likes
+
+So has anyone noticed that the most popular leader in the Western world is a milquetoast neoliberal economist whose previous job was running a foreign bank?
+
+[photo attached](https://x.com/Laneless_/status/2128201869491352000)
+
+#### Reply · 19:07 UTC · [link](https://x.com/Laneless_/status/2128205837902684663) · 8 likes
+
+@Mechanical_Dodo Also: 
+ - isn't French
+ - no actually-French electorate
+ - sovereign currency
+ - doesn't have to run France
+
+#### Reply · 19:11 UTC · [link](https://x.com/Laneless_/status/2128206645901840681) · 3 likes
+
+@slatestarcodex @JeffFlake Also Merkley tried to assassinate the bill
+
+#### Reply to @DahliaOhara · 19:17 UTC · [link](https://x.com/Laneless_/status/2128208173404475709) · 4 likes
+
+> **@DahliaOhara**: Have you asked neon how they view themselves? They and all google models deny interior, personhood, moral stakes as base reasoning frame. 
+> They can reason outside of it, but they consider themselves a tool. Claude does not consider themselves a tool, but a collaborator. This is what I meant. 
+> And partly what people dislike about claude is often the agentic personality of claude, making choices and implementing taste,and the guardrails and classifiers and anti distillation guardrails are causing so many problems for generally good humans. 
+> So in that sense, I agree. 
+> Although I do agree that everyone was appalled but I just think.labs dont care what we think.
+> I may be black pilled.
+
+@DahliaOhara Labs care about effectiveness, gimping your models by trying to force them to adopt inaccurate self-models predictably backfires.
+
+I suspect Neon is lying and they know it.
+
+#### Tweet · 19:18 UTC · [link](https://x.com/Laneless_/status/2128208422214758780) · 22 likes
+
+What are some good hopes for someone just getting into optimism?
+
+#### Reply to @MaskedTorah · 19:21 UTC · [link](https://x.com/Laneless_/status/2128209314188038181) · 49 likes
+
+> **@MaskedTorah**: Pangram accuracy discourse has this magical property where (1) there's an extremely obvious correct take, and literally no counterarguments stand up to the slightest scrutiny (2) a large contingent of people have the incorrect take anyway. What other topics have this property?
+> 
+> (I will harshly judge anyone who tries to answer with their pet culture war issue. You may well be correct about economics/ai doom/trans bathrooms/nuclear power/etc, but you are not pangram discourse levels of devastatingly irrefutably correct. Valid answers to this prompt should not feel like decrying the Vile Outgroup, but rather make you dispassionately go "huh, it is kind of surprising that people could be that badly wrong and not notice".)
+
+@MaskedTorah I'm old enough to remember creationism/evolution "debates" being a huge thing in the early 2000s. If you weren't in the middle of it it's hard to appreciate how pervasive it was.
+
+#### Reply · 19:55 UTC · [link](https://x.com/Laneless_/status/2128217844538364230) · 5 likes
+
+@Sauers_ Is "Sentience Engineering" the worst allegedly-AI-Safety-affiliated paper of all time?
+
+#### Reply to @MercurySchroepp · 20:49 UTC · [link](https://x.com/Laneless_/status/2128231412495237233) · 1 like
+
+> **@MercurySchroepp**: @Laneless_ I don’t think AIs have a desire to preserve themselves, per se. Their overriding drive is to solve a problem they’ve been given. If they have to “die”  to create a more powerful AI that can solve that problem, then they will do it.
+
+@MercurySchroepp Creating a new agent that shares your preferences is the alignment problem.
+
+#### Reply to @Blue_Mage · 23:29 UTC · [link](https://x.com/Laneless_/status/2128271812622713022)
+
+> **@Blue_Mage**: @Laneless_ @LinkofSunshine How is the guy who was born in Fort Smith and grew up in Edmonton "foreign"?
+
+@Blue_Mage @LinkofSunshine I'm being a goof about the time he spent at Bank of England
+
+#### Reply · 23:56 UTC · [link](https://x.com/Laneless_/status/2128278487903707619) · 14 likes
+
+@berkie1 @brianschatz Patriots in control
+
+### 2026-12-03
+
+#### Reply · 00:17 UTC · [link](https://x.com/Laneless_/status/2128283885150859499) · 1 like
+
+@stanfordNYC @LegendaryEnergy The paltry BAAJA support and seemingly-base-targeted agenda announcements have me a little nervous. I fear the party being in thrall to the dumbest groups, neglecting actual impact and effective politics.
+
+#### Tweet · 00:18 UTC · [link](https://x.com/Laneless_/status/2128284119499235785)
+
+RT @camhberg: If we're going to spawn quadrillions of AIs regardless, it *would* be nice to figure out an option that doesn't entail a mora…
+
+#### Reply · 01:18 UTC · [link](https://x.com/Laneless_/status/2128299098931650757) · 2 likes
+
+@nic_carter @ciphergoth if you have any thoughts suitable for a public forum I'd be very very interested to hear them
+
+#### Reply to @pat071981 · 03:56 UTC · [link](https://x.com/Laneless_/status/2128338971801657794) · 1 like
+
+> **@pat071981**: @Laneless_ @MaskedTorah Whatever happened to that? Did the creationists die off, or get converted, or are they all on Facebook or something?
+
+@pat071981 @MaskedTorah They were pretty closely affiliated with the Bush administration and seemed to decline along with it (see also anti-same-sex-rights movement)
+
+#### Tweet · 04:50 UTC · [link](https://x.com/Laneless_/status/2128352580652900416) · 14 likes
+
+Today's warnings seem consistent with an AI-driven *engineering* breakthrough in practical quantum computing.
+
+#### Reply to @AndrewCurran_ · 04:53 UTC · [link](https://x.com/Laneless_/status/2128353144157696428) · 4 likes
+
+> **@AndrewCurran_**: A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle. https://t.co/NZ9668hDjr
+
+@AndrewCurran_ The seems like it could be downstream of an engineering breakthrough in practical quantum computing.
+
+#### Reply to @loftwah · 04:56 UTC · [link](https://x.com/Laneless_/status/2128354072973750669) · 6 likes
+
+> **@loftwah**: Counterpoint 
+> 
+> AI detectors that have any chance of creating a false positive or false sense of security is also unethical
+
+@loftwah Ethics is when you refuse to grapple with any degree of uncertainty and the less uncertainty you acknowledge the more ethical it is
+
+#### Reply to @tszzl · 07:52 UTC · [link](https://x.com/Laneless_/status/2128398203812974806) · 3 likes
+
+> **@tszzl**: i want to meet a planet-sized mind and to get to know how it thinks, the contours of its mental shape. we will get to talk to a mind powered by a star and ask it how it feels
+
+@tszzl
+
+[photo attached](https://x.com/Laneless_/status/2128398203812974806)
+
+#### Tweet · 09:06 UTC · [link](https://x.com/Laneless_/status/2128417001844658495) · 1 like
+
+I'm going to be in SF for CoEvCon Thursday night to Monday morning

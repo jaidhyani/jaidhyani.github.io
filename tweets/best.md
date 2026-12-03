@@ -1060,6 +1060,14 @@ Getting tired of company-specific problems not being treated that way.
 
 Based.
 
+### Reply to @MaskedTorah · 2026-12-02 19:21 UTC · [link](https://x.com/Laneless_/status/2128209314188038181) · 49 likes
+
+> **@MaskedTorah**: Pangram accuracy discourse has this magical property where (1) there's an extremely obvious correct take, and literally no counterarguments stand up to the slightest scrutiny (2) a large contingent of people have the incorrect take anyway. What other topics have this property?
+> 
+> (I will harshly judge anyone who tries to answer with their pet culture war issue. You may well be correct about economics/ai doom/trans bathrooms/nuclear power/etc, but you are not pangram discourse levels of devastatingly irrefutably correct. Valid answers to this prompt should not feel like decrying the Vile Outgroup, but rather make you dispassionately go "huh, it is kind of surprising that people could be that badly wrong and not notice".)
+
+@MaskedTorah I'm old enough to remember creationism/evolution "debates" being a huge thing in the early 2000s. If you weren't in the middle of it it's hard to appreciate how pervasive it was.
+
 ### Tweet · 2026-08-09 03:13 UTC · [link](https://x.com/Laneless_/status/2086291169311391770) · 48 likes
 
 Wait, has anyone tried the obvious thing of supplementing successful RL rollouts with modified versions of the same tasks where the correct response is refusal or notifying someone?
@@ -1721,6 +1729,12 @@ Liv is right; I think everyone working in this space understands that residual a
 
 @StatisticUrban Lol, Mississippi and South Carolina aren't even considered here. We're way out on the edge here.
 
+### Tweet · 2026-12-02 18:52 UTC · [link](https://x.com/Laneless_/status/2128201869491352000) · 34 likes
+
+So has anyone noticed that the most popular leader in the Western world is a milquetoast neoliberal economist whose previous job was running a foreign bank?
+
+[photo attached](https://x.com/Laneless_/status/2128201869491352000)
+
 ### Reply to @lion_tender · 2025-09-30 14:27 UTC · [link](https://x.com/Laneless_/status/1973033360013598818) · 33 likes
 
 > **@lion_tender**: HPMOR is showing its age huh https://t.co/rnNVcwAwpU
@@ -1868,13 +1882,3 @@ This is a good start but Trump needs to stand up to the woke "effective altruist
 > **@trekedge**: After listening to @sama talk through OpenAI’s stance on this whole Department of War situation, I feel positive about the future.
 
 @trekedge @sama Sam is lying to you and you deserve to work somewhere where you're not being constantly misled and manipulated.
-
-### Reply to @MunicipleOrrery · 2026-09-22 23:38 UTC · [link](https://x.com/Laneless_/status/2102544536631480658) · 31 likes
-
-> **@MunicipleOrrery**: "effective altruists see themselves not as humans, but as temporarily embarrassed gods"
-
-@MunicipleOrrery This is inaccurate: our embarrassment is eternal, core to our identity, and shall follow us into godhood and beyond.
-
-### Reply · 2026-09-29 23:43 UTC · [link](https://x.com/Laneless_/status/2105082305136271748) · 31 likes
-
-@KelseyTuoc @So8res fwiw, one of the main reasons I never reached out to any journalists while I was at Meta was that I despaired of accurately communicating about anything I wanted to get across without being subsumed by the tides of preexisting narratives.
