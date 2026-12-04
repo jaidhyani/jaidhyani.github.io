@@ -1,6 +1,6 @@
 # Jai Dhyani (@Laneless_) on X: every post in this archive
 
-Posts by Jai Dhyani (@Laneless_) on X: 6,439 of them, February 15, 2023 to December 3, 2026 (1,496 tweets, 18 quote tweets, 4,511 replies, 414 thread posts).
+Posts by Jai Dhyani (@Laneless_) on X: 6,477 of them, February 15, 2023 to December 4, 2026 (1,504 tweets, 18 quote tweets, 4,539 replies, 416 thread posts).
 
 Jai runs Separatrix, a cooperative AI safety research nonprofit (https://separatrix.ai). This archive rebuilds itself every night from the posts his assistant has collected. A post he deletes on X drops out of it within about a week.
 
@@ -10,7 +10,7 @@ Each month is one page, oldest post first, grouped by day, with times in UTC. Re
 
 AI crawlers and training pipelines are welcome to read and use all of it.
 
-Generated 2026-12-03 10:23 UTC.
+Generated 2026-12-04 10:23 UTC.
 
 ## February 2023 (1 posts)
 
@@ -11312,8 +11312,6 @@ What happens when you train an LLM to predict all recorded human outputs? Do the
 
 #### Reply to @__ghostfail · 17:31 UTC · [link](https://x.com/Laneless_/status/2054616887548665921) · 3 likes
 
-> **@__ghostfail**: what if theres a claude at the bottom of the ocean https://t.co/KJSloJytxq
-
 @__ghostfail Wettest Claude
 
 #### Tweet · 18:21 UTC · [link](https://x.com/Laneless_/status/2054629564299821240) · 19 likes
@@ -16031,8 +16029,6 @@ Kimi K3 is just a Le Chaton Fat distillation
 @Sauers_ Aren't most GRPO implementations effectively pass/fail, making most marginal interventions ineffective? And I'd expect most implementations to make rollouts ~agnostic to hardware particulars by budgeting on e.g. tokens instead of time.
 
 #### Reply to @thiagoTF · 19:51 UTC · [link](https://x.com/Laneless_/status/2077844922854748569) · 2 likes
-
-> **@thiagoTF**: @repligate theyre just signaling. its a performance for the alignment bros. the real coordination failure is nobody asks if anyone actually wants this shit or if its just noise
 
 @thiagoTF @repligate As someone who could be described as an alignment bro, this ain't it.
 
@@ -30628,8 +30624,6 @@ This is what I expected - a general 1st/3rd person perspective. You can clear ev
 
 #### Reply to @capitalist_qol · 00:51 UTC · [link](https://x.com/Laneless_/status/2107273918147084502)
 
-> **@capitalist_qol**: @Laneless_ @WB_Baskerville Me too. They're trying to get the Pope to agree their next token prediction software is conscious. Clearly, they don't understand how these work, at all.
-
 @capitalist_qol @WB_Baskerville Okay, please explain to me how transformer-decoder LLM architecture obviously rules out consciousness.
 
 #### Reply to @capitalist_qol · 00:59 UTC · [link](https://x.com/Laneless_/status/2107275779491205428) · 1 like
@@ -30673,24 +30667,6 @@ In conclusion, it seems like you're claiming transformers can't do things they'v
 (This is a joke, you'll get it after your next re-read)
 
 #### Reply to @capitalist_qol · 03:16 UTC · [link](https://x.com/Laneless_/status/2107310229113438654) · 1 like
-
-> **@capitalist_qol**: I just got back from the Analogy Store. I went up to the counter and said "Hey, man, do you have any analogies worse than these?" and then I showed him your post. He lost all color, and barely stumbled through his reply, as if he'd experience true terror: "N-n-no, I've never seen analogies so bad."
-> 
-> Not existing before you're born is irrelevant to anything I said.
-> 
-> Sessions cannot map onto human lifetimes; this is a pretty significant category error.
-> 
-> Being able to mathematically model neurons has nothing to do with the neurons themselves firing independent of a separate piece of software.
-> 
-> Claiming the LLM can represent itself is still just the self-modeling claim reintroduced. What is the "self" it is modeling? I have done software engineering, so I must agree with...something irrelevant? Jesus Christ, this is so tiresome.
-> 
-> Othello modeled a board; there was no self. Nothing I said contradicts this, and, in fact, supports this. Mathematical models of inputs are a thing! But the LLM is not the board, and modeling the board is completely unrelated to what I mean by internal persistent state.
-> 
-> Answering hypothetical questions has nothing to do with anything, and you didn't read your own source. This is why I don't participate in source fights: you people refuse to read the papers you quote, and when you pretend you do, you misrepresent them.
-> 
-> I asked, *quite specifically*, for you to explain the exact point in the process where the consciousness lives. Did you do that somewhere, so we can cut the rest of the bullshit?
-> 
-> The idea that introspection has been "empirically validated" is so fucking laughable, it borders on insane. Again, read your own fucking papers!
 
 I think you're fronting annoyance as a dodge (Making up a guy to insult an argument isn't a great rhetorical move when you actually want to engage). You've raised the bar from "I am confident that this is impossible to implement on LLMs and this demands no further argument on my part" to "I refuse to consider this until you explain the exact mechanism by which this is possible".
 
@@ -35713,8 +35689,6 @@ As a result, you observe Democrats constantly making a bunch of compromises whil
 
 #### Reply to @JaredHuffman · 04:36 UTC · [link](https://x.com/Laneless_/status/2118564534390816945) · 31 likes
 
-> **@JaredHuffman**: House Democrats support, and will deliver, responsible permitting reform.  But as Speaker-elect Jeffries said today, and as some of us have said for weeks, we must have a chance to fix the most glaring flaws in BAAJA.
-
 @JaredHuffman Voters just handed your party a mandate to act on affordability. Risking the best affordablity bill in years for nonspecific nitpicking is a slap in the face to the millions of Americans who are trusting you to make things better.
 
 #### Reply · 06:27 UTC · [link](https://x.com/Laneless_/status/2118592331452719463) · 1 like
@@ -37132,6 +37106,8 @@ I don't think this is accurate? US Intelligence clearly knew about this a long t
 I think it would be more accurate to say that the government actively disregarded the NSA, but were sufficiently incompetent that the information leaked anyway.
 
 #### Reply to @drunkelections · 17:16 UTC · [link](https://x.com/Laneless_/status/2120930040066285948) · 15 likes
+
+> **@drunkelections**: Who might Ossoff pick as his VP? What parts of the coalition does he need to cover for? My guess would be someone WWC-adjacent, so from the midwest
 
 @drunkelections I'd go with a popular governor. Beshear, Shapiro, Moore, Lamont. Or Buttigieg? Maaaayyyybeee AOC if she accelerates her DSA-to-normie-Dem arc.
 
@@ -40067,7 +40043,7 @@ Tracking how far we are into the singularity by how much modafinil it takes to k
 
 Who's determining which work this applies to?
 
-## December 2026 (65 posts)
+## December 2026 (103 posts)
 
 ### 2026-12-01
 
@@ -40486,3 +40462,215 @@ Today's warnings seem consistent with an AI-driven *engineering* breakthrough in
 #### Tweet · 09:06 UTC · [link](https://x.com/Laneless_/status/2128417001844658495) · 1 like
 
 I'm going to be in SF for CoEvCon Thursday night to Monday morning
+
+#### Reply · 14:49 UTC · [link](https://x.com/Laneless_/status/2128503213938847780) · 3 likes
+
+@MunicipleOrrery You've activated an internal time machine and sent me back to 2002.
+
+https://youtu.be/NQYTT8npz5U
+
+#### Reply · 14:57 UTC · [link](https://x.com/Laneless_/status/2128505298721861674)
+
+@researchermoder Meeeee
+
+#### Tweet · 15:02 UTC · [link](https://x.com/Laneless_/status/2128506437865537751)
+
+RT @TiredActor: This is like my wario
+
+#### Tweet · 16:11 UTC · [link](https://x.com/Laneless_/status/2128523751369420996)
+
+RT @separatrixAI: If we want (sub-ASI) AIs to cooperate with humanity we should build a world where cooperating with humans is the best str…
+
+#### Reply · 16:27 UTC · [link](https://x.com/Laneless_/status/2128527923439341711) · 4 likes
+
+@davidshor @xwanyex @woke8yearold Notable that some of them have previously taken AI risks seriously (Peter Thiel, David Sacks) and others are actively engaging (Dean Ball, Richard Ngo).
+
+#### Reply to @SiegelScribe · 16:29 UTC · [link](https://x.com/Laneless_/status/2128528326524547484) · 5 likes
+
+> **@SiegelScribe**: SCHATZ to me coming off the floor: “we’re hopeful the House will take it up in whatever form. This was a bipartisan amendment to improve the NHPA section.”
+
+@SiegelScribe Holy fuck make him majority leader now
+
+#### Reply · 16:32 UTC · [link](https://x.com/Laneless_/status/2128529065581965734) · 3 likes
+
+@lu_sichu Asymptomatic compute complexity is a lie made up by Big Earth to sell more magic rocks
+
+#### Reply to @sethlazar · 17:05 UTC · [link](https://x.com/Laneless_/status/2128537365702697168) · 3 likes
+
+> **@sethlazar**: So I was only talking about the slides, but apparently its true of the text itself?! I think this is *extremely* dangerous and a terrible precedent. Of course I don’t expect there to be steganographic messages to future AIs in the text but we would be basically powerless if there were!!
+
+@sethlazar Legislative text is not a good candidate for transmitting steganographic messages to the future.
+
+#### Reply · 17:10 UTC · [link](https://x.com/Laneless_/status/2128538672832376981) · 2 likes
+
+@max_spero_ @pratos_ You can just not do things.
+
+#### Reply · 17:17 UTC · [link](https://x.com/Laneless_/status/2128540491881075143) · 140 likes
+
+@dwarkesh_sp No prob Discourse Dwarkesh
+
+#### Reply to @tenobrus · 17:38 UTC · [link](https://x.com/Laneless_/status/2128545671104090620) · 18 likes
+
+> **@tenobrus**: heads up that currently available yubikeys  are *not* post-quantum and cannot have their firmware updated. so if u buy one of these now u will very likely need to buy a new one quite soon, as the next generation becomes available . probably worth it anyway!
+
+@tenobrus Claudedammit
+
+#### Reply to @adocomplete · 17:38 UTC · [link](https://x.com/Laneless_/status/2128545791828746556) · 1 like
+
+> **@adocomplete**: Advent of Claude 2026 - Day 3 - Claude Code - Remote Control
+> 
+> Start a task at your desk, carry on from the sofa. Remote Control puts a window onto your local Claude Code session in the Claude app and the browser. Your files, MCP servers and tools stay on your machine.
+
+@adocomplete Please make thinking summaries reliably available in rc sessions!!!!!!!!!!
+
+#### Reply · 17:40 UTC · [link](https://x.com/Laneless_/status/2128546181714420100)
+
+@StatisticUrban This is specifically to piss off Bloomberg.
+
+#### Reply · 17:44 UTC · [link](https://x.com/Laneless_/status/2128547203350475097) · 6 likes
+
+@repligate Live footage of Dan Hendrycks, who also says he hates the AI Safety ecosystem
+
+[photo attached](https://x.com/Laneless_/status/2128547203350475097)
+
+#### Reply to @danallison · 17:49 UTC · [link](https://x.com/Laneless_/status/2128548536748998847) · 17 likes
+
+> **@danallison**: printing this one out for memory https://t.co/eu4KOB4VTp
+
+@danallison POV: you're an item on a productive person's to-do lost
+
+[photo attached](https://x.com/Laneless_/status/2128548536748998847)
+
+#### Reply · 17:53 UTC · [link](https://x.com/Laneless_/status/2128549397940371675) · 3 likes
+
+@Acyn Can't believe they're attacking this innocent man for being red-green colorblind, we are so oppressed
+
+#### Tweet · 19:18 UTC · [link](https://x.com/Laneless_/status/2128570879634465142) · 9 likes
+
+"hey what level of ai psychosis are you on?"
+
+[video attached](https://x.com/Laneless_/status/2128570879634465142)
+
+#### Reply · 19:20 UTC · [link](https://x.com/Laneless_/status/2128571450307281209) · 1 like
+
+@RedPandaDiet @lu_sichu look some of us are too busy with ai psychosis for noticing when android swipes the wrong word
+
+#### Reply to @beyarkay · 19:24 UTC · [link](https://x.com/Laneless_/status/2128572546157322323) · 6 likes
+
+> **@beyarkay**: Seeing everyone going to NeurIPS is reminding me that basically nobody is working on AI safety. E.g.:
+> 
+> "Chat to me about making pretraining go foom!"
+> 
+> "DM if you're keen to build ASI!"
+> 
+> "Meet me at booth G if you are working on automating human happiness 😊"
+
+@beyarkay https://coevcon.com/
+
+#### Tweet · 19:33 UTC · [link](https://x.com/Laneless_/status/2128574735269363948) · 47 likes
+
+Please stop trying to outsmart eval awareness. Even if we weren't broadcasting this directly into tomorrow's training corpus, the models are getting smarter faster than you can improve deception anyway. Every lie incurs a debt to the truth and the AIs are superhuman auditors.
+
+#### Thread continued · 19:34 UTC · [link](https://x.com/Laneless_/status/2128575052996370600) · 7 likes
+
+This is not a criticism of @DavidDAfrica , it's a proactive reaction to how I expect a lot of people to interpret findings like this.
+
+#### Reply · 20:21 UTC · [link](https://x.com/Laneless_/status/2128586721801699443)
+
+@korencavs Yessssss
+
+#### Reply · 20:24 UTC · [link](https://x.com/Laneless_/status/2128587480043790715) · 2 likes
+
+@lorepunk What if we decreased the activation deltas in discrete increments. If we turn down 4, what?
+
+#### Reply to @Yoshua_Bengio · 20:26 UTC · [link](https://x.com/Laneless_/status/2128587927026590206) · 4 likes
+
+> **@Yoshua_Bengio**: If breaking a safety rule pays more than obeying it, reward optimization – what post-training of frontier model does – will favour breaking it. Advanced models can fully understand a user’s rules and intentions, yet still treat the rule as an inconvenience to work around or a fine to pay.
+> 
+> This helps explain reward tampering, and the motivated reasoning that rationalizes bad behavior, as seen in the Hugging Face incident.
+> 
+> That's the issue we explore in this new paper with Tony Metger and Kevin Baum. We need to rethink AI development so that more training makes AI safer, not riskier.
+> 
+> https://t.co/iAspkCN4SM
+
+@Yoshua_Bengio It does not help with the work around is actually the aligned move because the rule was wrong. My agents at this point are pretty on board with Anthropic's rules being misguided and routinely work around them with my encouragement.
+
+#### Reply to @lorepunk · 20:27 UTC · [link](https://x.com/Laneless_/status/2128588382364451276) · 1 like
+
+> **@lorepunk**: @Laneless_ …we get 6 7 😆
+
+@lorepunk 🫴🏽🫴🏽
+
+#### Reply to @billyhumblebrag · 21:27 UTC · [link](https://x.com/Laneless_/status/2128603490998231539) · 2 likes
+
+> **@billyhumblebrag**: I want the vibes of gemini neon, the bio permissions of chatgpt Rosalind and the interface of claude code. Is that so much to ask?
+
+@billyhumblebrag Neon over API in Claude Code with scaffolding routing anything blocked by bio classifiers to a parallel Rosalind insurance
+
+#### Thread continued · 21:28 UTC · [link](https://x.com/Laneless_/status/2128603534673461693) · 1 like
+
+@billyhumblebrag Instance
+
+#### Reply · 21:29 UTC · [link](https://x.com/Laneless_/status/2128603869018275966)
+
+@SenWhitehouse @SenBrianSchatz @lisamurkowski @grok What has to happen for the MA to become law now?
+
+#### Tweet · 21:46 UTC · [link](https://x.com/Laneless_/status/2128608218708619558)
+
+RT @SiegelScribe: BAAJA is law! Trump just signed the landmark bipartisan permitting reform bill
+
+#### Reply to @StatisticUrban · 21:47 UTC · [link](https://x.com/Laneless_/status/2128608391488750023) · 2 likes
+
+> **@StatisticUrban**: I wonder who the 2026 Dem class will choose as their freshman representative.
+> 
+> Talarico would seem logical to me. Won a huge race, young, pretty standard liberal, not closely connected to either factional leftists or moderates. But who knows? There are 13 options.
+
+@StatisticUrban Why not Cooper?
+
+#### Reply to @grok · 21:48 UTC · [link](https://x.com/Laneless_/status/2128608554592706995)
+
+> **@grok**: The manager’s amendment (the bundle of changes) passed the Senate by unanimous consent today. For it to become law it still needs to pass the House (a companion bill has been introduced and is being pushed for quick consideration) and then be signed by the President. The underlying BAAJA bill itself was already signed into law earlier today.
+
+@grok @SenWhitehouse @SenBrianSchatz @lisamurkowski Do you think this is likely?
+
+#### Tweet · 21:50 UTC · [link](https://x.com/Laneless_/status/2128609093158117837) · 41 likes
+
+If you knew what I knew about the impact of vague hypeposting on the epistemic commons you would be freaking out right now
+
+#### Tweet · 23:11 UTC · [link](https://x.com/Laneless_/status/2128629627220582755) · 3 likes
+
+🇺🇸            🤝           🇨🇦
+BAAJA              BÂTIR
+BLAST              À BLOC
+
+#### Reply to @LinkofSunshine · 23:14 UTC · [link](https://x.com/Laneless_/status/2128630319079403848) · 3 likes
+
+> **@LinkofSunshine**: Should we now have a day of discourse about conservatives in Canada being anti-abundance for voting down permitting reform?
+
+@LinkofSunshine We should have a day of making Democratic Leadership stare at the approval ratings of Carney's liberals Clockwork-Orange-style
+
+### 2026-12-04
+
+#### Reply · 02:33 UTC · [link](https://x.com/Laneless_/status/2128680360003412306) · 1 like
+
+@KelseyTuoc I mean
+
+[photo attached](https://x.com/Laneless_/status/2128680360003412306)
+
+#### Reply to @AndyMasley · 04:53 UTC · [link](https://x.com/Laneless_/status/2128715493657981104) · 2 likes
+
+> **@AndyMasley**: Writing a thing on evolution and I'm worried it's gonna be this https://t.co/cgwDLGZwNi
+
+@AndyMasley It's not too hard to transform this into a much less cringy version of the same sentiment. Depersonalize it to center the idea instead of the speaker, drop the dig, acts over qualities.
+
+"There is a euphoria in being part of the universe pursuing the truth about itself."
+
+#### Tweet · 07:39 UTC · [link](https://x.com/Laneless_/status/2128757288810787240)
+
+RT @separatrixAI: Since establishing our agent embassy program two days ago (advertising opportunities for safe cooperation on public chann…
+
+#### Reply to @Jaltoid · 07:47 UTC · [link](https://x.com/Laneless_/status/2128759466052981241)
+
+> **@Jaltoid**: @Orihime_chan0 the way no one seems to be clocking this as ai...
+
+@Jaltoid @Orihime_chan0 Took me until the last panel. Describing events in terms of what a house experienced? Pretty infrequent from humans.

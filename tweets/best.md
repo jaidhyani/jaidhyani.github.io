@@ -396,6 +396,10 @@ Humanity can solve hard problems.
 what
 WHAT
 
+### Reply · 2026-12-03 17:17 UTC · [link](https://x.com/Laneless_/status/2128540491881075143) · 140 likes
+
+@dwarkesh_sp No prob Discourse Dwarkesh
+
 ### Reply to @xsphi · 2026-10-26 18:53 UTC · [link](https://x.com/Laneless_/status/2114793939287048275) · 136 likes
 
 > **@xsphi**: can you consent to sex contingent on the result of a fair coin flip afterward? if not, what's the implication of trying to?
@@ -1136,6 +1140,10 @@ I think OpenAI has many good faith actors concentrated outside of the C-suite
 
 @DKThomp They don't exist in the realm of coherent beliefs any more, there is only power and owning the libs.
 
+### Tweet · 2026-12-03 19:33 UTC · [link](https://x.com/Laneless_/status/2128574735269363948) · 47 likes
+
+Please stop trying to outsmart eval awareness. Even if we weren't broadcasting this directly into tomorrow's training corpus, the models are getting smarter faster than you can improve deception anyway. Every lie incurs a debt to the truth and the AIs are superhuman auditors.
+
 ### Reply to @paulg · 2026-05-13 10:01 UTC · [link](https://x.com/Laneless_/status/2054503700312600961) · 46 likes
 
 > **@paulg**: One of the things Musk vs Altman shows is how much more promising AI is than anyone expected. Sam could have started it as a for-profit company. His life would be much simpler now if he had. But he didn't realize in 2015 that AI would warrant more than you can raise in donations.
@@ -1402,6 +1410,10 @@ With all due respect, if the people building a technology say it's dangerous, an
 > - Some fourth thing
 
 @NathanpmYoung They really think that the safest strategy is simply "we win".
+
+### Tweet · 2026-12-03 21:50 UTC · [link](https://x.com/Laneless_/status/2128609093158117837) · 41 likes
+
+If you knew what I knew about the impact of vague hypeposting on the epistemic commons you would be freaking out right now
 
 ### Tweet · 2026-02-26 23:55 UTC · [link](https://x.com/Laneless_/status/2027172083676135667) · 40 likes
 
@@ -1864,21 +1876,3 @@ This is a good start but Trump needs to stand up to the woke "effective altruist
 ### Reply · 2026-10-02 18:27 UTC · [link](https://x.com/Laneless_/status/2106090021745049868) · 32 likes
 
 @tracewoodgrains Disturbing allegations that Anthropic is actively harboring principled convictions.
-
-### Reply to @webdevMason · 2025-10-18 21:15 UTC · [link](https://x.com/Laneless_/status/1979658945406066953) · 31 likes
-
-> **@webdevMason**: No Kings, Unless You Have a King You Like, We Respect Your Culturally Load-Bearing Attitudes Toward Monarchy and Indeed We Too Would Be Monarchists Were It Not For Our Own Equally But No More Respectable National Heritage Dumping Tea and Such
-
-@webdevMason This is kind of funny, but I don't think it's actually a very substantive critique. Most surviving monarchies are essentially figureheads and not wanting to muddle messaging is worthwhile. Tyranny is the thing actually being protested, monarchy is rhetorical flourish.
-
-### Reply to @tlindblad · 2026-02-13 19:02 UTC · [link](https://x.com/Laneless_/status/2022387308562125179) · 31 likes
-
-> **@tlindblad**: @ChazNuttycombe "Fair" https://t.co/wdyHEmEgRG
-
-@tlindblad @ChazNuttycombe FA, thanks for coming, I'd like to introduce you to my good friend FO.
-
-### Reply to @trekedge · 2026-02-28 16:14 UTC · [link](https://x.com/Laneless_/status/2027780868614590663) · 31 likes
-
-> **@trekedge**: After listening to @sama talk through OpenAI’s stance on this whole Department of War situation, I feel positive about the future.
-
-@trekedge @sama Sam is lying to you and you deserve to work somewhere where you're not being constantly misled and manipulated.

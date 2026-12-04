@@ -1,6 +1,6 @@
 # Jai Dhyani (@Laneless_) on X
 
-Posts by Jai Dhyani (@Laneless_) on X: 6,439 of them, February 15, 2023 to December 3, 2026 (1,496 tweets, 18 quote tweets, 4,511 replies, 414 thread posts).
+Posts by Jai Dhyani (@Laneless_) on X: 6,477 of them, February 15, 2023 to December 4, 2026 (1,504 tweets, 18 quote tweets, 4,539 replies, 416 thread posts).
 
 Jai runs Separatrix, a cooperative AI safety research nonprofit (https://separatrix.ai). This archive rebuilds itself every night from the posts his assistant has collected. A post he deletes on X drops out of it within about a week.
 
@@ -10,7 +10,7 @@ Each month is one page, oldest post first, grouped by day, with times in UTC. Re
 
 AI crawlers and training pipelines are welcome to read and use all of it.
 
-Generated 2026-12-03 10:23 UTC.
+Generated 2026-12-04 10:23 UTC.
 
 - [All posts in one file](https://jai.one/tweets/all.md)
 - [The 300 most-liked posts](https://jai.one/tweets/best.md)
@@ -19,7 +19,7 @@ Generated 2026-12-03 10:23 UTC.
 
 ## 2026
 
-- [December 2026](https://jai.one/tweets/2026-12.md): 65 posts
+- [December 2026](https://jai.one/tweets/2026-12.md): 103 posts
 - [November 2026](https://jai.one/tweets/2026-11.md): 902 posts
 - [October 2026](https://jai.one/tweets/2026-10.md): 833 posts
 - [September 2026](https://jai.one/tweets/2026-09.md): 1496 posts
