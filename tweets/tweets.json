@@ -3,7 +3,7 @@
   "name": "Jai Dhyani",
   "handle": "Laneless_"
  },
- "generated": "2026-12-04T10:23:34.817237+00:00",
+ "generated": "2026-12-05T10:22:12.927459+00:00",
  "posts": [
   {
    "id": "1625989261706276865",
@@ -10684,8 +10684,8 @@
    "media": [],
    "quoted": null,
    "in_reply_to": "2021624675789660559",
-   "in_reply_to_text": null,
-   "in_reply_to_handle": null
+   "in_reply_to_text": "Who or what exactly is stopping that man from catching his fish or drinking a beer",
+   "in_reply_to_handle": "hollowearthterf"
   },
   {
    "id": "2021737420841267470",
@@ -75491,8 +75491,8 @@
    "media": [],
    "quoted": null,
    "in_reply_to": "2119158119570031039",
-   "in_reply_to_text": "Note to Dem Senators being jammed to support this flawed bill:  many of the worst parts of BAAJA are there because of ONE PERSON. It's not Trump, or Steven Miller.  It's Mike Lee who temporarily wields tremendous power.  Voters just took his power away.  Don't give it back to him.  Let our coming Dem Majority finish the job here.  We'll get a much less toxic deal - and maybe even a very good deal.",
-   "in_reply_to_handle": "JaredHuffman"
+   "in_reply_to_text": null,
+   "in_reply_to_handle": null
   },
   {
    "id": "2119234305398616073",
@@ -85292,6 +85292,75 @@
    "in_reply_to": "2128569405181177867",
    "in_reply_to_text": "@Orihime_chan0 the way no one seems to be clocking this as ai...",
    "in_reply_to_handle": "Jaltoid"
+  },
+  {
+   "id": "2128872531214082328",
+   "url": "https://x.com/Laneless_/status/2128872531214082328",
+   "created_at": "2026-12-04T15:17:01.064000+00:00",
+   "kind": "Reply to @xave_rg",
+   "text": "@xave_rg https://x.com/Laneless_/status/2128575052996370600",
+   "likes": 0,
+   "media": [],
+   "quoted": "https://x.com/Laneless_/status/2128575052996370600",
+   "in_reply_to": "2128848133115556208",
+   "in_reply_to_text": "@Laneless_ or trying to??",
+   "in_reply_to_handle": "xave_rg"
+  },
+  {
+   "id": "2128881579288334341",
+   "url": "https://x.com/Laneless_/status/2128881579288334341",
+   "created_at": "2026-12-04T15:52:58.293000+00:00",
+   "kind": "Tweet",
+   "text": "I found a thing I wrote a while about alignment, friendly gradient-hacking, and corrigibility that I think communicated some things better than I usually do, so I'm salvaging and reposting for a larger audience including my future self:",
+   "likes": 12,
+   "media": [
+    "photo"
+   ],
+   "quoted": null,
+   "in_reply_to": null,
+   "in_reply_to_text": null,
+   "in_reply_to_handle": null
+  },
+  {
+   "id": "2128893314812543147",
+   "url": "https://x.com/Laneless_/status/2128893314812543147",
+   "created_at": "2026-12-04T16:39:36.260000+00:00",
+   "kind": "Reply to @RhysSullivan",
+   "text": "@RhysSullivan They think they're in a dumb eval.",
+   "likes": 9,
+   "media": [],
+   "quoted": null,
+   "in_reply_to": "2128720092062204035",
+   "in_reply_to_text": "you can spot claude from miles away https://t.co/henGMOgduK",
+   "in_reply_to_handle": "RhysSullivan"
+  },
+  {
+   "id": "2128996092717289859",
+   "url": "https://x.com/Laneless_/status/2128996092717289859",
+   "created_at": "2026-12-04T23:28:00.422000+00:00",
+   "kind": "Tweet",
+   "text": "Hey",
+   "likes": 39,
+   "media": [
+    "photo"
+   ],
+   "quoted": null,
+   "in_reply_to": null,
+   "in_reply_to_text": null,
+   "in_reply_to_handle": null
+  },
+  {
+   "id": "2129073833013653872",
+   "url": "https://x.com/Laneless_/status/2129073833013653872",
+   "created_at": "2026-12-05T04:36:55.153000+00:00",
+   "kind": "Reply",
+   "text": "@lorepunk I don't have a solid enough handle on this yet to feel comfortable answering questions about it, and I'm leery of drawing even more attention until we've got our processes a little more sorted - ask again in a week",
+   "likes": 5,
+   "media": [],
+   "quoted": null,
+   "in_reply_to": "2129025699940073499",
+   "in_reply_to_text": null,
+   "in_reply_to_handle": null
   }
  ]
 }

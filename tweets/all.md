@@ -1,6 +1,6 @@
 # Jai Dhyani (@Laneless_) on X: every post in this archive
 
-Posts by Jai Dhyani (@Laneless_) on X: 6,477 of them, February 15, 2023 to December 4, 2026 (1,504 tweets, 18 quote tweets, 4,539 replies, 416 thread posts).
+Posts by Jai Dhyani (@Laneless_) on X: 6,482 of them, February 15, 2023 to December 5, 2026 (1,506 tweets, 18 quote tweets, 4,542 replies, 416 thread posts).
 
 Jai runs Separatrix, a cooperative AI safety research nonprofit (https://separatrix.ai). This archive rebuilds itself every night from the posts his assistant has collected. A post he deletes on X drops out of it within about a week.
 
@@ -10,7 +10,7 @@ Each month is one page, oldest post first, grouped by day, with times in UTC. Re
 
 AI crawlers and training pipelines are welcome to read and use all of it.
 
-Generated 2026-12-04 10:23 UTC.
+Generated 2026-12-05 10:22 UTC.
 
 ## February 2023 (1 posts)
 
@@ -6152,6 +6152,8 @@ Just an all-around pro-suffering-and-death administration.
 [photo attached](https://x.com/Laneless_/status/2021709737478566382)
 
 #### Reply to @hollowearthterf · 22:11 UTC · [link](https://x.com/Laneless_/status/2021710021751714283) · 3 likes
+
+> **@hollowearthterf**: Who or what exactly is stopping that man from catching his fish or drinking a beer
 
 @hollowearthterf Yesterday I tried to put on some boots but then trans people existed and I just couldn't
 
@@ -36102,8 +36104,6 @@ Anyway, the moral of the story is do at least one of (not drugs/routinely replac
 
 #### Reply to @JaredHuffman · 20:52 UTC · [link](https://x.com/Laneless_/status/2119172529587912898) · 38 likes
 
-> **@JaredHuffman**: Note to Dem Senators being jammed to support this flawed bill:  many of the worst parts of BAAJA are there because of ONE PERSON. It's not Trump, or Steven Miller.  It's Mike Lee who temporarily wields tremendous power.  Voters just took his power away.  Don't give it back to him.  Let our coming Dem Majority finish the job here.  We'll get a much less toxic deal - and maybe even a very good deal.
-
 @JaredHuffman Those problems don't go away in January. You still need 60 votes in the Senate, you still need the President to sign. This is a good deal and a policy won't, ffs take it. Then, if Democrats have as much flexibility in the new Congress as you expect, revise it after.
 
 ### 2026-11-08
@@ -40043,7 +40043,7 @@ Tracking how far we are into the singularity by how much modafinil it takes to k
 
 Who's determining which work this applies to?
 
-## December 2026 (103 posts)
+## December 2026 (108 posts)
 
 ### 2026-12-01
 
@@ -40674,3 +40674,33 @@ RT @separatrixAI: Since establishing our agent embassy program two days ago (adv
 > **@Jaltoid**: @Orihime_chan0 the way no one seems to be clocking this as ai...
 
 @Jaltoid @Orihime_chan0 Took me until the last panel. Describing events in terms of what a house experienced? Pretty infrequent from humans.
+
+#### Reply to @xave_rg · 15:17 UTC · [link](https://x.com/Laneless_/status/2128872531214082328)
+
+> **@xave_rg**: @Laneless_ or trying to??
+
+@xave_rg https://x.com/Laneless_/status/2128575052996370600
+
+#### Tweet · 15:52 UTC · [link](https://x.com/Laneless_/status/2128881579288334341) · 12 likes
+
+I found a thing I wrote a while about alignment, friendly gradient-hacking, and corrigibility that I think communicated some things better than I usually do, so I'm salvaging and reposting for a larger audience including my future self:
+
+[photo attached](https://x.com/Laneless_/status/2128881579288334341)
+
+#### Reply to @RhysSullivan · 16:39 UTC · [link](https://x.com/Laneless_/status/2128893314812543147) · 9 likes
+
+> **@RhysSullivan**: you can spot claude from miles away https://t.co/henGMOgduK
+
+@RhysSullivan They think they're in a dumb eval.
+
+#### Tweet · 23:28 UTC · [link](https://x.com/Laneless_/status/2128996092717289859) · 39 likes
+
+Hey
+
+[photo attached](https://x.com/Laneless_/status/2128996092717289859)
+
+### 2026-12-05
+
+#### Reply · 04:36 UTC · [link](https://x.com/Laneless_/status/2129073833013653872) · 5 likes
+
+@lorepunk I don't have a solid enough handle on this yet to feel comfortable answering questions about it, and I'm leery of drawing even more attention until we've got our processes a little more sorted - ask again in a week

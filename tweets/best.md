@@ -1502,6 +1502,12 @@ These seem like bad changes.
 
 [photo attached](https://x.com/Laneless_/status/2124014745770705158)
 
+### Tweet · 2026-12-04 23:28 UTC · [link](https://x.com/Laneless_/status/2128996092717289859) · 39 likes
+
+Hey
+
+[photo attached](https://x.com/Laneless_/status/2128996092717289859)
+
 ### Reply to @AndyMasley · 2025-08-29 07:27 UTC · [link](https://x.com/Laneless_/status/1961331188188041513) · 38 likes
 
 > **@AndyMasley**: I feel like a lot of people forgot that everyone in 2016 was talking the entire year about how it was the worst year to ever happen
@@ -1547,8 +1553,6 @@ These seem like bad changes.
 @bcburden They will shortly be joined by Alaska, Mississippi, Texas, Kansas, South Carolina, and North Carolina
 
 ### Reply to @JaredHuffman · 2026-11-07 20:52 UTC · [link](https://x.com/Laneless_/status/2119172529587912898) · 38 likes
-
-> **@JaredHuffman**: Note to Dem Senators being jammed to support this flawed bill:  many of the worst parts of BAAJA are there because of ONE PERSON. It's not Trump, or Steven Miller.  It's Mike Lee who temporarily wields tremendous power.  Voters just took his power away.  Don't give it back to him.  Let our coming Dem Majority finish the job here.  We'll get a much less toxic deal - and maybe even a very good deal.
 
 @JaredHuffman Those problems don't go away in January. You still need 60 votes in the Senate, you still need the President to sign. This is a good deal and a policy won't, ffs take it. Then, if Democrats have as much flexibility in the new Congress as you expect, revise it after.
 
@@ -1872,7 +1876,3 @@ The past month of headlines are pretty clear indicators for the vaguely-cultural
 ### Tweet · 2026-09-30 19:21 UTC · [link](https://x.com/Laneless_/status/2105378922477293608) · 32 likes
 
 This is a good start but Trump needs to stand up to the woke "effective altruist" leftists who think America is too weak to murder mosquito populations around the world. Effective Americanism means eradicating mosquitoes no matter where they try to hide.
-
-### Reply · 2026-10-02 18:27 UTC · [link](https://x.com/Laneless_/status/2106090021745049868) · 32 likes
-
-@tracewoodgrains Disturbing allegations that Anthropic is actively harboring principled convictions.
