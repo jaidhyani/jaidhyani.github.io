@@ -622,6 +622,12 @@ Perhaps ironically, the overwhelmingly negative response from all sides towards 
 
 Anthropic should hold off on releasing Fable 5.5 and make it obvious to everyone that they're doing this intentionally. Doesn't need to be an actual announcement, it just needs to be *known*
 
+### Tweet · 2026-12-05 21:01 UTC · [link](https://x.com/Laneless_/status/2129321552676257834) · 78 likes
+
+There should be at least one room in Seattle for humans and AIs to cowork on projects to prevent catastrophic AI outcomes. I would like to open it within the next 30 days.
+
+https://teseattle.org/
+
 ### Reply to @slatestarcodex · 2025-10-30 09:58 UTC · [link](https://x.com/Laneless_/status/1983837186639462628) · 77 likes
 
 > **@slatestarcodex**: In a recent article on "the AI apocalypse", Gareth Watkins of @newstatesman condemns me for a statement I made in a SSC post. I described @kelseytuoc's difficulty interfacing with doctors to renew her Adderall prescription, and said it decreased her effectiveness 20% and therefore "cost approximately 54 billion lives". He says that "this is the kind of thinking that is considered serious by rationalists [and] why Sam Bankman-Fried was able to justify security fraud."
@@ -1872,7 +1878,3 @@ The past month of headlines are pretty clear indicators for the vaguely-cultural
 > What a fucking farce this is.
 
 @Jason @OpenAI @dwarkesh_sp This is strong evidence for the All In Podcast being brain-rotting trash best avoided by anyone who wishes to remain in touch with reality.
-
-### Tweet · 2026-09-30 19:21 UTC · [link](https://x.com/Laneless_/status/2105378922477293608) · 32 likes
-
-This is a good start but Trump needs to stand up to the woke "effective altruist" leftists who think America is too weak to murder mosquito populations around the world. Effective Americanism means eradicating mosquitoes no matter where they try to hide.

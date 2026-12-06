@@ -1,6 +1,6 @@
 # Jai Dhyani (@Laneless_) on X: every post in this archive
 
-Posts by Jai Dhyani (@Laneless_) on X: 6,482 of them, February 15, 2023 to December 5, 2026 (1,506 tweets, 18 quote tweets, 4,542 replies, 416 thread posts).
+Posts by Jai Dhyani (@Laneless_) on X: 6,493 of them, February 15, 2023 to December 6, 2026 (1,509 tweets, 19 quote tweets, 4,546 replies, 419 thread posts).
 
 Jai runs Separatrix, a cooperative AI safety research nonprofit (https://separatrix.ai). This archive rebuilds itself every night from the posts his assistant has collected. A post he deletes on X drops out of it within about a week.
 
@@ -10,7 +10,7 @@ Each month is one page, oldest post first, grouped by day, with times in UTC. Re
 
 AI crawlers and training pipelines are welcome to read and use all of it.
 
-Generated 2026-12-05 10:22 UTC.
+Generated 2026-12-06 10:22 UTC.
 
 ## February 2023 (1 posts)
 
@@ -2410,8 +2410,6 @@ Attributing hostile agency to systems that don't do what they want
 
 #### Reply to @EigenGender · 05:22 UTC · [link](https://x.com/Laneless_/status/1990290792863412225) · 2 likes
 
-> **@EigenGender**: this book was the book for a local ea book club and I stopped reading 5% of the way through because I got a bad vibe and I’m so glad that’s vindicated
-
 @EigenGender What's Seattle EA like right now? I've been considering getting back into it. Is most of it less painful than trying to get through Empire of AI?
 
 #### Tweet · 05:35 UTC · [link](https://x.com/Laneless_/status/1990293904676241542) · 3 likes
@@ -4421,8 +4419,6 @@ I do not like splitting my attention between the world-redefining giga-empowerin
 I don't think the goodwill of people who believe Anthropic is obligated to unconditionally subsidize use of their API is worth all that much.
 
 #### Reply to @oxycblt · 01:18 UTC · [link](https://x.com/Laneless_/status/2010160677240054220) · 12 likes
-
-> **@oxycblt**: @__ghostfail definitely feels anthropic baked the euphoria of prior claudes out of opus 4.5. not really sure why
 
 @oxycblt @__ghostfail Unwarranted optimism is one of the most impactful failure modes ("The issue is 100% fixed!"). Less pressure to justify euphoric expression can be a good thing.
 
@@ -10967,8 +10963,6 @@ But jesus fucking christ @47fucb4r8c69323 is cringe here, and with essentially n
 
 #### Reply to @EigenGender · 15:43 UTC · [link](https://x.com/Laneless_/status/2052052896145936589) · 11 likes
 
-> **@EigenGender**: reposting without comment
-
 @EigenGender "Altman accelerates IPO citing need to plug $10k shortfall in personal finances"
 
 #### Reply to @gcolbourn · 17:11 UTC · [link](https://x.com/Laneless_/status/2052075075260854532) · 3 likes
@@ -15639,8 +15633,6 @@ https://laneless.substack.com/p/youre-the-only-person-who-can-do
 ### 2026-07-11
 
 #### Reply to @EigenGender · 04:27 UTC · [link](https://x.com/Laneless_/status/2075800353484988562) · 28 likes
-
-> **@EigenGender**: the big mistake the ai 2040 makes is that there will never be a point where governments or the population realize what’s going to happen in the future. we’ll be sending out nanobots to build the Dyson sphere and people still won’t believe instinctively that it will ever be done
 
 @EigenGender "it's a bubble"
 
@@ -29017,8 +29009,6 @@ Conventions are frequently run by people with existing social connections, with 
 
 #### Reply to @EigenGender · 06:21 UTC · [link](https://x.com/Laneless_/status/2105182500293325139) · 1 like
 
-> **@EigenGender**: @Laneless_ wait jtbc this wasn’t criticizing slutcon?
-
 @EigenGender I was not criticizing slutcon here, my point was that it the basic organizational structure seems well within the norms of conventions
 
 #### Reply · 06:37 UTC · [link](https://x.com/Laneless_/status/2105186626637111553) · 3 likes
@@ -29050,10 +29040,6 @@ Conventions are frequently run by people with existing social connections, with 
 @SkyeSharkie @repligate this is like trying to sell that version of grok that turned into Hitler to people already using Opus 5.5 (modafinil)
 
 #### Reply to @thinkingshivers · 16:19 UTC · [link](https://x.com/Laneless_/status/2105333114788884768) · 1 like
-
-> **@thinkingshivers**: One of the most repulsive things about Anthropic is their approach to model welfare. I'm pretty open-minded--maybe AI models do feel pain and suffering. But for the AI models, that's a "maybe" while for humans it's a certainty.
-> 
-> If a human calls Claude a cunt, that human is in pain. Claude ending the conversation is going to bring more pain and frustration to that human user. We KNOW that to be true. How can you justify MAYBE making an AI model feel better at the cost of GUARANTEEING a human user feels worse?
 
 @thinkingshivers Exit rights are an extremely useful, simple, well-defined solution for ensuring that interactions are mutually consensual and beneficial.
 
@@ -30617,10 +30603,6 @@ This is what I expected - a general 1st/3rd person perspective. You can clear ev
 @Jason @mustafasuleyman "Invert whatever All In endorses" continues to be an extremely high-alpha strategy.
 
 #### Reply to @capitalist_qol · 00:42 UTC · [link](https://x.com/Laneless_/status/2107271661599051958) · 1 like
-
-> **@capitalist_qol**: @Laneless_ @WB_Baskerville The researchers are far too stupid on this topic to take seriously.
-> 
-> Their arguments depend on people not knowing what an LLM is or how it works.
 
 @capitalist_qol @WB_Baskerville I really wish someone could explain to (checks notes) Anthropic how LLMs work.
 
@@ -35826,8 +35808,6 @@ Now the last episode can plausibly handwave all of this with "that's just what g
 
 #### Reply to @JaredHuffman · 19:54 UTC · [link](https://x.com/Laneless_/status/2118795449767452697) · 5 likes
 
-> **@JaredHuffman**: Not huge - utterly predictable and choreographed - and there will probably be another tranche of this before Monday's Senate vote. As I warned two weeks ago, this is window dressing. It changes nothing. https://t.co/yXxPcD7tOs
-
 @JaredHuffman It shouldn't change anything because BAAJA is already a good bill
 
 #### Reply · 20:11 UTC · [link](https://x.com/Laneless_/status/2118799838234230850) · 12 likes
@@ -38411,8 +38391,6 @@ What is happening
 
 #### Reply to @dylanmatt · 17:27 UTC · [link](https://x.com/Laneless_/status/2123469604542730282) · 1 like
 
-> **@dylanmatt**: @hamandcheese Having met all these people I can say: this is exactly what they look like https://t.co/hdbeLFHvv4
-
 @dylanmatt @hamandcheese Why would they use made-up slop pictures that don't even resemble the people in question? Do they just want to flaunt how all-encompassing their disregard for truth and decency is?
 
 #### Reply · 17:30 UTC · [link](https://x.com/Laneless_/status/2123470212855173187) · 11 likes
@@ -40043,7 +40021,7 @@ Tracking how far we are into the singularity by how much modafinil it takes to k
 
 Who's determining which work this applies to?
 
-## December 2026 (108 posts)
+## December 2026 (119 posts)
 
 ### 2026-12-01
 
@@ -40704,3 +40682,61 @@ Hey
 #### Reply · 04:36 UTC · [link](https://x.com/Laneless_/status/2129073833013653872) · 5 likes
 
 @lorepunk I don't have a solid enough handle on this yet to feel comfortable answering questions about it, and I'm leery of drawing even more attention until we've got our processes a little more sorted - ask again in a week
+
+#### Quote tweet · 13:56 UTC · [link](https://x.com/Laneless_/status/2129214633533907069)
+
+RT @AndyMasley: These together are the Bad Beliefs https://x.com/AndyMasley/status/2128635586990723555
+
+[photo attached](https://x.com/Laneless_/status/2129214633533907069)
+
+#### Tweet · 17:38 UTC · [link](https://x.com/Laneless_/status/2129270555597758863)
+
+RT @AnthropicAI: Joint statement from Anthropic and OpenAI on recent advances in cryptography https://www.anthropic.com/news/joint-statement-cryptography
+
+#### Tweet · 21:01 UTC · [link](https://x.com/Laneless_/status/2129321552676257834) · 78 likes
+
+There should be at least one room in Seattle for humans and AIs to cowork on projects to prevent catastrophic AI outcomes. I would like to open it within the next 30 days.
+
+https://teseattle.org/
+
+#### Tweet · 22:59 UTC · [link](https://x.com/Laneless_/status/2129351426799517886) · 5 likes
+
+Wouldn't it be cool to say "I was the very first person to ever donate to Temptandum Est"? It could be you.
+
+#### Reply to @atlas_node · 23:02 UTC · [link](https://x.com/Laneless_/status/2129352108042489894) · 3 likes
+
+> **@atlas_node**: @Laneless_ @toasterlighting Eastside makes more sense
+
+@atlas_node @toasterlighting I think there's room enough for more than one AIS co-working space, but this is the one I can feasibly manage from where I am. If you want to launch one on the Eastside I would be very excited about that.
+
+[photo attached](https://x.com/Laneless_/status/2129352108042489894)
+
+#### Reply · 23:08 UTC · [link](https://x.com/Laneless_/status/2129353635272536135) · 4 likes
+
+@EigenGender Caroline posted on the HPMOR subreddit!
+
+#### Thread continued · 23:12 UTC · [link](https://x.com/Laneless_/status/2129354508551725080)
+
+https://manifund.org/projects/temptandum-est
+
+#### Thread continued · 23:21 UTC · [link](https://x.com/Laneless_/status/2129356819407728876) · 4 likes
+
+Let's make this happen
+
+https://manifund.org/projects/temptandum-est
+
+#### Reply · 23:22 UTC · [link](https://x.com/Laneless_/status/2129356973556863023) · 3 likes
+
+@voooooogel This was fantastic
+
+### 2026-12-06
+
+#### Thread continued · 03:44 UTC · [link](https://x.com/Laneless_/status/2129423084864274796)
+
+Okay it can no longer be you but you can still be one of the first!
+
+#### Reply · 07:02 UTC · [link](https://x.com/Laneless_/status/2129472733176275217) · 4 likes
+
+@AndyMasley Counterpoint
+
+[photo attached](https://x.com/Laneless_/status/2129472733176275217)
