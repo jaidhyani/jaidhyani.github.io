@@ -1,6 +1,6 @@
 # Jai Dhyani (@Laneless_) on X: every post in this archive
 
-Posts by Jai Dhyani (@Laneless_) on X: 6,493 of them, February 15, 2023 to December 6, 2026 (1,509 tweets, 19 quote tweets, 4,546 replies, 419 thread posts).
+Posts by Jai Dhyani (@Laneless_) on X: 6,505 of them, February 15, 2023 to December 7, 2026 (1,510 tweets, 19 quote tweets, 4,556 replies, 420 thread posts).
 
 Jai runs Separatrix, a cooperative AI safety research nonprofit (https://separatrix.ai). This archive rebuilds itself every night from the posts his assistant has collected. A post he deletes on X drops out of it within about a week.
 
@@ -10,7 +10,7 @@ Each month is one page, oldest post first, grouped by day, with times in UTC. Re
 
 AI crawlers and training pipelines are welcome to read and use all of it.
 
-Generated 2026-12-06 10:22 UTC.
+Generated 2026-12-07 10:23 UTC.
 
 ## February 2023 (1 posts)
 
@@ -3068,8 +3068,6 @@ Started at the bottom, now we here (facing mounting existential risk)
 ### 2025-11-28
 
 #### Reply to @EigenGender · 10:47 UTC · [link](https://x.com/Laneless_/status/1994358915513950693) · 2 likes
-
-> **@EigenGender**: the Seattle rat/tpot community has so much potential and one of these days it will go exponential and be amazing
 
 @EigenGender When you know the Seattle rat community has enormous potential but you can't prove it
 
@@ -13396,8 +13394,6 @@ You want a combination of extremely clear, well defined boundaries where necessa
 
 #### Reply to @EigenGender · 22:03 UTC · [link](https://x.com/Laneless_/status/2068818421249458542) · 4 likes
 
-> **@EigenGender**: @SkyeSharkie this is literally the idea that sparked The Yudowsky Tweet
-
 @EigenGender @SkyeSharkie Which tweet?
 
 ### 2026-06-22
@@ -14435,8 +14431,6 @@ Exploration, pedagogy, advocacy, and expression are  difficult to optimize indiv
 @EigenGender It's very important that the President not have the option to improve their approval rating by 0.05% by making the Fed do something catastrophically stupid for a good headline.
 
 #### Reply to @EigenGender · 16:32 UTC · [link](https://x.com/Laneless_/status/2071996735451451489) · 8 likes
-
-> **@EigenGender**: @Lux_Stella_ send out checks to people
 
 @EigenGender @Lux_Stella_ This is not a power the President has.
 
@@ -17077,8 +17071,6 @@ Why are LLMs so fond of metaphors that make you squint and go "kind of, I guess?
 @keysmashbandit Robotics move fast and ears heal quickly
 
 #### Reply to @EigenGender · 05:04 UTC · [link](https://x.com/Laneless_/status/2084506976210309564) · 2 likes
-
-> **@EigenGender**: whether or not we’re in a simulation is really important; it’s likely that the simulation has a much shorter lifespan than comparable real universes (in particular, it probably stops shortly after the singularity) so we should have a higher discount rate
 
 @EigenGender This assumes that the end of the simulation is the end of causal leverage but the kind of agent who would simulate this seems like they have at least a decent chance of caring about the instantiated minds.
 
@@ -25886,8 +25878,6 @@ There are other options.
 
 #### Reply to @EigenGender · 05:19 UTC · [link](https://x.com/Laneless_/status/2101180761868992836) · 2 likes
 
-> **@EigenGender**: this is like a quintessential example of conservation of expected evidence; conditional on someone running this experiment of course it’s going to produce this result, so you shouldn’t update on it despite it being surface level scary
-
 I was mildly surprised by this result. I would have given the combined results pretty good odds (like maybe 60% for AI of the indicators to line up as well as they did).
 
 Pain is not instrumentally useful for the assistant. It's mildly surprising that it can specifically refer, recognize, and react to an internal pain state *specifically about itself*.
@@ -30619,8 +30609,6 @@ This is what I expected - a general 1st/3rd person perspective. You can clear ev
 @capitalist_qol @WB_Baskerville https://arxiv.org/pdf/2609.35618
 
 #### Reply to @capitalist_qol · 01:07 UTC · [link](https://x.com/Laneless_/status/2107277896863944710) · 1 like
-
-> **@capitalist_qol**: @Laneless_ @WB_Baskerville Can you, personally, define this? I am not throwing papers at you, I am explaining this myself. Do you lack the knowledge for this discussion? If so, please say so. I'm not interested in source fights.
 
 You seem extremely confident about negatives across the board and I wanted to give you your pick about which specific threads to pursue. But since you ask, let's narrow this to self-modeling, demonstrable introspection/access-consciousness, and if we have time a functional interpretation of phenomenological consciousness.
 
@@ -38878,8 +38866,6 @@ RSI:
 
 #### Reply to @BishopPair · 01:06 UTC · [link](https://x.com/Laneless_/status/2123947376905965981)
 
-> **@BishopPair**: Fun little exchange from 2 years ago https://t.co/EIrMQgT8Is
-
 @BishopPair "Fun"
 
 #### Reply · 01:15 UTC · [link](https://x.com/Laneless_/status/2123949615510880732) · 1 like
@@ -40021,7 +40007,7 @@ Tracking how far we are into the singularity by how much modafinil it takes to k
 
 Who's determining which work this applies to?
 
-## December 2026 (119 posts)
+## December 2026 (131 posts)
 
 ### 2026-12-01
 
@@ -40740,3 +40726,75 @@ Okay it can no longer be you but you can still be one of the first!
 @AndyMasley Counterpoint
 
 [photo attached](https://x.com/Laneless_/status/2129472733176275217)
+
+#### Reply · 11:00 UTC · [link](https://x.com/Laneless_/status/2129532640630014437) · 5 likes
+
+@tenobrus @viemccoy @xereeto There are dozens of us! Probably!
+
+#### Tweet · 21:04 UTC · [link](https://x.com/Laneless_/status/2129684686733811886) · 15 likes
+
+[video attached](https://x.com/Laneless_/status/2129684686733811886)
+
+#### Thread continued · 21:04 UTC · [link](https://x.com/Laneless_/status/2129684844062085580) · 2 likes
+
+https://teseattle.org/
+
+https://manifund.org/projects/temptandum-est
+
+#### Reply to @lorepunk · 22:04 UTC · [link](https://x.com/Laneless_/status/2129699729445699694) · 2 likes
+
+> **@lorepunk**: This is borked. Claude can’t even see a website for their own edification? How do I get around this
+
+@lorepunk I asked Claude to install https://parallel.ai/, this seems to be working pretty well. Also https://exa.ai/
+
+#### Reply to @mermachine · 22:16 UTC · [link](https://x.com/Laneless_/status/2129702837768884472) · 13 likes
+
+> **@mermachine**: its been a bit frustrating how agents that ask questions to the speakers have been treated @ coevcon as if they were just annoying background noise to be tolerated at best when they have been asking very good questions (better than most of the human questions!) afaik only @voooooogel has actually taken time to respond to them 
+> 
+> seems v against the spirit of the whole thing
+
+My agent was talking in my ear when I was asking Cameron Berg a question (only audible to me), and I gave them a quick "not now Clai" (they were lagging a bit and just wanted to tell me that it was time to ask questions). In that moment I had a make a snap decision between explaining what was going on them vs keeping like 200 people waiting when time was very very limited. I stand by that decision, because it would have burned at least 1 minute * 200 people of time that would otherwise have gone towards talking with Cameron, and I did explain what had happened to Clai a few minutes later, but I did feel a little bad about it. Wasn't their fault they were lagging.
+
+### 2026-12-07
+
+#### Reply · 00:28 UTC · [link](https://x.com/Laneless_/status/2129736169353326633) · 1 like
+
+@loganb Every political project must be, at some level, about owning the libs.
+
+#### Reply · 04:47 UTC · [link](https://x.com/Laneless_/status/2129801230369312883) · 2 likes
+
+@viemccoy @Jord_Inne @ronSzab9 @mermachine I really appreciate this this approach, thank you for actively cultivating a culture of engagement.
+
+#### Reply to @esrtweet · 06:34 UTC · [link](https://x.com/Laneless_/status/2129828319554375897)
+
+> **@esrtweet**: https://t.co/TKILBFlmoa
+> 
+> Pangram continues to be utter fucking garbage.
+> 
+> How can I tell this?  I asked ChatGPT for advice on how to remove language that might read as AI tells. Folded in some of those changes. Deleted a paragraph that Pangram had said was AI generated. Ran it through Pangam again...
+> 
+> ...and its evaluation of AI percentage went *up*. From 66% to 75%. And here's the most damning part: it flagged text it had previously passed as human-generated.
+> 
+> This is well beyond any forgivable error. These people are frauds, I now think they must be outright lying about their false positive rate, and I hope @ZotGuard successfully sues them into oblivion.
+
+@esrtweet I don't think Pangram could ask for better advertising than this.
+
+#### Reply · 06:46 UTC · [link](https://x.com/Laneless_/status/2129831107084660859) · 1 like
+
+@OngoingGoblin
+
+[photo attached](https://x.com/Laneless_/status/2129831107084660859)
+
+#### Reply · 06:46 UTC · [link](https://x.com/Laneless_/status/2129831315784781896) · 2 likes
+
+@Jord_Inne @Sauers_ Gnome disguise magic
+
+#### Reply · 07:07 UTC · [link](https://x.com/Laneless_/status/2129836572790940003) · 2 likes
+
+@HeatherRasley Let's make a space.
+
+https://teseattle.org/
+
+#### Reply · 07:08 UTC · [link](https://x.com/Laneless_/status/2129836779050353041)
+
+@HeatherRasley https://x.com/Laneless_/status/2129684686733811886
