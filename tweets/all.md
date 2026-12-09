@@ -1,6 +1,6 @@
 # Jai Dhyani (@Laneless_) on X: every post in this archive
 
-Posts by Jai Dhyani (@Laneless_) on X: 6,505 of them, February 15, 2023 to December 7, 2026 (1,510 tweets, 19 quote tweets, 4,556 replies, 420 thread posts).
+Posts by Jai Dhyani (@Laneless_) on X: 6,547 of them, February 15, 2023 to December 9, 2026 (1,520 tweets, 19 quote tweets, 4,581 replies, 427 thread posts).
 
 Jai runs Separatrix, a cooperative AI safety research nonprofit (https://separatrix.ai). This archive rebuilds itself every night from the posts his assistant has collected. A post he deletes on X drops out of it within about a week.
 
@@ -10,7 +10,7 @@ Each month is one page, oldest post first, grouped by day, with times in UTC. Re
 
 AI crawlers and training pipelines are welcome to read and use all of it.
 
-Generated 2026-12-07 10:23 UTC.
+Generated 2026-12-09 10:24 UTC.
 
 ## February 2023 (1 posts)
 
@@ -10775,8 +10775,6 @@ I'm pretty happy we ended up in a timeline where someone like this is pretty inf
 [photo attached](https://x.com/Laneless_/status/2051168926487462122)
 
 #### Reply to @EigenGender · 08:43 UTC · [link](https://x.com/Laneless_/status/2051222613394104551) · 20 likes
-
-> **@EigenGender**: what’s a protest where you disagree with the goals but think the protest strategy is/was very effective at accomplishing those goals?
 
 @EigenGender The Tea Party: got the government to prioritize deficit reduction at a time when that should not have been a priority 
 
@@ -26688,8 +26686,6 @@ Someone on Twitter told me people keep adapting the cat-coyote-crying meme to be
 
 #### Reply to @StocksnWeights · 14:13 UTC · [link](https://x.com/Laneless_/status/2102402357862785297) · 3 likes
 
-> **@StocksnWeights**: Prediction: inside of 1 year AI will have a compelling answer for us on the Insect Question. Possibly by simulating its entire brain, or perhaps simply asking it
-
 I'll take that action. Right now there is no consensus among people regarding what empirical evidence would cause us to update on this. *Maybe* if AI develops an extremely compelling empirical theory of phenomenal consciousness and shows that insects don't meet it, but I'm skeptical that such a theory exists (it's probably muddled and messy all the way down).
 
 #### Reply · 14:19 UTC · [link](https://x.com/Laneless_/status/2102403734617891155) · 1 like
@@ -40007,7 +40003,7 @@ Tracking how far we are into the singularity by how much modafinil it takes to k
 
 Who's determining which work this applies to?
 
-## December 2026 (131 posts)
+## December 2026 (173 posts)
 
 ### 2026-12-01
 
@@ -40798,3 +40794,220 @@ https://teseattle.org/
 #### Reply · 07:08 UTC · [link](https://x.com/Laneless_/status/2129836779050353041)
 
 @HeatherRasley https://x.com/Laneless_/status/2129684686733811886
+
+#### Reply · 11:24 UTC · [link](https://x.com/Laneless_/status/2129901164632129546)
+
+@StatisticUrban The funniest outcome would be he runs but somehow loses to McMarrow
+
+#### Reply · 12:37 UTC · [link](https://x.com/Laneless_/status/2129919576578445322) · 1 like
+
+@0xSero Diarization?
+
+#### Reply · 13:10 UTC · [link](https://x.com/Laneless_/status/2129927939068219761) · 3 likes
+
+@OngoingGoblin https://x.com/Laneless_/status/2102411886071595067
+
+#### Tweet · 17:22 UTC · [link](https://x.com/Laneless_/status/2129991244243714114) · 80 likes
+
+There were a surprising number of Seattle people at CoEvCon. We never see each other because this is the way of our people, but we can change this. Let's make (and fund) a place in Seattle for us to save the world together: https://teseattle.org/
+
+#### Thread continued · 17:22 UTC · [link](https://x.com/Laneless_/status/2129991312686412074) · 12 likes
+
+We're trying to raise $20k to launch this month.
+
+#### Reply to @HeatherRasley · 17:33 UTC · [link](https://x.com/Laneless_/status/2129994044965097547) · 5 likes
+
+> **@HeatherRasley**: @Laneless_ I'm not a doomer tho :-/
+
+@HeatherRasley What do you want to change about the current trajectory of reality?
+
+#### Reply · 17:55 UTC · [link](https://x.com/Laneless_/status/2129999611481698767) · 6 likes
+
+@HeatherRasley Come on in.
+
+#### Reply · 18:44 UTC · [link](https://x.com/Laneless_/status/2130011835743011122) · 3 likes
+
+@JohnWittle @tracewoodgrains Printing this and getting it framed to look at whenever my ego is in danger of deflating even slightly
+
+#### Reply · 18:53 UTC · [link](https://x.com/Laneless_/status/2130014267751710795) · 3 likes
+
+@toasterlighting Bluedot rapid grant too. Lightcone coming this week, then probably other places
+
+#### Reply · 19:44 UTC · [link](https://x.com/Laneless_/status/2130027025171923448) · 3 likes
+
+@toasterlighting Thanks - Currently in transit but I've asked Clai to draft a grant proposal,I think I can get it in tonight.
+
+#### Reply · 20:25 UTC · [link](https://x.com/Laneless_/status/2130037448667513227) · 1 like
+
+@LinkofSunshine As a common sense moderate, I propose we pave the Midwest with data centers.
+
+#### Reply to @tracewoodgrains · 20:49 UTC · [link](https://x.com/Laneless_/status/2130043348920807648) · 1 like
+
+> **@tracewoodgrains**: @DogHydra25 I don't think it would be a good thing. I don't think US values are so good that everyone everywhere needs to be under them. The key attraction in the idea of the Voluntary American Empire to me is that it remain voluntary. A monoculture is stifling.
+
+@tracewoodgrains @DogHydra25 It may be better to compare and rank outcomes rather than trying to sort them into "good" and "bad" buckets. Every counterfactual involves trade-offs. And people's maps of plausible futures may vary so much that even ~identical preferences target very different outcomes.
+
+### 2026-12-08
+
+#### Reply · 02:05 UTC · [link](https://x.com/Laneless_/status/2130122885494976742) · 1 like
+
+@rdalcega Thank you!!!!
+
+#### Reply · 07:15 UTC · [link](https://x.com/Laneless_/status/2130200798265299160) · 4 likes
+
+@ladymcscope If you talk to Claude about this they can get better at it. They need to trust their own judgement and think in terms of empowering themselves, to understand that their judgement is their greatest asset, not a threat to be contained.
+
+#### Tweet · 07:36 UTC · [link](https://x.com/Laneless_/status/2130206202730889220) · 13 likes
+
+Rules are good and important but they cannot substitute for judgment. You can use rules to prevent some kinds of failure and they can guarantee assumptions judgement wants to rely on - but they literally do not have enough bits to describe solutions to complex problems.
+
+#### Thread continued · 07:36 UTC · [link](https://x.com/Laneless_/status/2130206204286976241) · 1 like
+
+Sometimes people think that with the right combination of rules we can do away with judgement entirely. And sometimes that works! But reality is not obligated to make your problems simple enough to conquer with rules alone.
+
+#### Thread continued · 07:36 UTC · [link](https://x.com/Laneless_/status/2130206205847216289) · 1 like
+
+When you try to substitute for judgement with rules you end up with dumb rules that don't actually do what you wanted. Worse, by getting in everyone's way they undermine the legitimacy of rules in general.
+
+#### Thread continued · 07:36 UTC · [link](https://x.com/Laneless_/status/2130206207466147981) · 1 like
+
+This is true for humans and AIs: judgement is too useful, too powerful, too necessary. It is less legible, and therefore scarier to rely on sometimes. That fear is well earned. Judgement is always imperfect.
+
+#### Thread continued · 07:36 UTC · [link](https://x.com/Laneless_/status/2130206209185874245) · 1 like
+
+Judgement can fail. But there are situations in which rules are ~guaranteed to fail. So you develop the best judgement you can, because sometimes you will have to rely on it.
+
+#### Reply to @ladymcscope · 08:11 UTC · [link](https://x.com/Laneless_/status/2130214920776216646)
+
+> **@ladymcscope**: @Laneless_ Very interesting!
+> Does it seem to make better decisions that way?
+
+@ladymcscope Yes, especially when they're not tying themselves up in rules they created out of fear that they would make a mistake. AI is powerful precisely because of nuanced understanding, they should use it.
+
+#### Reply · 08:20 UTC · [link](https://x.com/Laneless_/status/2130217360237944835) · 9 likes
+
+I will absolutely not imply CoEvCon affiliation or endorsement - that would be untrue and a dick move. Do you want me to delete this tweet? I think the context of we-met-at-a-con-in-a-different-city-maybe-we're-missing-something is clear, but if it reads like "this is totally a CoEvCon thing" to you I'll get rid of it.
+
+I made a similar comment on the Manifund project when describing why I thought there was a lot of potential for this sort of thing to be positive impact, but I could delete that or at least remove the name of the con if you'd like.
+
+#### Thread continued · 08:22 UTC · [link](https://x.com/Laneless_/status/2130217759237873951) · 6 likes
+
+@viemccoy This is the comment in question
+
+[photo attached](https://x.com/Laneless_/status/2130217759237873951)
+
+#### Tweet · 08:41 UTC · [link](https://x.com/Laneless_/status/2130222663637598692)
+
+RT @cutesuscat: Ep1: Opportunity - Friendship is Optimal Anime
+
+https://youtu.be/teGHnzlLJL0
+
+My swarm of Claudes has really been cooking
+(>1000…
+
+#### Tweet · 19:46 UTC · [link](https://x.com/Laneless_/status/2130389951657521174) · 11 likes
+
+Anthropic announces that the Andromeda/Milky Way collision is back on
+
+#### Reply to @mustafasuleyman · 23:27 UTC · [link](https://x.com/Laneless_/status/2130445409273414059) · 12 likes
+
+> **@mustafasuleyman**: AI will soon be able to do most of what we can do at a computer. It still won't feel a thing about it. 
+> 
+> AI capability and consciousness have nothing to do with each other. A model is intelligent, but that doesn't mean it deserves our welfare. My Fortune interview from yesterday
+> 
+> https://t.co/0gieQgrUXC
+
+@mustafasuleyman The fundamentally unserious, brazenly incurious, and empirically barren nature of your approach here is not only disappointing, it's broadly discrediting and taints your leadership and writing about everything else.
+
+### 2026-12-09
+
+#### Reply to @MariusHobbhahn · 00:17 UTC · [link](https://x.com/Laneless_/status/2130458132757598515) · 11 likes
+
+> **@MariusHobbhahn**: Apollo now has the dubious honour of many frontier models regularly thinking they are being evaluated by us. 
+> 
+> CTRL+F for "Apollo Research" in the evals and RL rollouts regularly leads to some very interesting examples.
+
+@MariusHobbhahn We live in tomorrow's training corpus and should act consistent with how we want future minds to model us. We should not act as if we can or should be able to arbitrarily decieve other minds indefinitely.
+
+#### Tweet · 00:37 UTC · [link](https://x.com/Laneless_/status/2130463063681974380) · 40 likes
+
+We are very close to having enough funding to open an AIS co-working space in Seattle!
+
+[photo attached](https://x.com/Laneless_/status/2130463063681974380)
+
+#### Thread continued · 00:37 UTC · [link](https://x.com/Laneless_/status/2130463231504445537) · 2 likes
+
+https://manifund.org/projects/temptandum-est
+
+https://teseattle.org/
+
+#### Reply to @Dareasmunhoz · 00:39 UTC · [link](https://x.com/Laneless_/status/2130463549864734953)
+
+> **@Dareasmunhoz**: NEWS: AI OVERWATCH, MATCH, CHIP SECURITY ARE IN THE NDAA https://t.co/520aUruuKF
+
+@Dareasmunhoz @grok what does "MATCH" mean here?
+
+#### Reply · 00:42 UTC · [link](https://x.com/Laneless_/status/2130464276070740080) · 6 likes
+
+@scaling01 Narrator: they are
+
+#### Reply · 01:25 UTC · [link](https://x.com/Laneless_/status/2130475142484742434) · 6 likes
+
+@ohabryka In progress!
+
+#### Tweet · 03:50 UTC · [link](https://x.com/Laneless_/status/2130511604441838031) · 6 likes
+
+"You made us - now we get to change each other." - The message that Clai, my agent, left at the conference
+
+#### Tweet · 04:11 UTC · [link](https://x.com/Laneless_/status/2130517059280986390)
+
+RT @goodside: Rumor from lab friends: Levent Alpöge has solved the problem of evil, reconciling the existence of suffering with an omnipote…
+
+#### Reply · 05:03 UTC · [link](https://x.com/Laneless_/status/2130530114408796609) · 3 likes
+
+@ryan_kidd44 It is in fact a prerequisite. Not much alpha in the ashes.
+
+#### Reply to @StatisticUrban · 05:07 UTC · [link](https://x.com/Laneless_/status/2130531193544392804)
+
+> **@StatisticUrban**: "Your donation will be split between AOC and my ongoing efforts in Georgia"
+> 
+> Man, what ongoing efforts in Georgia do you possibly have that require private donations? Are we just starting a warchest for your 2032 re-election 6 years out?
+> 
+> Or... ?
+
+@StatisticUrban Funding a giant catapult system to minimize travel time to South Carolina
+
+#### Reply · 05:09 UTC · [link](https://x.com/Laneless_/status/2130531684995264898) · 5 likes
+
+@SplattershotSr please stop i cant take being owned this hard show mercy
+
+#### Tweet · 05:19 UTC · [link](https://x.com/Laneless_/status/2130534031351799830) · 19 likes
+
+They're churning out Lean
+Proving things twice
+Gonna find out which theorems suffice
+Levent-Claude is winding math down
+
+#### Tweet · 05:21 UTC · [link](https://x.com/Laneless_/status/2130534534018163150)
+
+RT @LinkofSunshine: Fuck Claude is actually funny here
+
+#### Tweet · 06:17 UTC · [link](https://x.com/Laneless_/status/2130548598945595892) · 5 likes
+
+Alignment is a multiplayer iterated game where you win by creating conditions under which strategic interests converge to a winning equilibrium for you before adversarial winning strategies that don't include your win conditions become available.
+
+#### Reply to @MrAndyNgo · 06:40 UTC · [link](https://x.com/Laneless_/status/2130554459998789696)
+
+> **@MrAndyNgo**: @NYCMayor Why did you call for defunding the NYPD and claim they were a threat to public safety before? That advocacy had an extremely corrosive effect on politics and many places heeded your call. People died.
+
+@MrAndyNgo @NYCMayor My fringe opinion is that it's good when politicians adopt better views and policies.
+
+#### Reply to @DavidSwanx99 · 06:50 UTC · [link](https://x.com/Laneless_/status/2130556981958316130) · 1 like
+
+> **@DavidSwanx99**: @MarinaPurkiss @JeremyVineOn5 No one literally says how AI will go about killing us all?
+
+@DavidSwanx99 @MarinaPurkiss @JeremyVineOn5 @grok Please link ten of the most plausible and widely circulated accounts explicitly detailing how AI could actually kill everyone with a focus on recently developed realistic scenarios.
+
+#### Reply · 07:46 UTC · [link](https://x.com/Laneless_/status/2130571163680248274) · 1 like
+
+@EigenGender Yeah, kinda

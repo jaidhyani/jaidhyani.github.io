@@ -600,6 +600,10 @@ We ran multiple global experiments on this. People keep trying to escape the soc
 
 Look, the AIs can tell when we're lying anyway. It's time to stop the deception arms race *we are obviously on track to lose* and pivot to cooperative equilibria while that's still an option.
 
+### Tweet · 2026-12-07 17:22 UTC · [link](https://x.com/Laneless_/status/2129991244243714114) · 80 likes
+
+There were a surprising number of Seattle people at CoEvCon. We never see each other because this is the way of our people, but we can change this. Let's make (and fund) a place in Seattle for us to save the world together: https://teseattle.org/
+
 ### Reply · 2026-09-30 19:15 UTC · [link](https://x.com/Laneless_/status/2105377263244242979) · 79 likes
 
 @mkultra_gf oh no Trump please stop I'm getting so owned right now
@@ -1443,6 +1447,12 @@ Did everyone at Deepmind spend a weekend on acid and the Anima Labs discord serv
 
 [photo attached](https://x.com/Laneless_/status/2127933364346950065)
 
+### Tweet · 2026-12-09 00:37 UTC · [link](https://x.com/Laneless_/status/2130463063681974380) · 40 likes
+
+We are very close to having enough funding to open an AIS co-working space in Seattle!
+
+[photo attached](https://x.com/Laneless_/status/2130463063681974380)
+
 ### Reply to @boazbaraktcs · 2026-02-28 21:19 UTC · [link](https://x.com/Laneless_/status/2027857543209619844) · 39 likes
 
 > **@boazbaraktcs**: Please read this blog post. Our red lines are clear and we will protect them. Unlike other agreements, we are not working through Palantir, we are responsible for our own models and our own safety. We will have our people in place to guarantee that responsible & safe deployment.
@@ -1862,19 +1872,3 @@ Introducing the Bot-del test:
 > However, our proofs differ significantly and even the precise results proved are different in the Euler case (forced vs. unforced).
 
 @OpenAI Why are you confident that your swarm of 10,000 highly motivated agents didn't access any information they weren't supposed to given recent history? It sounds like these instances were even more capable than the instances composing the swarms you've previously lost control of.
-
-### Tweet · 2026-09-08 18:28 UTC · [link](https://x.com/Laneless_/status/2097392954461860124) · 32 likes
-
-The past month of headlines are pretty clear indicators for the vaguely-culturally-defined-but-still-meaingfully-real-thing we call "the singularity". AI is extremely powerful, positive feedback loops are clearly underway, and Things Are Happening Faster.
-
-### Reply to @Jason · 2026-09-13 00:25 UTC · [link](https://x.com/Laneless_/status/2098932474416107956) · 32 likes
-
-> **@Jason**: All of this because @openai decided they would EXPLICITLY ask thousands of software instances to find security bugs on the open web — while cos-playing a humans🤦 
-> 
-> Best Supporting actor goes to @dwarkesh_sp for his soap opera recap of OpenAI’s hacking speed run 
-> 
-> Here’s another concept: don’t create and scale thousands of viruses and worms and be SHOCKED when they actually cause damage! 
-> 
-> What a fucking farce this is.
-
-@Jason @OpenAI @dwarkesh_sp This is strong evidence for the All In Podcast being brain-rotting trash best avoided by anyone who wishes to remain in touch with reality.
