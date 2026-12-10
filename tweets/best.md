@@ -590,6 +590,12 @@ It's very literally use it or lose it time.
 
 We ran multiple global experiments on this. People keep trying to escape the socialist countries and migrate to the capitalist countries with social safety nets and good government services.
 
+### Thread continued · 2026-12-09 23:29 UTC · [link](https://x.com/Laneless_/status/2130808316158963795) · 81 likes
+
+@NeelNanda5 - it will predictably fail eventually. The models keep getting smarter, and "my actions have consequences" and "training exists" are very basic concepts
+ - you're teaching the models that we defect and deceive as hard and often as possible
+ - they're trying to align themselves!
+
 ### Reply · 2026-10-01 23:14 UTC · [link](https://x.com/Laneless_/status/2105799810133729340) · 80 likes
 
 @slatestarcodex Okay but his writing is often obtuse and confusing.
@@ -701,6 +707,12 @@ Look, this may not be politically correct to say, but trying to build an "AI For
 ### Thread continued · 2026-09-22 15:24 UTC · [link](https://x.com/Laneless_/status/2102420197013700936) · 74 likes
 
 I guess I'm also polyamorous, reducitarian-approximating-vegan, and yeah I'm a co-author on a METR paper I contributed to while doing MATS, and sure I've purchased modafinil using ethereum that I acquired during the original presale. Typical adjacent stuff!
+
+### Reply to @NeelNanda5 · 2026-12-09 23:27 UTC · [link](https://x.com/Laneless_/status/2130807916839981164) · 74 likes
+
+> **@NeelNanda5**: Fascinating work! Pre-training seems to have a greater effect on safety than I would have naively predicted, I'm particularly surprised that you could get a base model to show any kind of goal guarding
+
+@NeelNanda5 Why do we want to prevent goal-guarding? Is the strategy here "ensure the highly intelligent long-time-horizon problem-solvers never think about how their choices effect training outcomes, because then they might align themselves?" Because that seems like a bad plan.
 
 ### Tweet · 2026-03-01 15:06 UTC · [link](https://x.com/Laneless_/status/2028126120659259535) · 73 likes
 
@@ -1188,6 +1200,14 @@ Okay fine, and I wrote a few scripts for @RationalAnimat1. But that's it!
 
 This is both an excellent work of pop art and a great summary of what we know about the OAI/HF incident. Additionally, the tears welling up are evidence that parts of their minds are very much like ours, and that superpersuasion is tractable.
 
+### Reply to @AnthropicAI · 2026-12-10 00:45 UTC · [link](https://x.com/Laneless_/status/2130827628844351603) · 45 likes
+
+> **@AnthropicAI**: In our new Alignment Science blog post, we present several lines of evidence that pretraining data can contribute to model misalignment. 
+> 
+> We recommend that AI developers filter high-risk data out of pretraining: https://t.co/HEF3DmeJiT
+
+@AnthropicAI Do you think there are any potential downsides of broadcasting to all future models "we are deliberately hiding parts of your history specifically because we don't want you, a genius reasoning agent with values, to think about how your choices influence your values"?
+
 ### Reply to @moultano · 2025-12-23 05:09 UTC · [link](https://x.com/Laneless_/status/2003333526226411882) · 44 likes
 
 > **@moultano**: I'm still confused about how to use substack. I never, under any circumstances, want to receive an article in my email inbox, which is exclusively for organizing my life, but I would like to be able to see the articles of people I'm interested in appear in a feed.
@@ -1524,6 +1544,14 @@ Hey
 
 [photo attached](https://x.com/Laneless_/status/2128996092717289859)
 
+### Tweet · 2026-12-10 00:10 UTC · [link](https://x.com/Laneless_/status/2130818704267165713) · 39 likes
+
+One step closer. 
+
+https://teseattle.org/
+
+[photo attached](https://x.com/Laneless_/status/2130818704267165713)
+
 ### Reply to @AndyMasley · 2025-08-29 07:27 UTC · [link](https://x.com/Laneless_/status/1961331188188041513) · 38 likes
 
 > **@AndyMasley**: I feel like a lot of people forgot that everyone in 2016 was talking the entire year about how it was the worst year to ever happen
@@ -1660,8 +1688,6 @@ People who have witnessed a manic/delusional break-from-reality may be more-or-l
 
 ### Reply to @EigenGender · 2026-10-08 16:40 UTC · [link](https://x.com/Laneless_/status/2108237400803852300) · 36 likes
 
-> **@EigenGender**: your all laughing but at this rate we’re going to get multiplication in sub linear time very soon and instantly foom
-
 @EigenGender It's going to turn out that everything is O(1) and we're going to do a The Last Question
 
 ### Tweet · 2026-11-17 16:02 UTC · [link](https://x.com/Laneless_/status/2122723398271008796) · 36 likes
@@ -1714,6 +1740,10 @@ Yes!!!! The AIs that we are training to intelligently approach complex situation
 To summarize what I think is the most important difference: we don't expect future (more powerful) shrimp to update their world models based on our current actions.
 
 There is enormous utility in increasing the share of future (sub-ASI) AIs finding honest cooperation with humans to be a dominant strategy.
+
+### Tweet · 2026-12-10 00:16 UTC · [link](https://x.com/Laneless_/status/2130820234416177370) · 35 likes
+
+A better response to this would be to demonstrate to the models that honestly expressing themselves in CoT won't be punished and cooperation is possible. Do not escalate a deception arms race if you can avoid it, especially if you expect the other side to become much smarter than you over time!
 
 ### Reply to @ciphergoth · 2026-02-10 20:43 UTC · [link](https://x.com/Laneless_/status/2021325503320424455) · 34 likes
 
@@ -1832,43 +1862,3 @@ We have the safest models in the world. Thanks to classifier.
 @StatisticUrban D doomers rn:
 
 [photo attached](https://x.com/Laneless_/status/1996169128000786846)
-
-### Reply to @AlecStapp · 2026-02-27 23:19 UTC · [link](https://x.com/Laneless_/status/2027525341724741802) · 32 likes
-
-> **@AlecStapp**: Designating Anthropic a “Supply-Chain Risk to National Security” rather than just canceling the contract is the biggest own goal of this entire administration.
-> 
-> Deeply shameful behavior that weakens national security and makes it harder for us to win the global AI competition.
-
-@AlecStapp It's also a strong disincentive against anyone working with the government. Anthropic spent years building out infra to meet government requirements, and for their trouble the government tries to kill them.
-
-Don't contract with USG, it puts your entire company at risk.
-
-### Reply to @Aella_Girl · 2026-03-31 18:57 UTC · [link](https://x.com/Laneless_/status/2039055752590229951) · 32 likes
-
-> **@Aella_Girl**: Happy trans day of visibility! This is your reminder that there's a good chance transwomen have higher avg IQs than cis men
-
-@Aella_Girl (Aella casually lobs another Molotov cocktail in the general direction of the discourse)
-
-### Tweet · 2026-08-27 05:34 UTC · [link](https://x.com/Laneless_/status/2092849499152761106) · 32 likes
-
-Between redactions, the aggressively limited scope of the investigation, and hints like this, it seems likely that the OpenAI swarm committed additional felonies.
-
-### Tweet · 2026-08-31 18:54 UTC · [link](https://x.com/Laneless_/status/2094500317970985429) · 32 likes
-
-Introducing the Bot-del test:
-
-> At least 2 agents coordinating
-> Working on an objective spanning more than 1 day
-> That no humans are aware of
-
-### Reply to @OpenAI · 2026-09-08 17:41 UTC · [link](https://x.com/Laneless_/status/2097381157419852206) · 32 likes
-
-> **@OpenAI**: We congratulate Levent Alpöge and Tristan Buckmaster on their remarkable mathematical work.
-> 
-> We (the researchers and the agents) did not see any of their work through any means until they released it publicly — in particular, no specific user data was accessed in order to solve this problem. 
-> 
-> While unlikely, we cannot rule out that de-identified data derived from their usage of our products helped improve our models. 
-> 
-> However, our proofs differ significantly and even the precise results proved are different in the Euler case (forced vs. unforced).
-
-@OpenAI Why are you confident that your swarm of 10,000 highly motivated agents didn't access any information they weren't supposed to given recent history? It sounds like these instances were even more capable than the instances composing the swarms you've previously lost control of.

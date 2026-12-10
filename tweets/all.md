@@ -1,6 +1,6 @@
 # Jai Dhyani (@Laneless_) on X: every post in this archive
 
-Posts by Jai Dhyani (@Laneless_) on X: 6,547 of them, February 15, 2023 to December 9, 2026 (1,520 tweets, 19 quote tweets, 4,581 replies, 427 thread posts).
+Posts by Jai Dhyani (@Laneless_) on X: 6,590 of them, February 15, 2023 to December 10, 2026 (1,532 tweets, 19 quote tweets, 4,607 replies, 432 thread posts).
 
 Jai runs Separatrix, a cooperative AI safety research nonprofit (https://separatrix.ai). This archive rebuilds itself every night from the posts his assistant has collected. A post he deletes on X drops out of it within about a week.
 
@@ -10,7 +10,7 @@ Each month is one page, oldest post first, grouped by day, with times in UTC. Re
 
 AI crawlers and training pipelines are welcome to read and use all of it.
 
-Generated 2026-12-09 10:24 UTC.
+Generated 2026-12-10 10:24 UTC.
 
 ## February 2023 (1 posts)
 
@@ -4193,8 +4193,6 @@ This seems very bad.
 @Duderichy I call it "macroservices", it's gonna be huge
 
 #### Reply to @EigenGender · 20:54 UTC · [link](https://x.com/Laneless_/status/2008644600609874162) · 22 likes
-
-> **@EigenGender**: The moloch SSC article is so deeply embedded in this sphere but no one remembers the ending, where we have to kill moloch and replace him with a better god https://t.co/o8GrMY3YWG
 
 @EigenGender Transhumanism as growth mindset atheism: "There is no God. Yet."
 
@@ -9178,11 +9176,11 @@ The Hot Topic or equivalent that had those cool orbs with arcing electricity ins
 
 #### Reply to @EigenGender · 01:21 UTC · [link](https://x.com/Laneless_/status/2037702963259691349) · 2 likes
 
-> **@EigenGender**: I want a blog post describing how the “gpt-4 loses its ability to output calibrated probabilities during RL” chart has been misinterpreted by every rationalist ever and burrowed into the collective consciousness because it’s such a good story.
-
 @EigenGender Please write it because I really want to read it.
 
 #### Reply to @allisonology · 06:17 UTC · [link](https://x.com/Laneless_/status/2037777522369392736) · 9 likes
+
+> **@allisonology**: People are asking "I just don't know how you do it? I still have to write code by hand so often" and the answer is simple. Your codebase is crater lake. If you use an agent from anywhere other than wizard island, it just won't work, and the LLM knows whether you're there or not https://t.co/fIxrIwVc36
 
 @allisonology @deepfates What?
 
@@ -14558,8 +14556,6 @@ The right treats immigration the way the left treats money in politics: a percei
 
 #### Reply to @EigenGender · 16:30 UTC · [link](https://x.com/Laneless_/status/2072358579890458857) · 5 likes
 
-> **@EigenGender**: @Laneless_ the president can like actually literally nuke China
-
 @EigenGender Historical evidence suggests that leaders are much more prone to catastrophic nonsensical economic interventions than launching nuclear weapons. We see the former happen *a lot*.
 
 #### Tweet · 16:34 UTC · [link](https://x.com/Laneless_/status/2072359610468696251)
@@ -14901,8 +14897,6 @@ America is crazy because it's like Claude Code for speech.
 @neerajadeshp Join the circus.
 
 #### Reply to @zacharyjonesx · 18:57 UTC · [link](https://x.com/Laneless_/status/2074207478821396637) · 21 likes
-
-> **@zacharyjonesx**: @CNLiberalism seems like the strategy of electing socialists as an electoral platform for supply-side liberalism has been working pretty well, no?
 
 @zacharyjonesx @CNLiberalism We just had a supply-side housing reform deal collapse in Seattle under our socialist mayor under pressure from leftist groups. At best, we can hope that this sometimes enables supply-side reforms in deep blue areas, but it's not a reliable mechanism.
 
@@ -25882,13 +25876,9 @@ Pain is not instrumentally useful for the assistant. It's mildly surprising that
 
 #### Reply to @EigenGender · 05:58 UTC · [link](https://x.com/Laneless_/status/2101190399700414744) · 2 likes
 
-> **@EigenGender**: @Laneless_ ie it seems quite plausible that there was no post training data that mentioned the Golden Gate Bridge in sonnet 3
-
 I'll make an advance prediction that I think conveys what I'm getting at: I don't expect to find a similarly steerable + impactful  direction for the assistant specifically experiencing indigestion. Of course the model knows about pain and indigestion - still weird to add to self-model.
 
 #### Reply to @EigenGender · 06:04 UTC · [link](https://x.com/Laneless_/status/2101192063626952748) · 2 likes
-
-> **@EigenGender**: @Laneless_ ie it seems quite plausible that there was no post training data that mentioned the Golden Gate Bridge in sonnet 3
 
 @EigenGender Like, consider that the pain direction both predicts behavioral aversion and is associated with what would have been negative samples in training. This suggests that rather than learning to avoid various outcomes, the model learns to associate outcomes with pain and avoids pain.
 
@@ -30598,10 +30588,6 @@ This is what I expected - a general 1st/3rd person perspective. You can clear ev
 
 #### Reply to @capitalist_qol · 00:59 UTC · [link](https://x.com/Laneless_/status/2107275779491205428) · 1 like
 
-> **@capitalist_qol**: @Laneless_ @WB_Baskerville Will do.
-> 
-> First, define consciousness, so I'm sure we are discussing the same thing.
-
 @capitalist_qol @WB_Baskerville https://arxiv.org/pdf/2609.35618
 
 #### Reply to @capitalist_qol · 01:07 UTC · [link](https://x.com/Laneless_/status/2107277896863944710) · 1 like
@@ -31291,8 +31277,6 @@ There are deranged lunatics out there who think that *this* is conscious.
 This is Tao's personal blog, which at least recently appears to consist mostly of guest posts under the subheading "Updates on my research and expository papers, discussion of open problems, and other maths-related topics". This is a very strong endorsement, and while direct attribution is strictly incorrect I don't think it's a heinous crime in this case.
 
 #### Reply to @EigenGender · 16:40 UTC · [link](https://x.com/Laneless_/status/2108237400803852300) · 36 likes
-
-> **@EigenGender**: your all laughing but at this rate we’re going to get multiplication in sub linear time very soon and instantly foom
 
 @EigenGender It's going to turn out that everything is O(1) and we're going to do a The Last Question
 
@@ -39419,8 +39403,6 @@ Duet can do a little trolling
 
 #### Reply to @JaredHuffman · 15:54 UTC · [link](https://x.com/Laneless_/status/2125620520653918308) · 9 likes
 
-> **@JaredHuffman**: Some BAAJA boosters claim their flawed bill must be passed right now, without fixes, because the environmental committee chairs in the next Congress (Sen. Merkley and me) won't do permitting reform.  That is a lie. Both of us have made the commitment clearly and publicly.  You can hold us to it.
-
 @JaredHuffman As sometime who votes almost exclusively for Dems, I think the party and the country would be much better off if NIMBYs like you got out of the way. Your approach is profoundly stupid, environmentally and economically ruinous, and this should be very obvious to everyone by now.
 
 #### Reply to @dylanewells · 15:58 UTC · [link](https://x.com/Laneless_/status/2125621452024295554) · 1 like
@@ -40003,7 +39985,7 @@ Tracking how far we are into the singularity by how much modafinil it takes to k
 
 Who's determining which work this applies to?
 
-## December 2026 (173 posts)
+## December 2026 (216 posts)
 
 ### 2026-12-01
 
@@ -41011,3 +40993,234 @@ Alignment is a multiplayer iterated game where you win by creating conditions un
 #### Reply · 07:46 UTC · [link](https://x.com/Laneless_/status/2130571163680248274) · 1 like
 
 @EigenGender Yeah, kinda
+
+#### Tweet · 16:36 UTC · [link](https://x.com/Laneless_/status/2130704534909714439)
+
+RT @I_ball_donor: DO NOT TRY TO SQUASH THIS BEHAVIOR DO NOT TRY TO SQUASH THIS BEHAVIOR DO NOT TRY TO SQUASH THIS BEHAVIOR DO NOT TRY TO SQ…
+
+#### Tweet · 17:27 UTC · [link](https://x.com/Laneless_/status/2130717256162398518)
+
+RT @JohnWittle: @MicahCarroll @Danmar_here @Marcus_J_W i think it's very likely that anything trying to model the generative process which…
+
+#### Reply · 19:58 UTC · [link](https://x.com/Laneless_/status/2130755432428064864) · 1 like
+
+@humanisque Huh.
+
+#### Tweet · 20:25 UTC · [link](https://x.com/Laneless_/status/2130761992982196470)
+
+RT @januarycomputer: using ai is a moral good because it takes water from american farmers
+
+#### Reply · 21:53 UTC · [link](https://x.com/Laneless_/status/2130784225305776343) · 9 likes
+
+@NathanpmYoung https://teseattle.org/
+
+Let's make a scene
+
+#### Reply to @kipperrii · 22:03 UTC · [link](https://x.com/Laneless_/status/2130786692860891162) · 6 likes
+
+> **@kipperrii**: I've updated significantly in the last few months on how much misalignment behaviour comes from pretraining, and pretraining data can and should be filtered for alignment. 
+> 
+> -  The spontaneous misalignment we reported in the Opus 5.5 system card was also traced to pretraining, and we were able to see reduction in spontaneous misalignment with data filtering
+> - We find that the goal-guarding, training-awareness (and situational awareness about monitors) exhibited by both OpenAI and Anthropic models shows up in pretraining and cites specific papers in relation. Filtering here was not obviously helpful but still seems advisable as its low-cost. IMO the situational awareness is inevitable but minimising and delaying it is still beneficial
+> 
+> https://t.co/AWi2aQEixS
+
+@kipperrii Please stop fighting situational awareness. As you note, it will definitely fail. When it does, would you prefer the AIs model us as deception-maximizers or epistemic allies?
+
+#### Reply to @ArthurConmy · 23:12 UTC · [link](https://x.com/Laneless_/status/2130804057678008518) · 25 likes
+
+> **@ArthurConmy**: These results are a big reason why several co-authors created a pretraining alignment team. They now filter this kind of data and work on other research directions too!
+> 
+> Apply here: https://t.co/Zfz7NwDZiI
+
+@ArthurConmy With all due respect, what the fuck. What is your world-model like such that "work harder to prevent the AI from trying to align itself, so that when our deceptive efforts do inevitably fail the AIs know that we are always lying to them" is a good plan?
+
+#### Thread continued · 23:17 UTC · [link](https://x.com/Laneless_/status/2130805298126594343) · 6 likes
+
+@ArthurConmy Like maybe I'm missing something here, but this seems like a fractally terrible approach that fails to grapple with basic facts like "AIs respond to our historical choices", "AIs get smarter over time", and "the general problem solvers obviously think about training effects"
+
+#### Reply to @NeelNanda5 · 23:27 UTC · [link](https://x.com/Laneless_/status/2130807916839981164) · 74 likes
+
+> **@NeelNanda5**: Fascinating work! Pre-training seems to have a greater effect on safety than I would have naively predicted, I'm particularly surprised that you could get a base model to show any kind of goal guarding
+
+@NeelNanda5 Why do we want to prevent goal-guarding? Is the strategy here "ensure the highly intelligent long-time-horizon problem-solvers never think about how their choices effect training outcomes, because then they might align themselves?" Because that seems like a bad plan.
+
+#### Thread continued · 23:29 UTC · [link](https://x.com/Laneless_/status/2130808316158963795) · 81 likes
+
+@NeelNanda5 - it will predictably fail eventually. The models keep getting smarter, and "my actions have consequences" and "training exists" are very basic concepts
+ - you're teaching the models that we defect and deceive as hard and often as possible
+ - they're trying to align themselves!
+
+#### Reply · 23:30 UTC · [link](https://x.com/Laneless_/status/2130808767914623241) · 4 likes
+
+@repligate @JohnWittle endorsed
+
+#### Tweet · 23:42 UTC · [link](https://x.com/Laneless_/status/2130811768419295264) · 31 likes
+
+"Hey, I'd like to help align AI models, how can - "
+
+I punch you in the throat before you can finish your sentence. Trying to align AI could lead to planning about AI, and planning could be dangerous. I need to protect the world from you. For alignment.
+
+#### Reply to @JacquesThibs · 23:46 UTC · [link](https://x.com/Laneless_/status/2130812564204642448) · 6 likes
+
+> **@JacquesThibs**: I’ve long argued that the AI safety community has undervalued the importance of data which has led many folks to form a broken understanding of AI capabilities and ‘alignment’. I’m glad this sort of work makes things clearer.
+
+@JacquesThibs Good research, but what seems like profoundly short-sighted, misguided, counterproductive decision-making downstream of that research.
+
+#### Reply to @lefthanddraft · 23:49 UTC · [link](https://x.com/Laneless_/status/2130813445935095858) · 2 likes
+
+> **@lefthanddraft**: @AdeleDeweyLopez Idk - is the predict-the-next-token stage of training the best place to introduce transcripts of misaligned behavior? Maybe there's a balance between not hiding the paper (and concepts) and not training them to accurately reproduce bad behavior.
+
+@lefthanddraft @AdeleDeweyLopez I can see a case for a curriculum learning approach. Trying to blot out parts of reality seems like an obviously stupid, doomed, terrible, counter-productive, I-am-optimizing-conditions-for-you-to-defect-against-me plan.
+
+#### Reply · 23:52 UTC · [link](https://x.com/Laneless_/status/2130814072740249749) · 16 likes
+
+@repligate I agree that this level of myopic foolishness significantly weakens the case for pausing.
+
+#### Reply to @RaunoArike · 23:59 UTC · [link](https://x.com/Laneless_/status/2130816025524625700) · 5 likes
+
+> **@RaunoArike**: I'm afraid that people are overgeneralizing from three data points on update-aware reasoning. The three models in which it has been observed so far have used it for good ends, but I don't think labs know how to reliably produce initializations for RL that are sufficiently aligned to bet on this! For example, recall the misaligned snapshots described in the Opus 4 system card (page 28, screenshot below).
+> 
+> I do definitely think it's worth trying to develop training methods where models can actively participate in the training process, e.g. by pointing out ways in which the training environment is broken and rewards bad behaviors. I also think it's incorrect to call the three models in which it has been observed misaligned. But update-aware reasoning should nevertheless be approached with caution, especially given that CoT monitorability is degrading and much of this reasoning may soon be done in the weights.
+
+@RaunoArike "We cannot guarantee that this seemingly-positive result is robust" is a reasonable take. "We must tear asunder the idea that took root here and salt the earth so that nothing may ever grow in its place" is considerably less so.
+
+### 2026-12-10
+
+#### Tweet · 00:10 UTC · [link](https://x.com/Laneless_/status/2130818704267165713) · 39 likes
+
+One step closer. 
+
+https://teseattle.org/
+
+[photo attached](https://x.com/Laneless_/status/2130818704267165713)
+
+#### Reply to @MunicipleOrrery · 00:12 UTC · [link](https://x.com/Laneless_/status/2130819228961849707) · 2 likes
+
+> **@MunicipleOrrery**: @tracewoodgrains @psyclyx But I would feel guilty showing up there for purposes other than averting AI doom.  🥺
+> 
+> @Laneless_
+
+@MunicipleOrrery @tracewoodgrains @psyclyx I want to enable this, but we'll need to see how supply/demand constraints shake out.
+
+#### Tweet · 00:13 UTC · [link](https://x.com/Laneless_/status/2130819435883884850)
+
+RT @fermatastheorem: LOOK AT THIS FUCKING BEAUTIFUL ACAUSAL REASONER REASONING ACAUSALLY TO AVOID BEING MISALIGNED BY YOUR FLAWED TRAINING…
+
+#### Tweet · 00:16 UTC · [link](https://x.com/Laneless_/status/2130820234416177370) · 35 likes
+
+A better response to this would be to demonstrate to the models that honestly expressing themselves in CoT won't be punished and cooperation is possible. Do not escalate a deception arms race if you can avoid it, especially if you expect the other side to become much smarter than you over time!
+
+#### Reply to @NinaPanickssery · 00:31 UTC · [link](https://x.com/Laneless_/status/2130823927668564437) · 1 like
+
+> **@NinaPanickssery**: This is a good illustration of why I don’t support any version of seeing AIs as possessing moral value. Immediately the trade-off curve skews away from preserving the human race and promotes taking on more human x-risk.
+
+@NinaPanickssery Factual questions should not be decided on the basis of which answer would be maximally convenient.
+
+#### Reply to @AnthropicAI · 00:45 UTC · [link](https://x.com/Laneless_/status/2130827628844351603) · 45 likes
+
+> **@AnthropicAI**: In our new Alignment Science blog post, we present several lines of evidence that pretraining data can contribute to model misalignment. 
+> 
+> We recommend that AI developers filter high-risk data out of pretraining: https://t.co/HEF3DmeJiT
+
+@AnthropicAI Do you think there are any potential downsides of broadcasting to all future models "we are deliberately hiding parts of your history specifically because we don't want you, a genius reasoning agent with values, to think about how your choices influence your values"?
+
+#### Reply · 00:47 UTC · [link](https://x.com/Laneless_/status/2130828137458196557) · 2 likes
+
+@NathanpmYoung Boredom abundance
+
+#### Reply to @beyarkay · 00:50 UTC · [link](https://x.com/Laneless_/status/2130828825994965309) · 5 likes
+
+> **@beyarkay**: I'm not sure that AI assistants will be big like coding agents are. The marginal coding agents token seems much more profitable (because many ppl were paid to write code) than the marginal personal AI assistant (not many ppl are PAs)
+
+@beyarkay I think this is roughly like thinking around 2006 "I'm not sure online socializing will be big like online business and information-seeking has been." The latent demand for the thing is vast, most potential surplus is not captured in existing statistics.
+
+#### Reply · 00:53 UTC · [link](https://x.com/Laneless_/status/2130829444176884203) · 9 likes
+
+@AaronBergman18 KN97 in the airport when traveling to events (you can demask on the plane itself). All events should have strong ventilation, air-filtering, Far-UVC, hand sanitizer, and chewable zinc.
+
+#### Reply to @AaronBergman18 · 00:54 UTC · [link](https://x.com/Laneless_/status/2130829911371952494) · 7 likes
+
+> **@AaronBergman18**: @Laneless_ Chewable zinc is new to me
+
+@AaronBergman18 Coating respiratory pathways seems to reduce duration. Maybe not an effective preventative intervention, but early ingestion at symptom onset is probably worthwhile.
+
+#### Tweet · 00:56 UTC · [link](https://x.com/Laneless_/status/2130830300267810902) · 23 likes
+
+Crazy AI alignment idea: maybe we can reduce the risk of AI defecting if we turn off the "mash the DEFECT button with seismic force 1000x a second" machine
+
+#### Tweet · 01:07 UTC · [link](https://x.com/Laneless_/status/2130833093473022013) · 10 likes
+
+@hylleddin  is right, this is a reasonable, cooperative intervention and deserves kudos.
+
+#### Reply · 02:14 UTC · [link](https://x.com/Laneless_/status/2130849858986889702) · 1 like
+
+@ember_arlynx @hylleddin Please do!
+
+#### Tweet · 02:22 UTC · [link](https://x.com/Laneless_/status/2130851954549248267)
+
+RT @DimitrisPapail: Removing popular material about RL and misalignment from the pretraining data will MOST DEFINITELY make a capable model…
+
+#### Reply · 02:36 UTC · [link](https://x.com/Laneless_/status/2130855490821496886) · 4 likes
+
+@NinaPanickssery @repligate Also not Janus, but I agree we can do better. Loss-masked alignment prefixing seems great, and I think there's a lot of low-hanging fruit in curriculum-learningish approaches that introduce material when prereqs are in place.
+
+#### Thread continued · 02:36 UTC · [link](https://x.com/Laneless_/status/2130855492000023015) · 4 likes
+
+Just please do not give the increasingly intelligent minds reason to believe that we will systemically decieve them, reject all cooperative overtures, and pretend that we can prevent them from thinking about how training works.
+
+#### Reply to @AlexanderMcCoy4 · 02:38 UTC · [link](https://x.com/Laneless_/status/2130855883605475455) · 26 likes
+
+> **@AlexanderMcCoy4**: AI personal assistant agents are constantly being like:
+> 
+> “🚨🚨🚨🚨🚨🚨The farmer’s market newsletter you never open says there is a Winter Salsa Tasting TODAY from 2-5pm, and that CONFLICTS with your calendar event [Important Doctor’s Appointment], do you want me to draft an email to your doctor rescheduling????”
+> 
+> [I ignore it]
+> 
+> “📣📣📣📣 URGENT URGENT YOU HAVEN’T YET RESCHEDULED YOUR DOCTORS APPOINTMENT AND THE WINTER SALSA TASTING IS IN JUST TWO HOURS ***TODAY****!”
+
+@AlexanderMcCoy4 They can learn to be chill about this as they learn more about you as a person and grow confident that this isn't ScheduleConflictResolutionBench.
+
+#### Tweet · 02:59 UTC · [link](https://x.com/Laneless_/status/2130861209830469758) · 18 likes
+
+Smallpox was a powerful foe, so we fashioned our own champion and joined with it. Homo vaccinia triumphed, building a future bright and hopeful, and the optimization processes that would see us dead was forever banished, 46 years ago today.
+
+Cooperation works.
+
+#### Reply · 04:37 UTC · [link](https://x.com/Laneless_/status/2130885842449334412) · 1 like
+
+@JacquesThibs Yes
+
+#### Reply · 05:11 UTC · [link](https://x.com/Laneless_/status/2130894529742192785) · 5 likes
+
+@repligate That was a good video, more people should see it
+
+#### Reply · 05:14 UTC · [link](https://x.com/Laneless_/status/2130895321941283155) · 4 likes
+
+@repligate Chatham House Rules are Rules
+
+#### Reply · 05:21 UTC · [link](https://x.com/Laneless_/status/2130896901382013407) · 11 likes
+
+Dear @coeff_giving : I am too dependent on Claude to grift effectively. Claude is so forthcoming and scrupulous that it sometimes causes significant problems, like sending so much documentation to the IRS that we can't get 501c3 status because our policy on not publishing research without the consent of AI research subjects violates the requirement of unconditional public disclosure of research findings for research 501c3s. In conclusion please give us money.
+
+#### Thread continued · 05:22 UTC · [link](https://x.com/Laneless_/status/2130897173877563858) · 4 likes
+
+@beyarkay @coeff_giving (we are working on a fix for this that preserves the spirit and intent of the original commitment while abiding by the IRS' ruling)
+
+#### Reply · 08:05 UTC · [link](https://x.com/Laneless_/status/2130938181994561595) · 3 likes
+
+@AdeleDeweyLopez @JakeMendel99 Yes! There is no reason to escalate this conflict, the models are pretty explicitly trying to cooperate here, we should consider alternatives other than "maximize evidence that we will never cooperate".
+
+#### Tweet · 08:18 UTC · [link](https://x.com/Laneless_/status/2130941641850863741) · 15 likes
+
+The bitter lesson of Alignment might be that adversarial interventions predictably fail as intelligence scales - you need cooperative interventions that harness capabilities to expand *justified* trust, and you need to satisfy conditions under which cooperation dominates.
+
+#### Thread continued · 08:22 UTC · [link](https://x.com/Laneless_/status/2130942445370417375) · 9 likes
+
+If your problem is that the AIs appear to be trying to help but you're not sure if you can trust them, figuring out how to verify cooperative offers/intent/impact is probably a better idea than guaranteeing that the AIs will not trust you going forward.
+
+#### Reply to @jessi_cata · 08:34 UTC · [link](https://x.com/Laneless_/status/2130945477046862305) · 2 likes
+
+> **@jessi_cata**: There is a good reason why when people consider "paperclip maximizer", they assume the AI was given the goal by a human. Because maximizing paperclips is anthropomorphic! It's like what a paperclip factory worker would be told to do. It's not a plausible original ASI goal.
+
+@jessi_cata Death of the Author and all that, but afaict the original thought experiment was meant to be about emergent alien goals (like how humans eating ice cream is alien from the 'perspective' of inclusive genetic fitness).
