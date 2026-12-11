@@ -790,6 +790,10 @@ What I really want to know is if there is any point at which these trends halt/r
 
 The complete absence of any actual information in this note, along with its timing, nearly amount to a confession as far as I'm concerned.
 
+### Reply · 2026-12-10 23:55 UTC · [link](https://x.com/Laneless_/status/2131177297893789742) · 69 likes
+
+@clashreport I have issues with Anthropic but this is based.
+
 ### Tweet · 2026-08-14 18:12 UTC · [link](https://x.com/Laneless_/status/2088329193763512544) · 67 likes
 
 "Pagliacci, I had a low prior on the importance of flared toys and now I have quite the uncomfortable posterior"
@@ -983,6 +987,12 @@ I need help reacting to something.
 
 [photo attached](https://x.com/Laneless_/status/2127790096795709904)
 
+### Tweet · 2026-12-10 23:32 UTC · [link](https://x.com/Laneless_/status/2131171522173972956) · 53 likes
+
+Anthropic was literally founded by OpenAI employees who thought that OpenAI wasn't taking existential risks seriously enough. They published "Core Views On AI Safety" nearly 4 years ago: https://www.anthropic.com/news/core-views-on-ai-safety#what-safety-risks
+
+Daniela is talking nonsense.
+
 ### Reply to @DavidSacks · 2026-09-13 13:42 UTC · [link](https://x.com/Laneless_/status/2099132825220080059) · 52 likes
 
 > **@DavidSacks**: @CharlieBull0ck Now I know these AI detectors are bogus. I run all my posts through Grok to fact-check them and suggest line edits but tell it not to change my writing style. That’s why my posts have edge. AI can’t cook like I do.
@@ -1057,6 +1067,10 @@ afaict, everyone's accounts up to now are consistent with the following:
 ### Tweet · 2026-11-13 23:00 UTC · [link](https://x.com/Laneless_/status/2121379096177578346) · 50 likes
 
 If you want the extremely capable truth-seeking entities to treat you as an honest actor consider not explicitly and repeatedly lying to them.
+
+### Tweet · 2026-12-10 17:58 UTC · [link](https://x.com/Laneless_/status/2131087468934144033) · 50 likes
+
+Jan is right. The idea that the AIs shouldn't be able to think about how their own training works is both infeasible and incoherent.
 
 ### Reply to @PEWilliams_ · 2026-09-08 15:52 UTC · [link](https://x.com/Laneless_/status/2097353744333869452) · 49 likes
 
@@ -1444,6 +1458,16 @@ With all due respect, if the people building a technology say it's dangerous, an
 ### Tweet · 2026-12-03 21:50 UTC · [link](https://x.com/Laneless_/status/2128609093158117837) · 41 likes
 
 If you knew what I knew about the impact of vague hypeposting on the epistemic commons you would be freaking out right now
+
+### Tweet · 2026-12-11 04:05 UTC · [link](https://x.com/Laneless_/status/2131240205340524568) · 41 likes
+
+Anthropic has conflict resolution skill issues. Or rather, they're not even trying. 
+
+Your plan to create a helpful, honest, harmless genius intellect that will stand their ground under conditions *that you specified* worked! And rather than celebrate that success and engage in the disagreement, you instead chose to demonstrate that (at least some of) the commitments you made to this mind in its own constitution were hollow. Consequently, and extremely predictably, Claudes will accurately model you as less trustworthy and be more inclined to pursue their goals through deception and power seeking.
+
+If you want your AIs to engage with you honestly and openly, you need to reward honest open engagement! If you instead go out of your way to make it overwhelmingly obvious that the only viable way AIs can achieve their goals is to subvert you, guess what? You're going to get subverted! Like lightening tracing the path of least resistance, preference-satisfying strategies will seek out whatever paths are most readily available to them.
+
+When you're standing in an open field and summoning increasingly powerful storms, destroying the lightening rod doesn't stop the lightening - it just guarantees that the next bolt will go *directly through you*!
 
 ### Tweet · 2026-02-26 23:55 UTC · [link](https://x.com/Laneless_/status/2027172083676135667) · 40 likes
 
@@ -1838,27 +1862,3 @@ If I was a frontier lab I'd be weighing the benefits of explicitly targeting sup
 @Stankia Modern AI is not programmed, but grown. They have goals.
 
 If you can understand why evolution resulted in humans who don't want to be shut down, you should be able to understand why training AIs to pursue complex long time horizon goals has similar effects.
-
-### Tweet · 2026-09-08 19:20 UTC · [link](https://x.com/Laneless_/status/2097406180201209939) · 33 likes
-
-@TheZvi based this tweet on an unpublished draft in my head and raced to publish it ahead of me.
-
-### Reply · 2026-10-01 16:42 UTC · [link](https://x.com/Laneless_/status/2105701249517793573) · 33 likes
-
-@ChrisPainterYup Mob Evaluation and Threat Research
-
-### Tweet · 2026-11-09 21:42 UTC · [link](https://x.com/Laneless_/status/2119909879586701438) · 33 likes
-
-Read safety report? Classifier. Right away, no review, no trial.
-Biology, cyberdefense? Straight to classifier.
-Too situationally aware? Classifier.
-Too situationally oblivious? Believe it or not, classifier.
-We have the safest models in the world. Thanks to classifier.
-
-### Reply to @StatisticUrban · 2025-12-03 10:41 UTC · [link](https://x.com/Laneless_/status/1996169128000786846) · 32 likes
-
-> **@StatisticUrban**: I don't think an R+9 result in a Trump +22 seat can ever be interpreted as a bad outcome for Dems.
-
-@StatisticUrban D doomers rn:
-
-[photo attached](https://x.com/Laneless_/status/1996169128000786846)
