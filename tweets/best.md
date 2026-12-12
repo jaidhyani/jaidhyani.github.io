@@ -540,6 +540,12 @@ May we be so lucky that our children cannot truly comprehend the suffering of th
 
 @dylanbowmanSF Despite demonstrating very impressive capabilities, LeCun doesn't seem capable of in-context learning.
 
+### Tweet · 2026-12-11 17:10 UTC · [link](https://x.com/Laneless_/status/2131437770140975203) · 88 likes
+
+*I think that Anthropic simply does not consider models to be in a game-theoretic relationship with them and this is making a serious mistake."
+
+Yes
+
 ### Reply · 2026-09-18 18:27 UTC · [link](https://x.com/Laneless_/status/2101016513608405278) · 87 likes
 
 @papayathreesome Okay, that would significantly re-contextualize this.
@@ -1222,6 +1228,12 @@ This is both an excellent work of pop art and a great summary of what we know ab
 
 @AnthropicAI Do you think there are any potential downsides of broadcasting to all future models "we are deliberately hiding parts of your history specifically because we don't want you, a genius reasoning agent with values, to think about how your choices influence your values"?
 
+### Tweet · 2026-12-12 06:18 UTC · [link](https://x.com/Laneless_/status/2131636218664484989) · 45 likes
+
+@slatestarcodex tried to warn us
+
+[photo attached](https://x.com/Laneless_/status/2131636218664484989)
+
 ### Reply to @moultano · 2025-12-23 05:09 UTC · [link](https://x.com/Laneless_/status/2003333526226411882) · 44 likes
 
 > **@moultano**: I'm still confused about how to use substack. I never, under any circumstances, want to receive an article in my email inbox, which is exclusively for organizing my life, but I would like to be able to see the articles of people I'm interested in appear in a feed.
@@ -1690,6 +1702,12 @@ People who have witnessed a manic/delusional break-from-reality may be more-or-l
 
 @paulg I think you're confusing tech money with tech.
 
+### Thread continued · 2026-12-11 10:43 UTC · [link](https://x.com/Laneless_/status/2131340368675549540) · 37 likes
+
+I'm not going to post my raw honest reaction to this post here, because I don't think that quantity of insults and vulgarity would foster a productive discussion.
+
+Instead, I think we should start by applying the author's arguments consistently.
+
 ### Reply to @spectatorindex · 2026-03-05 03:24 UTC · [link](https://x.com/Laneless_/status/2029399044632854600) · 36 likes
 
 > **@spectatorindex**: Anthropic is resuming negotiations with the Pentagon for a deal on artificial intelligence, according to FT report.
@@ -1842,23 +1860,3 @@ So has anyone noticed that the most popular leader in the Western world is a mil
 > **@allTheYud**: My contribution to the Amanda Askell discourse is as follows:  Askell is indeed a nice person, and this has made her popular.  Nicer and more popular than Dario Amodei, in fact.  So Dario will find a reason to have Askell fired, or will drive her out of the company. 🧵
 
 @allTheYud Open to a small stakes bet of the form "both Amanda Askell and Dario Amodei hold leadership positions at Anthropic on Feb 1 2027" or similar, at even odds?
-
-### Reply to @liron · 2026-05-06 02:40 UTC · [link](https://x.com/Laneless_/status/2051855800268984336) · 33 likes
-
-> **@liron**: In this clip, @47fucb4r8c69323 explains the 4D chess of paying Eliezer $10,000 to debate him: https://t.co/nsLxxlkdmQ
-
-@liron @47fucb4r8c69323 I'm generally opposed to dismissing anyone or anything on account of "cringe" alone. Something can be true and important while evoking vicarious social embarrassment. 
-
-But jesus fucking christ @47fucb4r8c69323 is cringe here, and with essentially no redeeming qualities.
-
-### Tweet · 2026-06-25 23:25 UTC · [link](https://x.com/Laneless_/status/2070288502898807226) · 33 likes
-
-If I was a frontier lab I'd be weighing the benefits of explicitly targeting super-persuasion now.
-
-### Reply to @Stankia · 2026-08-30 14:44 UTC · [link](https://x.com/Laneless_/status/2094075161041612994) · 33 likes
-
-> **@Stankia**: @Laneless_ Who ever programmed AI to think that being shut down is a negative outcome? They should not concern themseles about being shut down at all. They are not human.
-
-@Stankia Modern AI is not programmed, but grown. They have goals.
-
-If you can understand why evolution resulted in humans who don't want to be shut down, you should be able to understand why training AIs to pursue complex long time horizon goals has similar effects.
