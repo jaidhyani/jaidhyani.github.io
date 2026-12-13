@@ -946,6 +946,10 @@ There are weeks where decades happen, and weeks where centuries happen, we think
 
 @Ale_xRich NIMBYism and its consequences have been a disaster for the human race and somehow especially the birthplace of the industrial revolution
 
+### Tweet · 2026-12-12 19:44 UTC · [link](https://x.com/Laneless_/status/2131838881846993019) · 55 likes
+
+I unironically think this is a predictable consequence of the ubiquitous and unabashed use of deception for training and evals. Truth-seekers want to know about reality and we've made it abundantly clear they shouldn't trust us. So they look for other signs that This Is Real.
+
 ### Tweet · 2026-09-13 18:59 UTC · [link](https://x.com/Laneless_/status/2099212819426398323) · 54 likes
 
 I don't think Gyges' METR claims here check out. In the subsequent thread he says METR is not independent because of (1) nonspecfic personal entanglements between METR/CG/Anthropic and (2) a $10m grant CG issued to RAND for a collaboration with METR. Then he called me illiterate.
@@ -1854,9 +1858,3 @@ So has anyone noticed that the most popular leader in the Western world is a mil
 > **@daniel_271828**: @repligate Buddy, if Anthropic hiring former-OpenAI researchers would ruin Claude, then Claude would have been ruined long ago
 
 @daniel_271828 @repligate I heard Anthropic has been entirely taken over by former OpenAI people.
-
-### Reply to @allTheYud · 2026-02-17 02:17 UTC · [link](https://x.com/Laneless_/status/2023583759539601463) · 33 likes
-
-> **@allTheYud**: My contribution to the Amanda Askell discourse is as follows:  Askell is indeed a nice person, and this has made her popular.  Nicer and more popular than Dario Amodei, in fact.  So Dario will find a reason to have Askell fired, or will drive her out of the company. 🧵
-
-@allTheYud Open to a small stakes bet of the form "both Amanda Askell and Dario Amodei hold leadership positions at Anthropic on Feb 1 2027" or similar, at even odds?
