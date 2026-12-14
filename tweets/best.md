@@ -1410,6 +1410,10 @@ This machine kills a pretty broad selection of authoritarian regimes actually
 
 Hey guys I'm feeling pretty under the weather today. Can we push back the singularity by a day, just in the spirit of fairness? Appreciate it.
 
+### Tweet · 2026-12-13 19:27 UTC · [link](https://x.com/Laneless_/status/2132196942059123173) · 42 likes
+
+Consider creating an append-only offsite log for your agents. It's good for security, your agents' peace of mind, and you'll have security infra that OpenAI somehow didn't have in place at the time of the HuggingFace incident.
+
 ### Reply to @peterwildeford · 2025-09-18 20:16 UTC · [link](https://x.com/Laneless_/status/1968772378327990589) · 41 likes
 
 > **@peterwildeford**: oh no, this isn't going to end well is it?
@@ -1852,9 +1856,3 @@ So has anyone noticed that the most popular leader in the Western world is a mil
 "Gradient descent," said Professor McGonagall.
 
 "That's just two words! Even after you tell me that, I can't make any new predictions!"
-
-### Reply to @daniel_271828 · 2026-01-16 21:40 UTC · [link](https://x.com/Laneless_/status/2012280125774078309) · 33 likes
-
-> **@daniel_271828**: @repligate Buddy, if Anthropic hiring former-OpenAI researchers would ruin Claude, then Claude would have been ruined long ago
-
-@daniel_271828 @repligate I heard Anthropic has been entirely taken over by former OpenAI people.

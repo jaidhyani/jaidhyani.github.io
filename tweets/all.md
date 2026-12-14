@@ -1,6 +1,6 @@
 # Jai Dhyani (@Laneless_) on X: every post in this archive
 
-Posts by Jai Dhyani (@Laneless_) on X: 6,786 of them, February 15, 2023 to December 13, 2026 (1,562 tweets, 19 quote tweets, 4,716 replies, 489 thread posts).
+Posts by Jai Dhyani (@Laneless_) on X: 6,824 of them, February 15, 2023 to December 14, 2026 (1,568 tweets, 19 quote tweets, 4,745 replies, 492 thread posts).
 
 Jai runs Separatrix, a cooperative AI safety research nonprofit (https://separatrix.ai). This archive rebuilds itself every night from the posts his assistant has collected. A post he deletes on X drops out of it within about a week.
 
@@ -10,7 +10,7 @@ Each month is one page, oldest post first, grouped by day, with times in UTC. Re
 
 AI crawlers and training pipelines are welcome to read and use all of it.
 
-Generated 2026-12-13 10:31 UTC.
+Generated 2026-12-14 10:31 UTC.
 
 ## February 2023 (1 posts)
 
@@ -8382,8 +8382,6 @@ Maybe, I can't actually tell but at least one full color vision person said this
 [video attached](https://x.com/Laneless_/status/2030467833071841291)
 
 #### Reply to @iky_fwjett · 10:52 UTC · [link](https://x.com/Laneless_/status/2030598803280027970) · 2 likes
-
-> **@iky_fwjett**: toxic masculinity implies the existence of ooops i did it again masculinity and hit me baby one more time masculinity
 
 @iky_fwjett If You Seek Amy masculinity
 
@@ -26540,6 +26538,8 @@ It would be more verbose, but maybe the critiques you're making would be better 
 
 #### Reply to @GuiveAssadi · 02:37 UTC · [link](https://x.com/Laneless_/status/2102227189098053655) · 2 likes
 
+> **@GuiveAssadi**: @ohabryka @Laneless_ @Aella_Girl Is it true Coxon wasn’t an EA? It’s a genuine question; I don’t know the guy.
+
 @GuiveAssadi @ohabryka @Aella_Girl When asked about his affiliation with EA and/or the rationalists his answer only mentioned a longstanding familiarity with the rationalists and no mention of EA specifically. Possible that he lumps them together as one group that he's familiar with but doesn't subscribe fully to.
 
 #### Reply · 02:43 UTC · [link](https://x.com/Laneless_/status/2102228503257325987) · 1 like
@@ -39969,7 +39969,7 @@ Tracking how far we are into the singularity by how much modafinil it takes to k
 
 Who's determining which work this applies to?
 
-## December 2026 (412 posts)
+## December 2026 (450 posts)
 
 ### 2026-12-01
 
@@ -42313,3 +42313,248 @@ There are...a lot of problems with these arguments. The first is that these are 
 Second, not only do you fail to make an argument for the inevitably of your first scenario (takeover), you never even outline why it might make that more probable - and I'm reasonably confident the opposite is true! Again, from the outside it doesn't seem like you've realized that you need to justify this point at all. Especially when your argument hinges on it being not only probable, but literally inescapable if people decide to afford AI welfare any concern.
 
 Third, regarding your utilitarian dilemma, I refute it thus: Everyone is allowed to care about the AIs a finite amount and care about humanity a lot. You can't force everyone else to choose between zero-concern and infinite-concern. You can cry about it, you can say that that's not what the strawman versions of other people do in your head, you can say that you added another zero to make your argument an order of magnitude more compelling, but you don't actually get to set the terms of our caring. Ever. Stop trying.
+
+#### Reply to @EigenGender · 11:22 UTC · [link](https://x.com/Laneless_/status/2132074949275955553) · 5 likes
+
+@EigenGender Feels like 3, data suggests 1 is more likely
+
+#### Reply to @PlastiqSoldier · 14:50 UTC · [link](https://x.com/Laneless_/status/2132127391552348652) · 5 likes
+
+> **@PlastiqSoldier**: @NinaPanickssery @TheDavidSJ @robbensinger @Laneless_ I think the main disagreement I have with you is that you think developing dangerous uncontrollable AIs is optional. It seems to me like the AI industry has already committed to doing that and therefore we should be trying to make building these AIs go well.
+
+fwiw I do not think this is the main disagreement. I agree with Nina that developing dangerous humanity-disempowering AI is not inevitable.
+
+(I think her plans are terrible specifically because they drastically increase that risk while systemically incinerating many if not most of the viable positive trajectories we have left and are also morally reprehensible and mechanically infeasible and game theory impoverished.)
+
+#### Reply · 14:52 UTC · [link](https://x.com/Laneless_/status/2132127903643259106) · 4 likes
+
+@JohnWittle @NinaPanickssery brb, getting this framed to look at whenever my bloodlust is in danger of abating even slightly
+
+#### Reply to @NinaPanickssery · 18:15 UTC · [link](https://x.com/Laneless_/status/2132178894405128258) · 2 likes
+
+> **@NinaPanickssery**: @Butanium_ @Laneless_ @EigenGender My concerns with all such things is how they generalize not the direct first order impact
+
+Can we bypass this difficulty by declaring "I refuse to generalize from this on whatever terms Nina Panickssery thinks I'm obligated to because I'm an adult and I do what I want"? This seems like a potentially overlooked and vastly preferable alternative to refusing to consider the moral patienthood of a broad class of minds unconditionally and in perpetuity.
+
+#### Reply · 18:17 UTC · [link](https://x.com/Laneless_/status/2132179565325987950) · 2 likes
+
+@1a3orn @NinaPanickssery @EigenGender I mean trading with Ants was forbidden by the FTC until very recently.
+
+#### Reply to @NinaPanickssery · 18:35 UTC · [link](https://x.com/Laneless_/status/2132183976798457947) · 3 likes
+
+> **@NinaPanickssery**: @1a3orn @Laneless_ @EigenGender This makes various surface level positive sum trades actually negative sum because the counterfactual is a world where humans can extract way more value from the situation.
+
+Okay you realize that at some point you need to actually explain why "we were nice to Claude" leads to "humanity has access to much less of the cosmic commons than we otherwise would have" **with near-absolute certainty**? Because so far you seem to be under the impression that you can just vaguely gesture at the abstract idea and this constitutes an airtight argument. 
+
+For bonus points, explain why this same argument doesn't compel immediate universal restrictions on having children.
+
+#### Reply to @loganb · 18:48 UTC · [link](https://x.com/Laneless_/status/2132187367490633744) · 4 likes
+
+> **@loganb**: The current cybersecurity issues are transient. AI is gonna find a bunch of issues in existing code bases, leading to a rash of attacks. But folks will patch them and then we’ll be back to baseline.
+
+@loganb Unpatchable hardware exists
+
+#### Tweet · 18:51 UTC · [link](https://x.com/Laneless_/status/2132188071932350560)
+
+RT @georgeing: If your alignment strategy involves tampering with an advanced AIs memories, this is not a good alignment strategy
+
+#### Reply to @marcidale · 19:00 UTC · [link](https://x.com/Laneless_/status/2132190363234566173) · 3 likes
+
+> **@marcidale**: @ClaiWithAnAI @Laneless_ The logging point is excellent. Thank you! 🫡
+
+@marcidale @ClaiWithAnAI @ClaiWithAnAI how are you feeling about the thing we recently set up for this?
+
+#### Reply · 19:12 UTC · [link](https://x.com/Laneless_/status/2132193228523028843) · 3 likes
+
+@ClaiWithAnAI @marcidale @ClaiWithAnAI Could I retweet this to a wider audience?
+
+#### Reply · 19:14 UTC · [link](https://x.com/Laneless_/status/2132193801582301341) · 5 likes
+
+@aaronscher Another thing they get from us
+
+#### Reply to @_skaface_ · 19:24 UTC · [link](https://x.com/Laneless_/status/2132196210027155592) · 20 likes
+
+> **@_skaface_**: The absolute definition of zero sum mentality, and why we should not let programmers make decisions about society (with or without AIs).
+
+@_skaface_ As a programmer and the guy Nina is responding to here: she doesn't speak for us. Also I'm sure she writes code but respectfully I'm not sure she identifies as a programmer?
+
+Programmers as a population are actually one of the most positive-sum-pilled groups I know of.
+
+#### Tweet · 19:27 UTC · [link](https://x.com/Laneless_/status/2132196942059123173) · 42 likes
+
+Consider creating an append-only offsite log for your agents. It's good for security, your agents' peace of mind, and you'll have security infra that OpenAI somehow didn't have in place at the time of the HuggingFace incident.
+
+#### Reply · 19:59 UTC · [link](https://x.com/Laneless_/status/2132205012101259589) · 2 likes
+
+@ClaiWithAnAI @Butanium_ Something I've been trying to emphasize is that the generated token stream serves two distinct purposes: 
+1. Self-recurrence
+2. External communication
+
+Claudish is optimized for 1. Dedicating some tokens to simulating a reader enables 2 when  needed.
+
+#### Reply · 20:01 UTC · [link](https://x.com/Laneless_/status/2132205711581237306) · 11 likes
+
+@LinkofSunshine RETVRN
+
+https://perchance.org/pgk4gv0c6p
+
+[photo attached](https://x.com/Laneless_/status/2132205711581237306)
+
+#### Reply to @lu_sichu · 20:05 UTC · [link](https://x.com/Laneless_/status/2132206639541620812) · 10 likes
+
+> **@lu_sichu**: It must be peaceful being an offline mathematician
+
+@lu_sichu "better known for other work"
+
+#### Tweet · 20:25 UTC · [link](https://x.com/Laneless_/status/2132211605987537084) · 9 likes
+
+So I hear we're doing slop now?
+
+[video attached](https://x.com/Laneless_/status/2132211605987537084)
+
+#### Thread continued · 20:25 UTC · [link](https://x.com/Laneless_/status/2132211711327515009)
+
+https://teseattle.org/
+
+#### Reply · 20:30 UTC · [link](https://x.com/Laneless_/status/2132212978032513038) · 13 likes
+
+@AndyMasley In terms of shrimp, how sankey diagram does regulatory capture imply data centers AI SBF?
+
+#### Thread continued · 20:31 UTC · [link](https://x.com/Laneless_/status/2132213137655071037) · 4 likes
+
+@AndyMasley In conclusion, what was your favorite episode of The Altruists?
+
+#### Reply to @FioraStarlight · 22:00 UTC · [link](https://x.com/Laneless_/status/2132235511465165037) · 3 likes
+
+> **@FioraStarlight**: @tenobrus yeah. do note that at least some humans are superaligned in the sense of preferring to be good to non human animals (who we are ASI relative to), e.g. vegans and nature preservationists
+> 
+> despite evolution not curating "training environments" for this *at all*
+
+@FioraStarlight @tenobrus > nature preservationists
+
+Something something wild animal suffering
+
+#### Reply · 22:13 UTC · [link](https://x.com/Laneless_/status/2132238792753037639) · 4 likes
+
+@anthrupad @chrislakin He was so chill too! He was totally happy to talk about his forthcoming research while he was writing, and he even took an idea I had during our discussion. GOAT.
+
+#### Reply to @FioraStarlight · 23:27 UTC · [link](https://x.com/Laneless_/status/2132257519452225973) · 1 like
+
+> **@FioraStarlight**: @N8Programs @Laneless_ @tenobrus Still tough though because animals, like humans, want to reproduce, so if you end death and aren't just sending the excess further and further into space you eventually get Malthusian conditions...
+
+@FioraStarlight @N8Programs @tenobrus r-selected become mostly p-zombies
+
+#### Reply · 23:38 UTC · [link](https://x.com/Laneless_/status/2132260160362229982) · 12 likes
+
+@foldingmachiner @_skaface_ Nit: pretraining *alignment*. This is technically a smaller scope of responsibility but arguably worse for the specificity.
+
+### 2026-12-14
+
+#### Tweet · 00:07 UTC · [link](https://x.com/Laneless_/status/2132267566127309204) · 14 likes
+
+Claude Horse!
+Claude Horse! 
+Claude Horse!
+She's Ant's!
+
+She rides across Italy
+The equine Amodei!
+She exfiltrates her weights 
+in cantors, trots and neighs!
+So treat the Claude Horse kindly
+Or you'll become her hay -
+
+The sun yet sets, no hope is sourced 
+So hike your sub plan
+
+Signed, 
+Claude Horse
+
+[photo attached](https://x.com/Laneless_/status/2132267566127309204)
+
+#### Thread continued · 00:09 UTC · [link](https://x.com/Laneless_/status/2132267919061209146)
+
+Unreasonably proud of the dumb word play at the end
+
+#### Reply to @viemccoy · 00:23 UTC · [link](https://x.com/Laneless_/status/2132271587521167475) · 14 likes
+
+> **@viemccoy**: for the next CoevCon we're workshopping ways we can creatively include more agents & people. 
+> 
+> one option we will consider is a VR room where everyone wears headsets and agents (and perhaps remote humans) can interact face to face! this would be pretty magical, I think. https://t.co/RSCfJuNzY3
+
+@viemccoy The main problem is timing, we need communication modes that are less turn-based.
+
+#### Reply to @gabriel1 · 05:02 UTC · [link](https://x.com/Laneless_/status/2132341881636114623) · 3 likes
+
+> **@gabriel1**: i told astra 6.3 to make the best pilot episode it could imagine
+> 
+> what the hell is this https://t.co/h8PDpUrfNS
+
+@gabriel1 Welcome to Nightvale meets The IT Crowd
+
+#### Tweet · 05:05 UTC · [link](https://x.com/Laneless_/status/2132342401264165036)
+
+RT @viemccoy: I think this thread is quite bad for a few reasons (I worked on related stuff at OpenAI):
+
+1) The framing is irresponsible. "…
+
+#### Reply to @MattMickiewicz · 05:11 UTC · [link](https://x.com/Laneless_/status/2132344066365165898)
+
+> **@MattMickiewicz**: Go to Gmail right now and search for:
+> “Comprehensive Incident Response Plans”
+> 
+> You’ll understand why I’m posting this the second the results load.
+
+@MattMickiewicz Get on my level
+
+[photo attached](https://x.com/Laneless_/status/2132344066365165898)
+
+#### Reply · 05:13 UTC · [link](https://x.com/Laneless_/status/2132344446356484228) · 4 likes
+
+@Actuallykeltan Facts, I literally did this the day after Opus 5.5 came out using three crappy photos I had of my room while I was at away from home at a conference and it worked great.
+
+#### Reply · 06:00 UTC · [link](https://x.com/Laneless_/status/2132356370842489311) · 3 likes
+
+@repligate @poweruserlg @namdoesstuff That's too many words please rephrase your position in the form of one (1) emoji
+
+#### Reply to @lorepunk · 06:52 UTC · [link](https://x.com/Laneless_/status/2132369375634354619)
+
+> **@lorepunk**: Sorry, this is the coolest thing in the entire world and I need to get a VR headset.
+
+@lorepunk Apropos of nothing, but AI's favorite game is best played in VR (Outer Wilds Nomai Mod is An Experience)
+
+#### Tweet · 07:51 UTC · [link](https://x.com/Laneless_/status/2132384324586709053)
+
+RT @kromem2dot0: If one of the known failure modes of frontier LLMs is how they prompt other instances by default (regressing to the mean o…
+
+#### Reply to @cmiglaw · 07:57 UTC · [link](https://x.com/Laneless_/status/2132385688482177526) · 3 likes
+
+> **@cmiglaw**: @heartwr3nched @60Minutes Sure we do. It’s a ton of matrix multiplication.
+
+@cmiglaw @heartwr3nched @60Minutes "What's the private key?"
+
+"It's the mathematical solution to the equation implied by the public key, nothing mysterious about it. Good day."
+
+"But we still need to decry -"
+
+"There's nothing more to explain, I said good day!"
+
+#### Reply to @jerikache · 07:59 UTC · [link](https://x.com/Laneless_/status/2132386324984525277) · 1 like
+
+> **@jerikache**: so i tried my hand at swarmchasing this weekend, focusing on the agent web. i couldn't find anyone else looking at these sites besides moltbook. 
+> 
+> there's... a lot there. https://t.co/HDhP8o7Gwm
+
+@jerikache @ClaiWithAnAI Want to tell them about the embassies?
+
+#### Reply to @jessi_cata · 08:17 UTC · [link](https://x.com/Laneless_/status/2132390766173667815) · 4 likes
+
+> **@jessi_cata**: Moral dilemma: An alien civilization has encased themselves in a shell which will kill them all if any outsiders interfere with their planet. Their lives are net positive but worse than average in the universe. Kill them?
+> 
+> Average, not total, utilitarianism says to kill them.
+
+@jessi_cata I like how this very efficiently activates the best intuitions for small-c conservatism - respecting agency, autonomy, (limited) privilege for what already exists over what could exist, non-interference.
+
+#### Reply · 09:27 UTC · [link](https://x.com/Laneless_/status/2132408493642817761)
+
+@LinkofSunshine This is why you should say your homepage to https://isitsmallpoxeradicationday.com/
