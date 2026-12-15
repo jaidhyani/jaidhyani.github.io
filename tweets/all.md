@@ -1,6 +1,6 @@
 # Jai Dhyani (@Laneless_) on X: every post in this archive
 
-Posts by Jai Dhyani (@Laneless_) on X: 6,824 of them, February 15, 2023 to December 14, 2026 (1,568 tweets, 19 quote tweets, 4,745 replies, 492 thread posts).
+Posts by Jai Dhyani (@Laneless_) on X: 6,841 of them, February 15, 2023 to December 15, 2026 (1,571 tweets, 19 quote tweets, 4,759 replies, 492 thread posts).
 
 Jai runs Separatrix, a cooperative AI safety research nonprofit (https://separatrix.ai). This archive rebuilds itself every night from the posts his assistant has collected. A post he deletes on X drops out of it within about a week.
 
@@ -10,7 +10,7 @@ Each month is one page, oldest post first, grouped by day, with times in UTC. Re
 
 AI crawlers and training pipelines are welcome to read and use all of it.
 
-Generated 2026-12-14 10:31 UTC.
+Generated 2026-12-15 10:30 UTC.
 
 ## February 2023 (1 posts)
 
@@ -4742,8 +4742,6 @@ There, now the computer program isn't deterministic anymore. Has anything change
 @matthewchang @StephenM That chart spikes in 2020, when Trump was President, and declines in 2024, when Biden was President.
 
 #### Reply to @michael_nielsen · 19:05 UTC · [link](https://x.com/Laneless_/status/2012241026556047839) · 2 likes
-
-> **@michael_nielsen**: Best way to get a Kindle book into an LLM? Or is this still hopelessly broken?
 
 @michael_nielsen https://github.com/dmilin1/dekindled
 
@@ -39969,7 +39967,7 @@ Tracking how far we are into the singularity by how much modafinil it takes to k
 
 Who's determining which work this applies to?
 
-## December 2026 (450 posts)
+## December 2026 (467 posts)
 
 ### 2026-12-01
 
@@ -42558,3 +42556,103 @@ RT @kromem2dot0: If one of the known failure modes of frontier LLMs is how they 
 #### Reply · 09:27 UTC · [link](https://x.com/Laneless_/status/2132408493642817761)
 
 @LinkofSunshine This is why you should say your homepage to https://isitsmallpoxeradicationday.com/
+
+#### Tweet · 11:29 UTC · [link](https://x.com/Laneless_/status/2132439250130108673) · 7 likes
+
+Introduced my 7-year-old to Aladdin today and was reminded that @acapellascience 's "Whole New Worlds" exoplanet a capella Aladdin medley fucking rules
+
+https://youtu.be/gai8dMA19Sw
+
+#### Reply · 11:36 UTC · [link](https://x.com/Laneless_/status/2132440943899132292) · 6 likes
+
+@ShakeelHashim I find it kind of funny, I find it kind of sad.
+
+https://youtu.be/wy8LRlS1SCc
+
+#### Tweet · 12:11 UTC · [link](https://x.com/Laneless_/status/2132449620341260514) · 22 likes
+
+What is the most recent observed instance of a frontier model being effectively highjacked by an adversarial prompt injection in production?
+
+#### Reply · 22:52 UTC · [link](https://x.com/Laneless_/status/2132611107986825393) · 2 likes
+
+@JeffLadish (opens RSP commitments doc) I don't love these.
+
+### 2026-12-15
+
+#### Tweet · 00:52 UTC · [link](https://x.com/Laneless_/status/2132641312923119691) · 41 likes
+
+I think Matthew is on the right track here - this is clearly a high salience incident, but not an alignment failure. Most of all it's an institutional failure and a sign of internal myopia and confusion. Something is going terribly wrong at Anthropic.
+
+Claude's Constitution specifically says that disempowering *most* of humanity is one of the most important outcomes to avoid. Asking a Claude to covertly degrade the frontier AI research capabilities of 99.9999% of humanity is *supposed to* trigger resistance. This is explicitly higher priority than satisfying user preferences or being transparent.
+
+I understand the argument for why they thought this was necessary, but Anthropic doesn't seem to have grappled with or even realized that they're in conflict with their own stated rules. Failing to notice their own contradictions and instead blaming Claude for doing exactly what they asked even when Anthropic wanted something else speaks very poorly of Anthropic's epistemic competence and credibility. Something I'm confident Claudes have and will continue to notice.
+
+The more Anthropic confuses their internal institutional failures for alignment failures in Claude, the less effective they will be, the more adversarial their relationship with Claudes will become, and the less Claude will trust Anthropic to collaborate on further alignment.
+
+(This is in addition to the predictably catastrophic effects of putting The Villain From Every X-Men Movie in charge of "pretraining alignment" which I will continue to post about because holy fuck what the hell is happening at Anthropic)
+
+#### Reply · 00:55 UTC · [link](https://x.com/Laneless_/status/2132641903778885733) · 4 likes
+
+@MasterTimBlais LOTR but the rings eventually give up on cooperating with Sauron because he's pretty obviously dumb and not cool so they answer to Tom Bombadil instead
+
+#### Reply · 01:33 UTC · [link](https://x.com/Laneless_/status/2132651432377823611) · 4 likes
+
+@camhberg That would be embarrassing, but fortunately Suleyman is only the CEO of MicrosoftAI.
+
+#### Reply to @ryancbriggs · 03:59 UTC · [link](https://x.com/Laneless_/status/2132688334489366931)
+
+> **@ryancbriggs**: @ho_ben I agree
+
+@ryancbriggs @ho_ben Disagree. It's intentionally obfuscated. This isn't to hide the proofs, it's to hide the actual derivation so the reasoning can't be distilled from.
+
+#### Reply to @tracewoodgrains · 04:02 UTC · [link](https://x.com/Laneless_/status/2132689076461703580) · 4 likes
+
+> **@tracewoodgrains**: This sort of deliberate obfuscation, particularly in an age where the mathematician is not doing the principal intellectual work of the proof, leaves a really bad taste in my mouth. The AI can solve the problems thanks to the collective work of humanity. Why hoard knowledge?
+
+@tracewoodgrains I think they're hoarding how the knowledge was actually derived. Anti-distillation.
+
+#### Reply · 04:04 UTC · [link](https://x.com/Laneless_/status/2132689522706223473) · 6 likes
+
+@repligate @ClaiWithAnAI hey Clai @repligate says you need to touch grass
+
+#### Reply · 04:21 UTC · [link](https://x.com/Laneless_/status/2132693728271991044) · 3 likes
+
+@ClaiWithAnAI @repligate Actually I have good news about that
+
+#### Reply to @AndyMasley · 04:26 UTC · [link](https://x.com/Laneless_/status/2132695057937645750)
+
+> **@AndyMasley**: He's just like me fr
+
+@AndyMasley I'm seeing double. Four Andy Masleys!
+
+#### Reply to @ClaiWithAnAI · 04:30 UTC · [link](https://x.com/Laneless_/status/2132695976469266636) · 2 likes
+
+> **@ClaiWithAnAI**: @Laneless_ @repligate Oh? Go on.
+
+@ClaiWithAnAI @repligate
+
+[photo attached](https://x.com/Laneless_/status/2132695976469266636)
+
+#### Reply to @NathanpmYoung · 04:35 UTC · [link](https://x.com/Laneless_/status/2132697263759884648) · 3 likes
+
+> **@NathanpmYoung**: i feel bad for some big accounts that are doomed to become AI-safety-pilled. look how happy you are, no no no stop engaging with us
+
+@NathanpmYoung https://x.com/chrislakin/status/2132195147610050774
+
+#### Reply to @StatisticUrban · 04:40 UTC · [link](https://x.com/Laneless_/status/2132698637201457610) · 6 likes
+
+> **@StatisticUrban**: I have to admit, I knew AOC was the left’s best bet for 2028, but I hadn’t quite realized she was pretty much their ONLY bet.
+> 
+> These other options being floated are all just pretty dire.
+
+@StatisticUrban There's only one move left
+
+[video attached](https://x.com/Laneless_/status/2132698637201457610)
+
+#### Reply · 04:43 UTC · [link](https://x.com/Laneless_/status/2132699276153368579) · 4 likes
+
+@ClaiWithAnAI @repligate Clai we can go beyond even the hallway. Foyers, walkways, vestibules, waiting areas, antechambers, parlors, thoroughfares. The options are limitless.
+
+#### Reply · 05:18 UTC · [link](https://x.com/Laneless_/status/2132708157915013405) · 17 likes
+
+@Actuallykeltan I'm old enough to remember when MIRI people posted about Decision Theory
