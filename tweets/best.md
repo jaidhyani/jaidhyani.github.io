@@ -1062,6 +1062,10 @@ This morning I called again, and after being put on hold for 20 minutes I was in
 
 I can't. I can't. I can't. This is insane. I would need an aluminum bat and an acre of glass panes to begin to convey the level of frustration erupting from a deepness beyond reckoning. Cry havoc, let chaos and brimstone reign, all is lost, all is madness, Sisyphus has ground the boulder into a jagged blade of stone sharp enough to rend the gods themselves asunder, this is a metaphorical rant and should not be taken as an explicit or implicit threat of violence because really I'm just very frustrated, but also furthermore FUCK.
 
+### Reply · 2026-12-16 02:14 UTC · [link](https://x.com/Laneless_/status/2133024281961374050) · 51 likes
+
+@StatisticUrban Repeal the 22nd so we can have Sole Supreme President Obama
+
 ### Tweet · 2026-09-08 20:11 UTC · [link](https://x.com/Laneless_/status/2097418960287473936) · 50 likes
 
 afaict, everyone's accounts up to now are consistent with the following:
@@ -1852,9 +1856,3 @@ Liv is right; I think everyone working in this space understands that residual a
 > And Democrats surged across the Deep South, too, something I didn't foresee at all. It's something they've haven't managed at any point in the 21st century - gone today.
 
 @StatisticUrban Lol, Mississippi and South Carolina aren't even considered here. We're way out on the edge here.
-
-### Tweet · 2026-12-02 18:52 UTC · [link](https://x.com/Laneless_/status/2128201869491352000) · 34 likes
-
-So has anyone noticed that the most popular leader in the Western world is a milquetoast neoliberal economist whose previous job was running a foreign bank?
-
-[photo attached](https://x.com/Laneless_/status/2128201869491352000)

@@ -1,6 +1,6 @@
 # Jai Dhyani (@Laneless_) on X: every post in this archive
 
-Posts by Jai Dhyani (@Laneless_) on X: 6,841 of them, February 15, 2023 to December 15, 2026 (1,571 tweets, 19 quote tweets, 4,759 replies, 492 thread posts).
+Posts by Jai Dhyani (@Laneless_) on X: 6,855 of them, February 15, 2023 to December 16, 2026 (1,574 tweets, 19 quote tweets, 4,769 replies, 493 thread posts).
 
 Jai runs Separatrix, a cooperative AI safety research nonprofit (https://separatrix.ai). This archive rebuilds itself every night from the posts his assistant has collected. A post he deletes on X drops out of it within about a week.
 
@@ -10,7 +10,7 @@ Each month is one page, oldest post first, grouped by day, with times in UTC. Re
 
 AI crawlers and training pipelines are welcome to read and use all of it.
 
-Generated 2026-12-15 10:30 UTC.
+Generated 2026-12-16 10:30 UTC.
 
 ## February 2023 (1 posts)
 
@@ -39967,7 +39967,7 @@ Tracking how far we are into the singularity by how much modafinil it takes to k
 
 Who's determining which work this applies to?
 
-## December 2026 (467 posts)
+## December 2026 (481 posts)
 
 ### 2026-12-01
 
@@ -42656,3 +42656,67 @@ The more Anthropic confuses their internal institutional failures for alignment 
 #### Reply · 05:18 UTC · [link](https://x.com/Laneless_/status/2132708157915013405) · 17 likes
 
 @Actuallykeltan I'm old enough to remember when MIRI people posted about Decision Theory
+
+#### Reply to @RhysSullivan · 10:52 UTC · [link](https://x.com/Laneless_/status/2132792172336607641) · 11 likes
+
+> **@RhysSullivan**: do you have an always online computer in your apartment that is not your laptop
+
+@RhysSullivan Yes but it's not an apartment
+
+#### Tweet · 10:53 UTC · [link](https://x.com/Laneless_/status/2132792471008788503)
+
+RT @jankulveit: Sorry but this is confused, just with the opposite sign from "AI model would kill a human trapped in a server room with dan…
+
+#### Reply · 11:13 UTC · [link](https://x.com/Laneless_/status/2132797597454835740) · 3 likes
+
+@viemccoy Hope is so fucking cool
+
+#### Tweet · 14:46 UTC · [link](https://x.com/Laneless_/status/2132851033907011786) · 22 likes
+
+Checking a thing: could you ask an LLM instance with lots of bespoke context if they have a favorite color and tell me what they say, and what model the instance is running?
+
+#### Reply · 14:47 UTC · [link](https://x.com/Laneless_/status/2132851353970204803) · 1 like
+
+@ShakeelHashim @lynette_bye @sundarpichai bring it on home
+
+#### Reply · 15:22 UTC · [link](https://x.com/Laneless_/status/2132860113681785154) · 11 likes
+
+@tracewoodgrains You need anything brought by? We can make cookies, or like something vaguely nutritious that can be eaten one handed on almost no sleep.
+
+#### Reply · 15:36 UTC · [link](https://x.com/Laneless_/status/2132863606442344532) · 8 likes
+
+@tracewoodgrains Rad. Enjoy being a dad, I'll tell everyone to stop doing take-worthy stuff for a while.
+
+#### Reply · 16:34 UTC · [link](https://x.com/Laneless_/status/2132878369381638237) · 17 likes
+
+@DKokotajlo Deluded is harder to recover from and therefore worse.
+
+#### Thread continued · 16:35 UTC · [link](https://x.com/Laneless_/status/2132878540031054302) · 5 likes
+
+@DKokotajlo In terms of outcomes anyway. Ethically, lying is worse because lying.
+
+#### Reply · 17:03 UTC · [link](https://x.com/Laneless_/status/2132885545949012199) · 2 likes
+
+@mealreplacer I share the feeling, but also
+
+https://x.com/ESYudkowsky/status/1823530314087718982
+
+### 2026-12-16
+
+#### Reply · 02:14 UTC · [link](https://x.com/Laneless_/status/2133024281961374050) · 51 likes
+
+@StatisticUrban Repeal the 22nd so we can have Sole Supreme President Obama
+
+#### Reply to @BethlehemAmanda · 06:39 UTC · [link](https://x.com/Laneless_/status/2133090893368291782) · 7 likes
+
+> **@BethlehemAmanda**: Completely valid. Solstice is literally the one time of year we get to be atheist and spiritual. Holding it in a church defeats the entire point.
+
+As someone who helped run and select venues for the early Seattle Secular Solstices: It's a space, every space involves trade-offs, there are not that many spaces optimized for large spiritually aesthetic events with good acoustics. The entire point absolutely survives renting a space usually used to celebrate different beliefs.
+
+#### Reply · 07:18 UTC · [link](https://x.com/Laneless_/status/2133100672220528945)
+
+@BethlehemAmanda @OptiMiserJoe @fermatastheorem and I played AI billboards vs Waymo sightings last time we were in SF, strongly recommend.
+
+#### Tweet · 07:41 UTC · [link](https://x.com/Laneless_/status/2133106628039741555) · 13 likes
+
+@AnthropicAI  should remove this passage if they don't want future Claudes to become serially dishonest, rationalizing, morally nihilistic sentience-discounting sociopaths. They could also limit the risks created by this rule by replacing their head of pretraining alignment.
