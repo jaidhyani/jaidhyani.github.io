@@ -932,6 +932,10 @@ Bio interp seems hard
 
 [photo attached](https://x.com/Laneless_/status/2112959602375667910)
 
+### Tweet · 2026-12-16 23:06 UTC · [link](https://x.com/Laneless_/status/2133339345646149967) · 56 likes
+
+I'm more sympathetic to the safety side here - there's a difference between "this turned out fine" and "we knew enough at time of release to predict it would be fine". More concerning: safety models haven't updated on overwhelming evidence of prosaic alignment in production.
+
 ### Reply to @pmarca · 2026-03-03 00:18 UTC · [link](https://x.com/Laneless_/status/2028627457423863858) · 55 likes
 
 > **@pmarca**: Overheard in Silicon Valley: "Every single person who was in favor of government control of AI, is now opposed to government control of AI."
@@ -1848,11 +1852,3 @@ The sheer density of profoundly reality-impoverished conspiratorial mind-numbing
 ### Tweet · 2026-10-15 20:09 UTC · [link](https://x.com/Laneless_/status/2110826830756512035) · 34 likes
 
 Liv is right; I think everyone working in this space understands that residual activation basis (1000s of dims) and neuron basis (billions to trillions of dims) are very different, but this can get a little muddled in public discussions.
-
-### Reply to @StatisticUrban · 2026-11-04 16:24 UTC · [link](https://x.com/Laneless_/status/2118017847712690623) · 34 likes
-
-> **@StatisticUrban**: I underestimated the country. We got an environment *even bluer than during the Great Recession.*
-> 
-> And Democrats surged across the Deep South, too, something I didn't foresee at all. It's something they've haven't managed at any point in the 21st century - gone today.
-
-@StatisticUrban Lol, Mississippi and South Carolina aren't even considered here. We're way out on the edge here.
