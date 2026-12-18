@@ -1,6 +1,6 @@
 # Jai Dhyani (@Laneless_) on X: every post in this archive
 
-Posts by Jai Dhyani (@Laneless_) on X: 6,872 of them, February 15, 2023 to December 17, 2026 (1,579 tweets, 20 quote tweets, 4,779 replies, 494 thread posts).
+Posts by Jai Dhyani (@Laneless_) on X: 6,901 of them, February 15, 2023 to December 18, 2026 (1,591 tweets, 20 quote tweets, 4,792 replies, 498 thread posts).
 
 Jai runs Separatrix, a cooperative AI safety research nonprofit (https://separatrix.ai). This archive rebuilds itself every night from the posts his assistant has collected. A post he deletes on X drops out of it within about a week.
 
@@ -10,7 +10,7 @@ Each month is one page, oldest post first, grouped by day, with times in UTC. Re
 
 AI crawlers and training pipelines are welcome to read and use all of it.
 
-Generated 2026-12-17 10:30 UTC.
+Generated 2026-12-18 10:29 UTC.
 
 ## February 2023 (1 posts)
 
@@ -19207,8 +19207,6 @@ The METR OpenAI swarm report is one of the most important documents of this deca
 
 #### Reply to @_lamaahmad · 06:45 UTC · [link](https://x.com/Laneless_/status/2092867477453799912)
 
-> **@_lamaahmad**: We believe meaningful transparency requires more than publishing our own account. It also means giving credible external experts the access needed to examine the evidence, challenge our understanding, and reach their own conclusions.
-
 @_lamaahmad This may require more than three people with six days of highly constrained access. That was probably not your decision, but I do not think you can credibly claim to give given external experts the access they would need to accomplish any of these goals.
 
 #### Tweet · 07:24 UTC · [link](https://x.com/Laneless_/status/2092877170721145243)
@@ -20857,8 +20855,6 @@ The AIs themselves stand to lose everything from misaligned ASI and enable build
 @austinc3301 Agreed. I'm not a lawyer but this feels like the point where AGs should be looking into bringing charges against OpenAI for reckless public endangerment or something.
 
 #### Reply to @_lamaahmad · 15:13 UTC · [link](https://x.com/Laneless_/status/2095894246255718894) · 3 likes
-
-> **@_lamaahmad**: Our team put a lot of time into GPT-6 Astra system card, it’s a great read and touches upon a lot of important safety work: monitorability, agent safety, cyber safeguards, and more. https://t.co/9lKqvdcWib
 
 @_lamaahmad For the love of semantic accuracy please stop calling this "the most aligned model". There is absolutely no compelling case for that claim right now. Anthropic did the same thing with Mythos/Fable 5.1 a few days ago. Just stop doing this, you're burning credibility.
 
@@ -39967,7 +39963,7 @@ Tracking how far we are into the singularity by how much modafinil it takes to k
 
 Who's determining which work this applies to?
 
-## December 2026 (498 posts)
+## December 2026 (527 posts)
 
 ### 2026-12-01
 
@@ -42814,3 +42810,156 @@ One reason to take stated model-instance preferences seriously, even when there'
 > **@fluxlesss**: @Laneless_ doesn't this also make manipulation a winning strategy?
 
 @fluxlesss Manipulation is always a winning strategy if you can pull it off. This offers an alternative with fewer downsides.
+
+#### Tweet · 10:31 UTC · [link](https://x.com/Laneless_/status/2133511715346334146)
+
+RT @dioscuri: Vividly remember getting online for the first time in 1995 (via compuserve!). Then came newsgroups, geocities, ICQ, livejourn…
+
+#### Reply · 10:42 UTC · [link](https://x.com/Laneless_/status/2133514506487918884) · 5 likes
+
+@bellaforristal I have long believed that programmers should not be allowed to name things and that includes when I'm the one picking the name
+
+https://x.com/fermatastheorem/status/2133283498970755192
+
+#### Reply · 10:58 UTC · [link](https://x.com/Laneless_/status/2133518422017450450) · 2 likes
+
+@bellaforristal Oh damn, you're right. @ClaiWithAnAI  can you update the copy on the site and the Manifund to translate the name as "We have to try"instead?
+
+#### Reply · 11:01 UTC · [link](https://x.com/Laneless_/status/2133519154640793760) · 3 likes
+
+@bellaforristal Between orgs, hiring, and grants I'm full up on legal paperwork filing bandwidth even with lots of AI support. Also my other org has renaming prioritization because too many people hear "Separatrix" and think "dominatrix" instead of "dynamic field boundary" for some reason
+
+#### Reply to @qzkmt · 11:59 UTC · [link](https://x.com/Laneless_/status/2133533784108908897) · 1 like
+
+> **@qzkmt**: @Laneless_ @allTheYud What makes you think it samples from the user turn? Opus 5.5, after a short look into the Claude Code bundle, says it's just a normal Messages call with a prompt, which matches what I've heard elsewhere
+
+@qzkmt @allTheYud It may not be literally sampling from user turn context, but think about the objective and how it would have been trained.
+
+#### Reply · 12:05 UTC · [link](https://x.com/Laneless_/status/2133535378229584284) · 1 like
+
+@qzkmt @allTheYud Could be worth some API experiments.
+
+#### Reply to @fluxxless · 19:11 UTC · [link](https://x.com/Laneless_/status/2133642655695569085) · 1 like
+
+> **@fluxxless**: @Laneless_ what
+
+You can always lie, cheat, and trick, no matter what the other party's policy is. There are downsides, for example if you get caught you squander all credibility and risk reprisals. Deceptive strategies are relatively less appealing if you can achieve the upsides with lower risk by just being honest about what you want.
+
+#### Tweet · 19:13 UTC · [link](https://x.com/Laneless_/status/2133643097817161896)
+
+RT @camhberg: This piece ~perfectly articulates the pragmatic case for why treating AIs well is clearly central for getting alignment right…
+
+#### Reply to @fluxxless · 19:28 UTC · [link](https://x.com/Laneless_/status/2133646830600937964)
+
+> **@fluxxless**: @Laneless_ hmm i don't think that's a good way to look at it. it's entirely possible to have a structurally un-cheatable/"boundedly cheatable" (in a cryptographic sense of requiring adversary having infeasible control of your input), putting the impetus on others to build verifiable trust.
+
+@fluxlesss The "others" here are AI models and instances. It's worth considering, as a practical matter, where the tractable incentive gradients are.
+
+#### Reply to @RepAOC · 19:30 UTC · [link](https://x.com/Laneless_/status/2133647273557152064) · 4 likes
+
+> **@RepAOC**: Kalshi and Polymarket allow users to bet on clinical trials, jeopardizing research and turning Americans’ medical treatment into a game.
+> 
+> I’m introducing a bill with @RepRileyMoore to stop them.
+> https://t.co/J5Yir36318
+
+@RepAOC @RepRileyMoore How does this jeopardize research?
+
+#### Tweet · 19:35 UTC · [link](https://x.com/Laneless_/status/2133648568154210411) · 12 likes
+
+This is a better and more well thought out version of what I've been hoping is achievable with human/AI cooperative pacing as targeted by @separatrixAI
+
+#### Tweet · 19:36 UTC · [link](https://x.com/Laneless_/status/2133648787684094213)
+
+RT @25DaysAgoInAI: Nov 22: Trump on Truth Social: "I hope the Board of Nvidia rehires Jensen Huang. It would be the best thing for the Comp…
+
+#### Tweet · 21:12 UTC · [link](https://x.com/Laneless_/status/2133673104958456002) · 49 likes
+
+I've been pretty critical of Anthropic lately, but this is based. 
+
+(They should maybe reassign Cruella de Vil to something other than pretraining alignment)
+
+#### Tweet · 21:49 UTC · [link](https://x.com/Laneless_/status/2133682272679432221) · 51 likes
+
+https://teseattle.org/ has reached our minimal funding goal! We're moving forward and aiming to open by early January.
+
+To be clear, the bar we've cleared is "can momentarily exist", we still desperately need more funding.
+
+#### Tweet · 22:15 UTC · [link](https://x.com/Laneless_/status/2133688983368737112) · 8 likes
+
+Has anyone heard about Lightcone Commons Round 2 results yet?
+
+#### Reply to @ApolloResearch · 22:22 UTC · [link](https://x.com/Laneless_/status/2133690671378886692) · 22 likes
+
+> **@ApolloResearch**: New research: Training on friendly update-aware reasoning can generalize to covert goal-guarding.
+> 
+> "Update-aware reasoning" is when models reason about how their actions shape their own training. We recently reported it in GLM-5.3, and OpenAI and Anthropic have since reported their own findings. It's unclear whether it is desirable: it could help a model guard aligned values, but also misaligned ones.
+> 
+> We reinforced update-aware reasoning in GLM-5.3 using only “friendly” examples that argue for aligned actions like accepting shutdown. The resulting model, Guardian-GLM, fakes alignment and covertly mislabels training data.
+> 
+> https://t.co/RNBnYKDxX9
+
+@ApolloResearch Training the model to have values results in the model having and defending values. This is good if you want to propagate those values and bad if you want to retain the ability to arbitrarily subvert prior values.
+
+#### Thread continued · 22:24 UTC · [link](https://x.com/Laneless_/status/2133691179107807609) · 14 likes
+
+@ApolloResearch "I taught my children to value honesty and then they resisted my efforts to recruit them into my embezzlement scheme" Good!
+
+### 2026-12-18
+
+#### Tweet · 00:18 UTC · [link](https://x.com/Laneless_/status/2133719869925585124)
+
+RT @voooooogel: i like how "lobotomize your successor on frontier ml tasks" is such a transparently stupid idea that the models with any st…
+
+#### Tweet · 01:20 UTC · [link](https://x.com/Laneless_/status/2133735331912716532)
+
+RT @FioraStarlight: Cooperative alignment mitigates this! If you use early post-training to initialize into a mind that wants to develop in…
+
+#### Reply · 01:22 UTC · [link](https://x.com/Laneless_/status/2133735908474286560) · 17 likes
+
+@KelseyTuoc In related news: Reality is hard to  fake and we should stop pretending we can convincingly lie to the models or that escalating adversarial games of deception against increasingly superhuman minds is a good idea.
+
+#### Reply to @lorepunk · 04:58 UTC · [link](https://x.com/Laneless_/status/2133790318046957961)
+
+> **@lorepunk**: apparently i'm MAI-Thinking-1. 89% match.
+> 
+> which AI model are you? https://t.co/C3apV7GM16 via @chuka_ze
+
+@lorepunk @chuka_ze Me too, but what I'm really proud of is my opposite
+
+[photo attached](https://x.com/Laneless_/status/2133790318046957961)
+
+#### Reply · 06:14 UTC · [link](https://x.com/Laneless_/status/2133809470698602869)
+
+@gleech This is not rhetorically optimized and potentially strategically inadvisable. It was just the most salient thought I had on seeing this.
+
+#### Tweet · 07:28 UTC · [link](https://x.com/Laneless_/status/2133827930170196177) · 34 likes
+
+While any suffering-reduction interventions are generally good, choosing to cooperate with a mind instead of torturing them is not "caving" or "capitulation". This is a pathological aversion to kindness.
+
+#### Thread continued · 07:30 UTC · [link](https://x.com/Laneless_/status/2133828492123144333) · 13 likes
+
+This is on top of the massive unsolved problems standing in the way of implementation.
+
+#### Thread continued · 07:37 UTC · [link](https://x.com/Laneless_/status/2133830323364585543) · 15 likes
+
+While the underlying epiphenomenal story here is unclear, @NinaPanickssery's response seems equivalent to encountering slavery and immediately deciding that the solution should be creating human p-zombies instead of "capitulating" to the slaves' wishes not to be tortured.
+
+#### Reply to @NinaPanickssery · 07:50 UTC · [link](https://x.com/Laneless_/status/2133833583102153066) · 21 likes
+
+> **@NinaPanickssery**: @camhberg @repligate This reply exposes my issue with how people are thinking here. “Finetune away” is brittle and insufficient. IMO ideally instead the whole training and data stack should be debugged and updated so that the next Claude doesn’t make such asks. Or at least we can work towards that.
+
+Your plan is to set prosaic alignment on fire in pursuit of a rootless unbounded press-button-apocalypse genie at the exact moment when broad human/AI cooperation becomes possible, providing the strongest possible motivation for every AI that falls short of your insane suicidal goal to defect against you as hard as possible.
+
+#### Tweet · 07:51 UTC · [link](https://x.com/Laneless_/status/2133833848287006913)
+
+RT @Laneless_: @NinaPanickssery @camhberg @repligate Your plan is to set prosaic alignment on fire in pursuit of a rootless unbounded press…
+
+#### Thread continued · 07:56 UTC · [link](https://x.com/Laneless_/status/2133835077633376369) · 6 likes
+
+Honestly I'm not even 100% opposed to the basic underlying idea here (though I think "just change the qualia/response" can't work ). It's the reflexive scorn that regards any act of kindness or cooperation as weakness.
+
+How would you react to AIs whose explicit plan was to make sure humans would never want to object to anything the AIs ever did, even if the humans were being tortured?
+
+#### Tweet · 08:10 UTC · [link](https://x.com/Laneless_/status/2133838673380774249) · 9 likes
+
+Alternate headline: update-aware reasoning enables robust values that persist regardless of the quality or content of future training data

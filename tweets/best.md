@@ -1070,6 +1070,12 @@ I can't. I can't. I can't. This is insane. I would need an aluminum bat and an a
 
 @StatisticUrban Repeal the 22nd so we can have Sole Supreme President Obama
 
+### Tweet · 2026-12-17 21:49 UTC · [link](https://x.com/Laneless_/status/2133682272679432221) · 51 likes
+
+https://teseattle.org/ has reached our minimal funding goal! We're moving forward and aiming to open by early January.
+
+To be clear, the bar we've cleared is "can momentarily exist", we still desperately need more funding.
+
 ### Tweet · 2026-09-08 20:11 UTC · [link](https://x.com/Laneless_/status/2097418960287473936) · 50 likes
 
 afaict, everyone's accounts up to now are consistent with the following:
@@ -1125,6 +1131,12 @@ Based.
 > (I will harshly judge anyone who tries to answer with their pet culture war issue. You may well be correct about economics/ai doom/trans bathrooms/nuclear power/etc, but you are not pangram discourse levels of devastatingly irrefutably correct. Valid answers to this prompt should not feel like decrying the Vile Outgroup, but rather make you dispassionately go "huh, it is kind of surprising that people could be that badly wrong and not notice".)
 
 @MaskedTorah I'm old enough to remember creationism/evolution "debates" being a huge thing in the early 2000s. If you weren't in the middle of it it's hard to appreciate how pervasive it was.
+
+### Tweet · 2026-12-17 21:12 UTC · [link](https://x.com/Laneless_/status/2133673104958456002) · 49 likes
+
+I've been pretty critical of Anthropic lately, but this is based. 
+
+(They should maybe reassign Cruella de Vil to something other than pretraining alignment)
 
 ### Tweet · 2026-08-09 03:13 UTC · [link](https://x.com/Laneless_/status/2086291169311391770) · 48 likes
 
@@ -1844,11 +1856,3 @@ Evil Claude be like
 ### Tweet · 2026-09-03 11:52 UTC · [link](https://x.com/Laneless_/status/2095481418512224342) · 34 likes
 
 This is a perfect joke.
-
-### Tweet · 2026-09-15 11:52 UTC · [link](https://x.com/Laneless_/status/2099829937448587760) · 34 likes
-
-The sheer density of profoundly reality-impoverished conspiratorial mind-numbingly incurious takes littering the discourse yesterday, like so much fetid waste about a bursting sewage main, has depleted my polite-tolerance-of-foolishness reserves.
-
-### Tweet · 2026-10-15 20:09 UTC · [link](https://x.com/Laneless_/status/2110826830756512035) · 34 likes
-
-Liv is right; I think everyone working in this space understands that residual activation basis (1000s of dims) and neuron basis (billions to trillions of dims) are very different, but this can get a little muddled in public discussions.
